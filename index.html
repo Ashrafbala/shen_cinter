@@ -55,6 +55,71 @@
         }
         .login-card h1 { font-size: 22px; font-weight: 800; color: var(--primary-dark); margin-bottom: 4px; }
         .login-card p { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; font-weight: 700; }
+        .remember-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+        .remember-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .remember-label input[type="checkbox"] {
+            width: 17px;
+            height: 17px;
+            accent-color: var(--primary-dark);
+            cursor: pointer;
+        }
+        .saved-accounts-box {
+            margin-bottom: 14px;
+            text-align: right;
+        }
+        .saved-accounts-title {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+        }
+        .saved-accounts-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .saved-chip {
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            color: #1e3a8a;
+            padding: 5px 10px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+        }
+        .saved-chip:hover {
+            background: #dbeafe;
+        }
+        .saved-chip-del {
+            background: #fee2e2;
+            color: #b91c1c;
+            border: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            font-size: 11px;
+            font-weight: 800;
+            cursor: pointer;
+            line-height: 1;
+        }
         .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; background: white; padding: 14px 20px; border-radius: 18px; border: 1px solid #e2e8f0; }
         .top-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
         .sync-badge { background: #dcfce7; color: #166534; padding: 7px 13px; border-radius: 12px; font-size: 13px; font-weight: 700; }
@@ -166,13 +231,33 @@
         <h1>مجموعات مركز هاتف شين</h1>
         <p>By:Ashraf Bala — تسجيل الدخول إلى النظام</p>
         <div class="inline-error" id="loginError"></div>
+
+        <!-- قائمة الحسابات المحفوظة على الجهاز للدخول السريع -->
+        <div class="saved-accounts-box" id="savedAccountsBox" style="display:none;">
+            <div class="saved-accounts-title">الحسابات المحفوظة على هذا الجهاز (اضغط للدخول السريع):</div>
+            <div class="saved-accounts-chips" id="savedAccountsChips"></div>
+        </div>
+
         <div class="form-group">
             <label>اسم المستخدم:</label>
-            <input type="text" id="loginUsername" placeholder="أدخل اسم المستخدم">
+            <input type="text" id="loginUsername" autocomplete="username" placeholder="أدخل اسم المستخدم">
         </div>
         <div class="form-group">
             <label>كلمة المرور:</label>
-            <input type="password" id="loginPassword" placeholder="أدخل كلمة المرور">
+            <div style="position:relative;">
+                <input type="password" id="loginPassword" autocomplete="current-password" placeholder="أدخل كلمة المرور" style="padding-left:42px;">
+                <button type="button" id="togglePassVisibility" title="إظهار / إخفاء كلمة المرور" style="position:absolute; left:10px; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; font-size:16px;">👁️</button>
+            </div>
+        </div>
+        <div class="remember-row">
+            <label class="remember-label">
+                <input type="checkbox" id="rememberCredentialsChk" checked>
+                <span>حفظ اسم المستخدم وكلمة المرور</span>
+            </label>
+            <label class="remember-label">
+                <input type="checkbox" id="autoLoginChk" checked>
+                <span>بقاء تسجيل الدخول</span>
+            </label>
         </div>
         <button type="button" class="btn-primary" id="loginSubmitBtn">دخول إلى الموقع</button>
     </div>
@@ -687,6 +772,10 @@
         role: "admin"
     };
 
+    var SAVED_ACCOUNTS_KEY = "shin_saved_accounts_list";
+    var LAST_CRED_KEY = "shin_last_saved_cred";
+    var PERSISTENT_USER_ID_KEY = "shin_persistent_logged_user_id";
+
     var memoryGroups = [];
     var memoryLogs = [];
     var memoryUsers = [DEFAULT_ADMIN];
@@ -749,6 +838,113 @@
         if (!el) return;
         el.className = 'sync-badge ' + state;
         el.innerText = text;
+    }
+
+    // --- Saved Credentials Management (حفظ كلمة المرور لكل مستخدم) ---
+    function getSavedAccounts() {
+        try {
+            var raw = localStorage.getItem(SAVED_ACCOUNTS_KEY);
+            var parsed = raw ? JSON.parse(raw) : [];
+            return Array.isArray(parsed) ? parsed : [];
+        } catch (e) {
+            return [];
+        }
+    }
+
+    function saveAccountCredential(userObj, password) {
+        try {
+            var list = getSavedAccounts();
+            var idx = list.findIndex(function(item) {
+                return (item.username || '').toLowerCase() === (userObj.username || '').toLowerCase();
+            });
+            var entry = {
+                id: userObj.id,
+                fullName: userObj.fullName || userObj.username,
+                username: userObj.username,
+                password: password
+            };
+            if (idx !== -1) {
+                list[idx] = entry;
+            } else {
+                list.unshift(entry);
+            }
+            localStorage.setItem(SAVED_ACCOUNTS_KEY, JSON.stringify(list));
+            localStorage.setItem(LAST_CRED_KEY, JSON.stringify(entry));
+        } catch (e) {}
+    }
+
+    function removeSavedAccount(username) {
+        try {
+            var list = getSavedAccounts().filter(function(item) {
+                return (item.username || '').toLowerCase() !== (username || '').toLowerCase();
+            });
+            localStorage.setItem(SAVED_ACCOUNTS_KEY, JSON.stringify(list));
+            var lastRaw = localStorage.getItem(LAST_CRED_KEY);
+            if (lastRaw) {
+                var lastObj = JSON.parse(lastRaw);
+                if (lastObj && (lastObj.username || '').toLowerCase() === (username || '').toLowerCase()) {
+                    localStorage.removeItem(LAST_CRED_KEY);
+                }
+            }
+            renderSavedAccountsUI();
+        } catch (e) {}
+    }
+
+    function renderSavedAccountsUI() {
+        var box = byId('savedAccountsBox');
+        var chipsContainer = byId('savedAccountsChips');
+        var list = getSavedAccounts();
+
+        // تعبئة آخر حساب محفوظ تلقائياً في الحقول
+        try {
+            var lastRaw = localStorage.getItem(LAST_CRED_KEY);
+            if (lastRaw && !byId('loginUsername').value) {
+                var lastObj = JSON.parse(lastRaw);
+                if (lastObj && lastObj.username) {
+                    byId('loginUsername').value = lastObj.username;
+                    byId('loginPassword').value = lastObj.password || '';
+                }
+            }
+        } catch (e) {}
+
+        if (!list || list.length === 0) {
+            box.style.display = 'none';
+            chipsContainer.innerHTML = '';
+            return;
+        }
+
+        box.style.display = 'block';
+        chipsContainer.innerHTML = '';
+
+        list.forEach(function(acc) {
+            var chip = document.createElement('div');
+            chip.className = 'saved-chip';
+            chip.title = 'اضغط لتعبئة البيانات والدخول السريع';
+
+            var labelSpan = document.createElement('span');
+            labelSpan.innerText = '👤 ' + acc.fullName + ' (' + acc.username + ')';
+            labelSpan.addEventListener('click', function() {
+                byId('loginUsername').value = acc.username;
+                byId('loginPassword').value = acc.password;
+                byId('rememberCredentialsChk').checked = true;
+                handleLogin();
+            });
+
+            var delBtn = document.createElement('button');
+            delBtn.type = 'button';
+            delBtn.className = 'saved-chip-del';
+            delBtn.title = 'إزالة الحفظ من هذا الجهاز';
+            delBtn.innerText = '×';
+            delBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                removeSavedAccount(acc.username);
+                showToast('تم مسح كلمة المرور المحفوظة لهذا الحساب');
+            });
+
+            chip.appendChild(labelSpan);
+            chip.appendChild(delBtn);
+            chipsContainer.appendChild(chip);
+        });
     }
 
     function loadLocalFallback() {
@@ -839,8 +1035,11 @@
     function handleLogin() {
         var uName = byId('loginUsername').value.trim();
         var uPass = byId('loginPassword').value.trim();
+        var rememberCred = byId('rememberCredentialsChk').checked;
+        var keepLoggedIn = byId('autoLoginChk').checked;
         var errBox = byId('loginError');
         errBox.style.display = 'none';
+
         if (!uName || !uPass) {
             errBox.innerText = 'يرجى إدخال اسم المستخدم وكلمة المرور.';
             errBox.style.display = 'block';
@@ -855,8 +1054,21 @@
             errBox.style.display = 'block';
             return;
         }
+
+        if (rememberCred) {
+            saveAccountCredential(matched, uPass);
+        } else {
+            removeSavedAccount(matched.username);
+        }
+
         currentUser = matched;
         sessionStorage.setItem('shin_logged_user_id', matched.id);
+        if (keepLoggedIn) {
+            localStorage.setItem(PERSISTENT_USER_ID_KEY, matched.id);
+        } else {
+            localStorage.removeItem(PERSISTENT_USER_ID_KEY);
+        }
+
         byId('loginScreen').style.display = 'none';
         byId('mainAppContainer').style.display = 'block';
         applyRoleUI();
@@ -867,11 +1079,11 @@
     function handleLogout() {
         currentUser = null;
         sessionStorage.removeItem('shin_logged_user_id');
-        byId('loginUsername').value = '';
-        byId('loginPassword').value = '';
+        localStorage.removeItem(PERSISTENT_USER_ID_KEY);
         byId('loginError').style.display = 'none';
         byId('mainAppContainer').style.display = 'none';
         byId('loginScreen').style.display = 'flex';
+        renderSavedAccountsUI();
     }
 
     function applyRoleUI() {
@@ -1103,7 +1315,6 @@
             var card = document.createElement('div');
             card.className = 'group-card';
 
-            // أولاً: إلغاء عدد العلب بالمجموعة وعرض الدواخل وطلبات الانتظار فقط
             var topHtml =
                 '<div class="group-card-top">' +
                     '<div>' +
@@ -1191,7 +1402,6 @@
             ' | شاغر: ' + vCount + ' | محجوز: ' + rCount + ' | عاطل: ' + fCount +
             ' | طلبات الانتظار: ' + groupWaitlist.length;
 
-        // عرض قائمة الانتظار الخاصة بهذه المجموعة
         var wlContainer = byId('groupWaitlistContainer');
         if (groupWaitlist.length === 0) {
             wlContainer.innerHTML = '<div style="font-size:13px; color:#6b21a8;">لا توجد طلبات انتظار مسجلة على هذه المجموعة حالياً.</div>';
@@ -1406,7 +1616,7 @@
         showToast('تم حفظ التعديل');
     }
 
-    // --- رابعاً: قسم إمكانيات تركيب خط أرضي ---
+    // --- قسم إمكانيات تركيب خط أرضي ---
     function openPossibilitiesModal() {
         byId('possError').style.display = 'none';
         byId('possName').value = '';
@@ -1581,7 +1791,7 @@
         openModal('readyInstallModal');
     }
 
-    // --- خامساً: إنشاء وإدارة مهام المستخدمين ---
+    // --- إنشاء وإدارة مهام المستخدمين ---
     function openTasksModal() {
         byId('taskError').style.display = 'none';
         var assigneeSel = byId('taskAssigneeSelect');
@@ -1715,7 +1925,6 @@
             return;
         }
 
-        // ترحيل خيارات إمكانية التركيب تلقائياً إلى قائمة الانتظار أو إمكانيات التركيب لإبلاغ المشترك
         rowsData.forEach(function(r) {
             if (r.installPoss === 'available' || r.installPoss === 'unavailable') {
                 memoryPossibilities.unshift({
@@ -1893,13 +2102,14 @@
             errBox.style.display = 'block';
             return;
         }
-        memoryUsers.push({
+        var newUserObj = {
             id: 'user_' + Date.now(),
             fullName: fullName,
             username: username,
             password: password,
             role: 'editor'
-        });
+        };
+        memoryUsers.push(newUserObj);
         byId('newPersonFullName').value = '';
         byId('newPersonUsername').value = '';
         byId('newPersonPassword').value = '';
@@ -1910,6 +2120,10 @@
 
     function deletePersonUser(uid) {
         if (uid === 'admin') return;
+        var target = memoryUsers.find(function(u) { return u.id === uid; });
+        if (target) {
+            removeSavedAccount(target.username);
+        }
         memoryUsers = memoryUsers.filter(function(u) { return u.id !== uid; });
         saveData();
         renderUsersList();
@@ -1950,6 +2164,16 @@
         byId('loginPassword').addEventListener('keydown', function(e) {
             if (e.key === 'Enter') handleLogin();
         });
+        byId('togglePassVisibility').addEventListener('click', function() {
+            var pInput = byId('loginPassword');
+            if (pInput.type === 'password') {
+                pInput.type = 'text';
+                this.innerText = '🙈';
+            } else {
+                pInput.type = 'password';
+                this.innerText = '👁️';
+            }
+        });
         byId('btnLogout').addEventListener('click', handleLogout);
         byId('btnOpenUsers').addEventListener('click', openUsersModal);
         byId('btnExportExcel').addEventListener('click', exportToExcelCSV);
@@ -1973,7 +2197,6 @@
         byId('btnSaveExtChange').addEventListener('click', saveExtensionChange);
         byId('btnAddPersonUser').addEventListener('click', addPersonUser);
 
-        // أزرار التنقل (رجوع وإغلاق)
         byId('btnBackFromEditExt').addEventListener('click', function() {
             closeModal('editExtModal');
             if (currentGroupId) openGroupDetails(currentGroupId);
@@ -1989,7 +2212,6 @@
             });
         });
 
-        // أحداث الإمكانيات والمهام
         byId('possAvailability').addEventListener('change', function() {
             byId('possReasonGroup').style.display = this.value === 'unavailable' ? 'block' : 'none';
         });
@@ -2000,13 +2222,15 @@
 
     // Init
     loadLocalFallback();
+    renderSavedAccountsUI();
     bindEvents();
     fetchCloudData().then(function() {
-        var savedUid = sessionStorage.getItem('shin_logged_user_id');
+        var savedUid = sessionStorage.getItem('shin_logged_user_id') || localStorage.getItem(PERSISTENT_USER_ID_KEY);
         if (savedUid) {
             var found = memoryUsers.find(function(u) { return u.id === savedUid; });
             if (found) {
                 currentUser = found;
+                sessionStorage.setItem('shin_logged_user_id', found.id);
                 byId('loginScreen').style.display = 'none';
                 byId('mainAppContainer').style.display = 'block';
                 applyRoleUI();
