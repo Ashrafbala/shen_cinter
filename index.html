@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مجموعات مركز هاتف شين - By:Ashraf BalaV7.01</title>
+    <title>مجموعات مركز هاتف شين - By:Ashraf Bala</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -20,7 +20,6 @@
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
         body { background-color: var(--bg-color); color: var(--text-main); padding: 20px; min-height: 100vh; }
         .container { max-width: 1260px; margin: 0 auto; }
-
         /* Login Screen */
         .login-screen {
             position: fixed;
@@ -56,7 +55,6 @@
         }
         .login-card h1 { font-size: 22px; font-weight: 800; color: var(--primary-dark); margin-bottom: 4px; }
         .login-card p { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; font-weight: 700; }
-
         .remember-row {
             display: flex;
             align-items: center;
@@ -108,7 +106,6 @@
             cursor: pointer;
             line-height: 1;
         }
-
         .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; background: white; padding: 14px 20px; border-radius: 18px; border: 1px solid #e2e8f0; }
         .top-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
         .sync-badge { background: #dcfce7; color: #166534; padding: 7px 13px; border-radius: 12px; font-size: 13px; font-weight: 700; }
@@ -121,12 +118,10 @@
         .icon-btn.gold { background: #d97706; }
         .icon-btn.red { background: #dc2626; }
         .icon-btn.teal { background: #0f766e; }
-
         .brand-title { display: flex; align-items: center; gap: 12px; }
         .brand-title h2 { font-size: 19px; font-weight: 800; color: var(--primary-dark); }
         .brand-title small { color: var(--text-muted); font-weight: 800; }
         .brand-badge { background: var(--primary-dark); color: white; width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; }
-
         .hero-card { background: linear-gradient(135deg, #1b3668 0%, #2b4c8c 100%); color: white; border-radius: 22px; padding: 24px 28px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 18px; }
         .hero-text h1 { font-size: 24px; font-weight: 800; margin-bottom: 5px; }
         .hero-text p { color: #cbd5e1; font-size: 14px; }
@@ -135,14 +130,12 @@
         .stat-box:hover { background: rgba(255, 255, 255, 0.22); transform: translateY(-2px); border-color: rgba(255, 255, 255, 0.35); }
         .stat-box span { display: block; font-size: 21px; font-weight: 800; color: #fbbf24; }
         .stat-box small { font-size: 12px; color: #e2e8f0; }
-
         .action-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 24px; }
         .add-group-bar { position: relative; background: white; border: 2px solid #f59e0b; border-radius: 18px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: 0.2s; gap: 10px; }
         .add-group-bar:hover { background: #fffbeb; transform: translateY(-2px); }
         .add-group-bar h3 { font-size: 16px; font-weight: 800; color: var(--primary-dark); margin-bottom: 3px; }
         .add-group-bar p { font-size: 12px; color: var(--text-muted); font-weight: 600; }
         .plus-circle { width: 42px; height: 42px; background: #f59e0b; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: bold; flex-shrink: 0; }
-
         .tg-notif-badge {
             position: absolute;
             top: -10px;
@@ -168,7 +161,6 @@
             50% { transform: scale(1.12); }
             100% { transform: scale(1); }
         }
-
         .exec-alert-box {
             background: #ecfdf5;
             border: 1px solid #6ee7b7;
@@ -187,7 +179,6 @@
             color: #064e3b;
             margin-bottom: 6px;
         }
-
         .done-by-box {
             display: inline-block;
             background: #ecfdf5;
@@ -201,10 +192,8 @@
         }
         .done-by-title { font-weight: 800; color: #047857; display: block; }
         .done-by-user { font-weight: 800; color: #1e293b; display: block; }
-
         .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; }
         .search-input { padding: 10px 15px; border-radius: 12px; border: 1px solid #cbd5e1; width: 280px; font-size: 14px; background: white; }
-
         .groups-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; margin-bottom: 28px; }
         .group-card { background: white; border-radius: 20px; padding: 20px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04); border: 1px solid #e2e8f0; display: flex; flex-direction: column; justify-content: space-between; }
         .group-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; gap: 10px; }
@@ -217,24 +206,19 @@
         .vacant-badge.zero { background: #e2e8f0; border-color: #cbd5e1; color: #475569; }
         .faulty-badge { background: #fef2f2; border: 1px solid #fca5a5; color: #b91c1c; padding: 4px 10px; border-radius: 10px; font-size: 12px; font-weight: 800; }
         .waitlist-badge { background: #f3e8ff; border: 1px solid #d8b4fe; color: #6b21a8; padding: 4px 10px; border-radius: 10px; font-size: 12px; font-weight: 800; }
-
         .progress-bar-bg { width: 100%; height: 8px; background: #e2e8f0; border-radius: 10px; overflow: hidden; margin-bottom: 14px; }
         .progress-bar-fill { height: 100%; background: #eab308; transition: width 0.3s ease; }
-
         .group-card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
         .btn-manage { flex: 1; background: #f1f5f9; color: var(--primary-dark); border: none; padding: 10px; border-radius: 12px; font-weight: 800; cursor: pointer; font-size: 13px; }
         .btn-manage:hover { background: var(--primary-dark); color: white; }
         .btn-edit-group { background: #e0f2fe; color: #0369a1; border: none; padding: 10px 12px; border-radius: 12px; font-weight: 800; cursor: pointer; font-size: 12px; }
         .btn-delete-group { background: #fee2e2; color: #dc2626; border: none; padding: 10px 12px; border-radius: 12px; font-weight: 700; cursor: pointer; }
-
         .activity-panel { background: white; border-radius: 20px; padding: 20px; border: 1px solid #e2e8f0; margin-bottom: 24px; }
         .activity-item { padding: 10px 14px; border-radius: 12px; background: #f8fafc; border-right: 4px solid var(--primary-blue); margin-bottom: 8px; font-size: 13px; line-height: 1.6; }
         .activity-item strong { color: var(--primary-dark); }
-
         .logs-banner { background: linear-gradient(135deg, #4338ca 0%, #6d28d9 100%); color: white; border-radius: 20px; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
         .app-footer { text-align: center; margin-top: 28px; padding: 16px; color: var(--text-muted); font-size: 14px; font-weight: 700; border-top: 1px solid #e2e8f0; }
         .app-footer span { color: var(--primary-dark); font-weight: 800; }
-
         .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.65); display: none; justify-content: center; align-items: center; z-index: 9999; padding: 18px; }
         .modal-box { background: white; border-radius: 22px; width: 100%; max-width: 960px; max-height: 92vh; overflow-y: auto; padding: 24px; }
         .modal-box.small { max-width: 580px; }
@@ -245,7 +229,6 @@
         .back-btn:hover { background: #cbd5e1; }
         .close-btn { background: #fee2e2; color: #b91c1c; border: none; padding: 7px 14px; border-radius: 10px; font-size: 13px; font-weight: 800; cursor: pointer; transition: 0.2s; }
         .close-btn:hover { background: #fecaca; }
-
         .form-group { margin-bottom: 14px; text-align: right; }
         .form-group label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 14px; }
         .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px 13px; border-radius: 12px; border: 1px solid #cbd5e1; font-size: 14px; }
@@ -254,7 +237,11 @@
         .btn-primary:hover { opacity: 0.93; }
         .btn-secondary { background: #e2e8f0; color: #1e293b; border: none; padding: 7px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
         .btn-secondary:hover { background: #cbd5e1; }
-
+        .jump-row { display: flex; gap: 8px; align-items: center; }
+        .jump-row input { flex: 1; }
+        .jump-btn { background: var(--primary-blue); color: white; border: none; padding: 10px 14px; border-radius: 12px; font-size: 13px; font-weight: 800; cursor: pointer; white-space: nowrap; }
+        .jump-btn:hover { background: var(--primary-dark); }
+        .inline-info { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; padding: 8px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; margin-top: 6px; display: none; text-align: right; }
         .perms-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
@@ -290,20 +277,16 @@
             border-radius: 999px;
             margin: 2px 2px 0 0;
         }
-
         .ext-info-banner { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; padding: 12px 14px; border-radius: 14px; margin-bottom: 14px; font-size: 13px; font-weight: 700; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
         .box-section { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 15px; margin-bottom: 15px; }
         .box-title { font-size: 15px; font-weight: 800; color: var(--primary-dark); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
         .ext-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 11px; }
-
         .group-tabs-bar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
         .group-tab-btn { padding: 10px 18px; border-radius: 12px; border: 2px solid #cbd5e1; background: #f8fafc; color: var(--primary-dark); font-size: 14px; font-weight: 800; cursor: pointer; transition: 0.2s; }
         .group-tab-btn.active { background: var(--primary-dark); color: white; border-color: var(--primary-dark); }
-
         .box-card-item { background: white; border: 1px solid #cbd5e1; border-radius: 16px; padding: 14px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
         .mains-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
         .main-num-chip { background: #eff6ff; border: 1px solid #93c5fd; color: #1e40af; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; }
-
         .ext-item { border-radius: 14px; padding: 11px; text-align: center; cursor: pointer; border: 2px solid transparent; transition: 0.2s; }
         .ext-item.vacant { background: #fef9c3; border-color: #eab308; color: #713f12; }
         .ext-item.reserved { background: #dcfce7; border-color: #16a34a; color: #14532d; }
@@ -314,30 +297,24 @@
         .reserved .ext-status { background: #16a34a; color: white; }
         .faulty .ext-status { background: #dc2626; color: white; }
         .ext-detail { font-size: 11px; font-weight: 700; margin-top: 3px; word-break: break-word; }
-
         .log-table { width: 100%; border-collapse: collapse; font-size: 13px; }
         .log-table th, .log-table td { padding: 9px; border-bottom: 1px solid #e2e8f0; text-align: right; vertical-align: middle; }
         .log-table th { background: #f1f5f9; color: var(--primary-dark); font-weight: 800; }
         .task-input { width: 100%; min-width: 95px; padding: 6px 8px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 12px; }
         .fault-type-badge { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; padding: 4px 8px; border-radius: 8px; font-size: 12px; font-weight: 800; display: inline-block; }
-
         .stat-breakdown-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; margin-bottom: 10px; gap: 10px; flex-wrap: wrap; }
         .stat-breakdown-num { font-size: 16px; font-weight: 800; padding: 4px 12px; border-radius: 10px; }
-
         .waitlist-box { background: #faf5ff; border: 1px solid #e9d5ff; border-radius: 16px; padding: 15px; margin-bottom: 16px; }
         .waitlist-box h4 { color: #6b21a8; font-size: 15px; font-weight: 800; margin-bottom: 10px; }
         .badge-pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 800; }
         .badge-pill.available { background: #dcfce7; color: #166534; }
         .badge-pill.unavailable { background: #fee2e2; color: #991b1b; }
-
         .toast { position: fixed; bottom: 20px; left: 20px; background: #0d8a53; color: white; padding: 12px 20px; border-radius: 12px; font-weight: 700; display: none; z-index: 30000; }
         .hidden-role { display: none !important; }
     </style>
 </head>
 <body>
-
 <div class="toast" id="toastMsg">تمت العملية بنجاح!</div>
-
 <!-- Login Screen -->
 <div class="login-screen" id="loginScreen">
     <div class="login-card">
@@ -345,12 +322,10 @@
         <h1>مجموعات مركز هاتف شين</h1>
         <p>By:Ashraf Bala — تسجيل الدخول إلى النظام</p>
         <div class="inline-error" id="loginError"></div>
-
         <div class="saved-accounts-box" id="savedAccountsBox" style="display:none;">
             <div class="saved-accounts-title">الحسابات المحفوظة على هذا الجهاز (اضغط للدخول السريع):</div>
             <div class="saved-accounts-chips" id="savedAccountsChips"></div>
         </div>
-
         <div class="form-group">
             <label>اسم المستخدم:</label>
             <input type="text" id="loginUsername" autocomplete="username" placeholder="أدخل اسم المستخدم">
@@ -362,7 +337,6 @@
                 <button type="button" id="togglePassVisibility" title="إظهار / إخفاء كلمة المرور" style="position:absolute; left:10px; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; font-size:16px;">👁️</button>
             </div>
         </div>
-
         <div class="remember-row">
             <label class="remember-label">
                 <input type="checkbox" id="rememberCredentialsChk" checked>
@@ -373,11 +347,9 @@
                 <span>بقاء تسجيل الدخول</span>
             </label>
         </div>
-
         <button type="button" class="btn-primary" id="loginSubmitBtn">دخول إلى الموقع</button>
     </div>
 </div>
-
 <div class="container" id="mainAppContainer" style="display:none;">
     <div class="top-bar">
         <div class="top-actions">
@@ -391,16 +363,15 @@
         <div class="brand-title">
             <div>
                 <h2>مجموعات مركز هاتف شين</h2>
-                <small>By:Ashraf Bala V:7.01</small>
+                <small>By:Ashraf Bala</small>
             </div>
             <div class="brand-badge">شين</div>
         </div>
     </div>
-
     <div class="hero-card">
         <div class="hero-text">
             <h1>مجموعات مركز هاتف شين</h1>
-            <p>إدارة المجموعات والعلب والدواخل والحجوزات والأعطال والإمكانيات والمهام </p>
+            <p>إدارة المجموعات والعلب والدواخل والحجوزات والأعطال والإمكانيات والمهام — By:Ashraf Bala</p>
         </div>
         <div class="hero-stats">
             <div class="stat-box" id="statCardGroups" title="اضغط لعرض تفاصيل كل مجموعة">
@@ -425,7 +396,6 @@
             </div>
         </div>
     </div>
-
     <!-- شريط الإجراءات الرئيسية -->
     <div class="action-strip">
         <div class="add-group-bar admin-only" id="cardOpenAddGroup">
@@ -435,7 +405,6 @@
             </div>
             <div class="plus-circle">+</div>
         </div>
-
         <div class="add-group-bar" style="border-color:#0d8a53;" id="cardOpenPossibilities">
             <span class="tg-notif-badge" id="possNotifBadge" style="display:none;">0</span>
             <div>
@@ -444,7 +413,6 @@
             </div>
             <div class="plus-circle" style="background:#0d8a53;">📡</div>
         </div>
-
         <div class="add-group-bar" style="border-color:#0f766e;" id="cardOpenReadyInstall">
             <div>
                 <h3>إمكانيات التركيب لإبلاغ المشترك</h3>
@@ -452,7 +420,6 @@
             </div>
             <div class="plus-circle" style="background:#0f766e;">📞</div>
         </div>
-
         <div class="add-group-bar" style="border-color:#7c3aed;" id="cardOpenTasks">
             <span class="tg-notif-badge" id="tasksNotifBadge" style="display:none;">0</span>
             <div>
@@ -461,7 +428,6 @@
             </div>
             <div class="plus-circle" style="background:#7c3aed;">📝</div>
         </div>
-
         <div class="add-group-bar" style="border-color:#294885;" id="cardOpenAddExt">
             <div>
                 <h3>إضافة داخل جديد</h3>
@@ -470,7 +436,6 @@
             <div class="plus-circle" style="background:#294885;">+</div>
         </div>
     </div>
-
     <div id="groupsSectionWrap">
         <div class="section-header">
             <h2>المجموعات المسجلة</h2>
@@ -478,12 +443,10 @@
         </div>
         <div class="groups-grid" id="groupsGrid"></div>
     </div>
-
     <div class="activity-panel" id="activitySectionWrap">
         <h3 style="margin-bottom:10px; color:var(--primary-dark);">آخر تعديلات الأشخاص على الدواخل والإمكانيات</h3>
         <div id="recentActivityList"></div>
     </div>
-
     <div class="logs-banner" id="bannerOpenLogs">
         <div>
             <h3>سجل التغييرات والحركات الكامل</h3>
@@ -491,12 +454,10 @@
         </div>
         <div style="font-size: 24px;">📋</div>
     </div>
-
     <footer class="app-footer">
         مجموعات مركز هاتف شين — <span>By:Ashraf Bala</span>
     </footer>
 </div>
-
 <!-- Modal 0: تفصيل الإحصائيات -->
 <div class="modal-overlay" id="statBreakdownModal">
     <div class="modal-box">
@@ -513,7 +474,6 @@
         <div id="statBreakdownBody"></div>
     </div>
 </div>
-
 <!-- Modal 1: Add Group -->
 <div class="modal-overlay" id="addGroupModal">
     <div class="modal-box">
@@ -570,7 +530,6 @@
         <button type="button" class="btn-primary" id="btnCreateGroup">حفظ وإضافة المجموعة</button>
     </div>
 </div>
-
 <!-- Modal 1B: Edit Group (Admin) -->
 <div class="modal-overlay" id="editGroupModal">
     <div class="modal-box small">
@@ -605,7 +564,6 @@
         <button type="button" class="btn-primary" id="btnSaveGroupEdit">حفظ التعديل</button>
     </div>
 </div>
-
 <!-- Modal 2: Add Single Extension -->
 <div class="modal-overlay" id="addExtModal">
     <div class="modal-box small">
@@ -640,7 +598,6 @@
         <button type="button" class="btn-primary" id="btnSaveSingleExt">إضافة الداخل</button>
     </div>
 </div>
-
 <!-- Modal 3: Group Details -->
 <div class="modal-overlay" id="groupDetailsModal">
     <div class="modal-box">
@@ -654,18 +611,15 @@
                 <button type="button" class="close-btn" data-close="groupDetailsModal">✕ إغلاق</button>
             </div>
         </div>
-
         <div class="group-tabs-bar">
             <button type="button" class="group-tab-btn active" id="tabBtnMains">🔌 رئيسي (الدواخل)</button>
             <button type="button" class="group-tab-btn" id="tabBtnBoxes">📦 علب (<span id="groupBoxesTabCount">0</span>)</button>
         </div>
-
         <!-- طلبات كشف الإمكانية والانتظار الخاصة بالمجموعة -->
         <div class="waitlist-box" id="groupWaitlistSection">
             <h4>📡 طلبات كشف الإمكانية والانتظار في هذه المجموعة</h4>
             <div id="groupWaitlistContainer"></div>
         </div>
-
         <div id="mainsTabPanel">
             <div class="box-section">
                 <div class="box-title">
@@ -675,7 +629,6 @@
                 <div class="ext-grid" id="extensionsOnlyGrid"></div>
             </div>
         </div>
-
         <div id="boxesTabPanel" style="display:none;">
             <div class="inline-error" id="boxManageError"></div>
             <div class="box-section" id="addBoxFormSection">
@@ -700,7 +653,6 @@
         </div>
     </div>
 </div>
-
 <!-- Modal 4: Edit Extension -->
 <div class="modal-overlay" id="editExtModal">
     <div class="modal-box small">
@@ -726,10 +678,13 @@
             <select id="editExtTargetGroup"></select>
         </div>
         <div class="form-group">
-            <label>رقم الداخل الجديد (اختياري):</label>
-            <input type="number" id="editExtNewNumber" min="1">
+            <label>رقم الداخل (اكتب رقم داخل آخر واضغط Enter أو انتقال للانتقال إليه مباشرة):</label>
+            <div class="jump-row">
+                <input type="number" id="editExtNewNumber" min="1">
+                <button type="button" class="jump-btn" id="btnJumpToExtNumber">🔎 انتقال</button>
+            </div>
+            <div class="inline-info" id="editExtJumpInfo"></div>
         </div>
-
         <div id="reservedFieldsBlock" style="display:none; background:#dcfce7; padding:12px; border-radius:14px; margin-bottom:14px; border:1px solid #86efac;">
             <div class="form-group">
                 <label>نوع الحجز:</label>
@@ -747,7 +702,6 @@
                 <input type="text" id="editExtCopperLabel" placeholder="مثال: نحاسية المصرف">
             </div>
         </div>
-
         <div id="vacantReasonBlock" style="display:none; background:#fef9c3; padding:12px; border-radius:14px; margin-bottom:14px; border:1px solid #fde047;">
             <div class="form-group">
                 <label>سبب الفضاوة / الإتاحة:</label>
@@ -760,22 +714,19 @@
                 </select>
             </div>
         </div>
-
         <div id="faultyFieldsBlock" style="display:none; background:#fee2e2; padding:12px; border-radius:14px; margin-bottom:14px; border:1px solid #fca5a5;">
             <div class="form-group">
                 <label>مشكلة الداخل العطلان (إجباري عند العطل *):</label>
                 <input type="text" id="editExtFaultIssue" placeholder="مثال: أرضي / قطع كبل / تشويش">
             </div>
         </div>
-
         <div class="form-group">
             <label>ملاحظة عامة (إجباري *):</label>
             <input type="text" id="editExtNote" placeholder="اكتب ملاحظة توضيحية...">
         </div>
-        <button type="button" class="btn-primary" id="btnSaveExtChange">حفظ التعديل</button>
+        <button type="button" class="btn-primary" id="btnSaveExtChange">💾 حفظ التعديل (والبقاء هنا)</button>
     </div>
 </div>
-
 <!-- Modal 5: Logs -->
 <div class="modal-overlay" id="logsModal">
     <div class="modal-box">
@@ -803,7 +754,6 @@
         </div>
     </div>
 </div>
-
 <!-- Modal 6: Manage Users & Permissions (Admin) -->
 <div class="modal-overlay" id="usersModal">
     <div class="modal-box small">
@@ -827,7 +777,6 @@
             <label>كلمة المرور (Password):</label>
             <input type="text" id="newPersonPassword" placeholder="مثال: 12345">
         </div>
-
         <div class="form-group" style="margin-bottom:8px;">
             <label>تحديد صلاحيات الشخص (ماذا يرى، يضيف، ويعدّل):</label>
             <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
@@ -850,7 +799,6 @@
                 <label class="perm-check"><input type="checkbox" data-perm="canExportExcel"> تصدير Excel</label>
             </div>
         </div>
-
         <div style="display:flex; gap:8px; margin-bottom:16px;">
             <button type="button" class="btn-primary" id="btnAddPersonUser">إضافة المستخدم بالصلاحيات</button>
             <button type="button" class="btn-secondary" id="btnCancelEditUser" style="display:none; padding:12px 16px;">إلغاء التعديل</button>
@@ -858,7 +806,6 @@
         <div id="usersListContainer"></div>
     </div>
 </div>
-
 <!-- Modal 7: إمكانيات تركيب خط أرضي -->
 <div class="modal-overlay" id="possibilitiesModal">
     <div class="modal-box">
@@ -870,13 +817,11 @@
             </div>
         </div>
         <div class="inline-error" id="possError"></div>
-
         <!-- إشعارات التنفيذ والإبلاغ للأدمن -->
         <div class="exec-alert-box admin-only" id="adminPossExecutionBox" style="display:none;">
             <h4>🔔 إشعارات تنفيذ الإمكانيات وإبلاغ المشتركين:</h4>
             <div id="adminPossExecutionList"></div>
         </div>
-
         <!-- نموذج إرسال طلب كشف إمكانية (للأدمن أو أي مستخدم يملك صلاحية canRequestPossibility) -->
         <div id="possCreatorBox" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:16px; padding:16px; margin-bottom:18px;">
             <strong id="possCreatorTitle" style="display:block; color:var(--primary-dark); font-size:14px; margin-bottom:12px;">➕ إرسال طلب كشف إمكانية تركيب:</strong>
@@ -920,7 +865,6 @@
             </div>
             <button type="button" class="btn-primary" id="btnSavePossibility">إرسال طلب كشف الإمكانية</button>
         </div>
-
         <h4 id="possTableHeading" style="margin-bottom:10px; color:var(--primary-dark);">سجل طلبات الإمكانيات ونتائجها:</h4>
         <div style="overflow-x:auto;">
             <table class="log-table">
@@ -942,7 +886,6 @@
         </div>
     </div>
 </div>
-
 <!-- Modal 8: إمكانيات التركيب لإبلاغ المشترك -->
 <div class="modal-overlay" id="readyInstallModal">
     <div class="modal-box">
@@ -974,7 +917,6 @@
         </div>
     </div>
 </div>
-
 <!-- Modal 9: إنشاء وإدارة مهام المستخدمين -->
 <div class="modal-overlay" id="tasksModal">
     <div class="modal-box wide">
@@ -986,7 +928,6 @@
             </div>
         </div>
         <div class="inline-error" id="taskError"></div>
-
         <div id="adminTaskCreatorBox" class="admin-only" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:16px; padding:16px; margin-bottom:16px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
                 <strong id="taskFormModeTitle" style="color:var(--primary-dark); font-size:15px;">➕ إنشاء مهمة جديدة وإرسالها للمستخدم</strong>
@@ -1020,12 +961,10 @@
             </div>
             <button type="button" class="btn-primary" style="margin-top:14px;" id="btnSaveTaskSheet">حفظ وإرسال المهمة للمستخدم</button>
         </div>
-
         <h4 id="savedTasksSectionTitle" style="margin-bottom:10px; color:var(--primary-dark);">المهام المسجلة والمحفوظة:</h4>
         <div id="savedTasksListContainer"></div>
     </div>
 </div>
-
 <script>
 (function() {
     var FIREBASE_DB_URL = "https://shin-center-default-rtdb.firebaseio.com";
@@ -1037,7 +976,6 @@
         role: "admin",
         permissions: {}
     };
-
     var PERM_KEYS = [
         'canRequestPossibility',
         'canExecutePossibility',
@@ -1052,7 +990,6 @@
         'canViewLogs',
         'canExportExcel'
     ];
-
     var PERM_LABELS = {
         canRequestPossibility: 'طلب إمكانية',
         canExecutePossibility: 'تنفيذ إمكانية',
@@ -1067,18 +1004,18 @@
         canViewLogs: 'رؤية السجل',
         canExportExcel: 'Excel'
     };
-
     var SAVED_ACCOUNTS_KEY = "shin_saved_accounts_list";
     var LAST_CRED_KEY = "shin_last_saved_cred";
     var PERSISTENT_USER_ID_KEY = "shin_persistent_logged_user_id";
     var SEEN_NOTIFS_KEY = "shin_seen_notifs_by_user";
-
+    var LOCAL_META_KEY = "shin_v4_meta";
+    var localUpdatedAt = 0;
+    var pendingCloudSync = false;
     var memoryGroups = [];
     var memoryLogs = [];
     var memoryUsers = [DEFAULT_ADMIN];
     var memoryPossibilities = [];
     var memoryTasks = [];
-
     var currentUser = null;
     var currentGroupId = null;
     var editingGroupId = null;
@@ -1087,40 +1024,33 @@
     var currentExtIndex = null;
     var editingTaskId = null;
     var modalHistory = [];
-
     function byId(id) { return document.getElementById(id); }
-
     function isMainAdmin() {
         return currentUser && currentUser.role === 'admin';
     }
-
     function hasPerm(permKey) {
         if (!currentUser) return false;
         if (isMainAdmin()) return true;
         var p = currentUser.permissions || {};
         return Boolean(p[permKey]);
     }
-
     function showToast(msg) {
         var toast = byId('toastMsg');
         toast.innerText = msg;
         toast.style.display = 'block';
         setTimeout(function() { toast.style.display = 'none'; }, 2600);
     }
-
     function openModal(id, skipHistory) {
         var el = byId(id);
         if (!el) return;
         if (!skipHistory) modalHistory.push(id);
         el.style.display = 'flex';
     }
-
     function closeModal(id) {
         var el = byId(id);
         if (el) el.style.display = 'none';
         modalHistory = modalHistory.filter(function(m) { return m !== id; });
     }
-
     function goBackModal(currentId) {
         closeModal(currentId);
         if (modalHistory.length > 0) {
@@ -1129,34 +1059,29 @@
             if (prevEl) prevEl.style.display = 'flex';
         }
     }
-
     function escapeHtml(text) {
         var div = document.createElement('div');
         div.innerText = text == null ? '' : String(text);
         return div.innerHTML;
     }
-
     function statusLabel(st) {
         if (st === 'vacant') return 'شاغر';
         if (st === 'reserved') return 'محجوز';
         if (st === 'faulty') return 'عاطل';
         return st;
     }
-
     function setSyncBadge(state, text) {
         var el = byId('syncStatus');
         if (!el) return;
         el.className = 'sync-badge ' + state;
         el.innerText = text;
     }
-
     function getSeenMap() {
         try {
             var raw = localStorage.getItem(SEEN_NOTIFS_KEY);
             return raw ? JSON.parse(raw) : {};
         } catch (e) { return {}; }
     }
-
     function getUserSeenBucket() {
         if (!currentUser) return { possIds: [], taskIds: [], execKeys: [] };
         var map = getSeenMap();
@@ -1164,7 +1089,6 @@
         if (!map[key]) map[key] = { possIds: [], taskIds: [], execKeys: [] };
         return map[key];
     }
-
     function markSeenItems(kind, ids) {
         if (!currentUser || !Array.isArray(ids) || ids.length === 0) return;
         try {
@@ -1181,7 +1105,6 @@
             updateNotificationBadges();
         } catch (e) {}
     }
-
     function isAssignedToCurrentUser(item) {
         if (!currentUser || !item) return false;
         if (isMainAdmin()) return true;
@@ -1196,29 +1119,24 @@
         if (myUsername && (aName.toLowerCase() === myUsername || cName.toLowerCase() === myUsername)) return true;
         return false;
     }
-
     function getExecutedPossibilitiesForAdmin() {
         return memoryPossibilities.filter(function(p) {
             return p.executed === true || Boolean(p.executedAt) || p.notified === true || Boolean(p.notifiedAt);
         });
     }
-
     function updateNotificationBadges() {
         var possBadge = byId('possNotifBadge');
         var tasksBadge = byId('tasksNotifBadge');
         if (!possBadge || !tasksBadge || !currentUser) return;
-
         var seen = getUserSeenBucket();
         var possCount = 0;
         var tasksCount = 0;
-
         if (isMainAdmin()) {
             var execList = getExecutedPossibilitiesForAdmin();
             possCount = execList.filter(function(p) {
                 var k = String(p.id) + '_' + String(p.executedAt || '') + '_' + String(p.notifiedAt || '');
                 return seen.execKeys.indexOf(k) === -1;
             }).length;
-
             tasksCount = memoryTasks.filter(function(t) {
                 var hasUserRepair = Array.isArray(t.rows) && t.rows.some(function(r) { return Boolean(r.repairDetail); });
                 var tKey = String(t.id) + '_' + (hasUserRepair ? 'replied' : 'new');
@@ -1232,14 +1150,11 @@
                 return seen.taskIds.indexOf(String(t.id)) === -1;
             }).length;
         }
-
         possBadge.style.display = possCount > 0 ? 'inline-flex' : 'none';
         if (possCount > 0) possBadge.innerText = String(possCount);
-
         tasksBadge.style.display = tasksCount > 0 ? 'inline-flex' : 'none';
         if (tasksCount > 0) tasksBadge.innerText = String(tasksCount);
     }
-
     function getSavedAccounts() {
         try {
             var raw = localStorage.getItem(SAVED_ACCOUNTS_KEY);
@@ -1247,7 +1162,6 @@
             return Array.isArray(parsed) ? parsed : [];
         } catch (e) { return []; }
     }
-
     function saveAccountCredential(userObj, password) {
         try {
             var list = getSavedAccounts();
@@ -1261,7 +1175,6 @@
             localStorage.setItem(LAST_CRED_KEY, JSON.stringify(entry));
         } catch (e) {}
     }
-
     function removeSavedAccount(username) {
         try {
             var list = getSavedAccounts().filter(function(item) {
@@ -1271,7 +1184,6 @@
             renderSavedAccountsUI();
         } catch (e) {}
     }
-
     function renderSavedAccountsUI() {
         var box = byId('savedAccountsBox');
         var chipsContainer = byId('savedAccountsChips');
@@ -1286,7 +1198,6 @@
                 }
             }
         } catch (e) {}
-
         if (!list || list.length === 0) { box.style.display = 'none'; return; }
         box.style.display = 'block';
         chipsContainer.innerHTML = '';
@@ -1310,8 +1221,39 @@
             chipsContainer.appendChild(chip);
         });
     }
-
+    function readLocalMeta() {
+        try {
+            var raw = localStorage.getItem(LOCAL_META_KEY);
+            var meta = raw ? JSON.parse(raw) : {};
+            localUpdatedAt = Number(meta.updatedAt) || 0;
+            pendingCloudSync = Boolean(meta.pendingCloudSync);
+        } catch (e) {
+            localUpdatedAt = 0;
+            pendingCloudSync = false;
+        }
+    }
+    function writeLocalMeta(ts, pending) {
+        localUpdatedAt = Number(ts) || Date.now();
+        pendingCloudSync = Boolean(pending);
+        try {
+            localStorage.setItem(LOCAL_META_KEY, JSON.stringify({
+                updatedAt: localUpdatedAt,
+                pendingCloudSync: pendingCloudSync
+            }));
+        } catch (e) {}
+    }
+    function buildPayload() {
+        return {
+            updatedAt: localUpdatedAt || Date.now(),
+            groups: memoryGroups,
+            logs: memoryLogs,
+            users: memoryUsers,
+            possibilities: memoryPossibilities,
+            tasks: memoryTasks
+        };
+    }
     function loadLocalFallback() {
+        readLocalMeta();
         try {
             var lg = localStorage.getItem('shin_v4_groups');
             var ll = localStorage.getItem('shin_v4_logs');
@@ -1329,35 +1271,54 @@
         } catch (e) {}
         ensureAdminExists();
     }
-
     function ensureAdminExists() {
         if (!memoryUsers.some(function(u) { return u.id === 'admin'; })) {
             memoryUsers.unshift(DEFAULT_ADMIN);
         }
     }
-
+    async function pushToCloud(payload) {
+        var res = await fetch(FIREBASE_DB_URL + '/shin_data.json', {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+        if (!res.ok) {
+            throw new Error('HTTP ' + res.status);
+        }
+    }
     async function fetchCloudData() {
         setSyncBadge('loading', '⏳ جاري المزامنة...');
+        readLocalMeta();
         try {
             var res = await fetch(FIREBASE_DB_URL + '/shin_data.json');
+            if (!res.ok) throw new Error('HTTP ' + res.status);
             var data = await res.json();
-            if (data && typeof data === 'object') {
+            var cloudUpdatedAt = (data && typeof data === 'object') ? (Number(data.updatedAt) || 0) : 0;
+            var hasLocalData = memoryGroups.length > 0 || memoryLogs.length > 0 || memoryPossibilities.length > 0 || memoryTasks.length > 0;
+            if (pendingCloudSync && hasLocalData && localUpdatedAt >= cloudUpdatedAt) {
+                await pushToCloud(buildPayload());
+                writeLocalMeta(localUpdatedAt, false);
+                setSyncBadge('', '🟢 تمت مزامنة التعديلات');
+            } else if (data && typeof data === 'object' && (!hasLocalData || cloudUpdatedAt >= localUpdatedAt)) {
                 memoryGroups = Array.isArray(data.groups) ? data.groups : [];
                 memoryLogs = Array.isArray(data.logs) ? data.logs : [];
                 memoryPossibilities = Array.isArray(data.possibilities) ? data.possibilities : [];
                 memoryTasks = Array.isArray(data.tasks) ? data.tasks : [];
                 if (Array.isArray(data.users) && data.users.length > 0) memoryUsers = data.users;
+                ensureAdminExists();
+                writeLocalMeta(cloudUpdatedAt || Date.now(), false);
+                localStorage.setItem('shin_v4_groups', JSON.stringify(memoryGroups));
+                localStorage.setItem('shin_v4_logs', JSON.stringify(memoryLogs));
+                localStorage.setItem('shin_v4_users', JSON.stringify(memoryUsers));
+                localStorage.setItem('shin_v4_possibilities', JSON.stringify(memoryPossibilities));
+                localStorage.setItem('shin_v4_tasks', JSON.stringify(memoryTasks));
+                setSyncBadge('', '🟢 متصل أونلاين');
+            } else {
+                setSyncBadge('error', '🟡 محفوظ محلياً (بانتظار السحابة)');
             }
-            ensureAdminExists();
-            localStorage.setItem('shin_v4_groups', JSON.stringify(memoryGroups));
-            localStorage.setItem('shin_v4_logs', JSON.stringify(memoryLogs));
-            localStorage.setItem('shin_v4_users', JSON.stringify(memoryUsers));
-            localStorage.setItem('shin_v4_possibilities', JSON.stringify(memoryPossibilities));
-            localStorage.setItem('shin_v4_tasks', JSON.stringify(memoryTasks));
-            setSyncBadge('', '🟢 متصل أونلاين');
         } catch (err) {
             loadLocalFallback();
-            setSyncBadge('error', '🔴 وضع محلي (تعذر السحابة)');
+            setSyncBadge('error', '🔴 محفوظ محلياً (تعذر السحابة)');
         }
         if (currentUser) {
             var refreshed = memoryUsers.find(function(u) { return u.id === currentUser.id; });
@@ -1366,35 +1327,25 @@
             renderAll();
         }
     }
-
     async function saveData() {
         ensureAdminExists();
+        var nowTs = Date.now();
+        writeLocalMeta(nowTs, true);
         localStorage.setItem('shin_v4_groups', JSON.stringify(memoryGroups));
         localStorage.setItem('shin_v4_logs', JSON.stringify(memoryLogs));
         localStorage.setItem('shin_v4_users', JSON.stringify(memoryUsers));
         localStorage.setItem('shin_v4_possibilities', JSON.stringify(memoryPossibilities));
         localStorage.setItem('shin_v4_tasks', JSON.stringify(memoryTasks));
         if (currentUser) renderAll();
-
         setSyncBadge('loading', '⏳ جاري الحفظ...');
         try {
-            await fetch(FIREBASE_DB_URL + '/shin_data.json', {
-                method: 'PUT',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                    groups: memoryGroups,
-                    logs: memoryLogs,
-                    users: memoryUsers,
-                    possibilities: memoryPossibilities,
-                    tasks: memoryTasks
-                })
-            });
+            await pushToCloud(buildPayload());
+            writeLocalMeta(nowTs, false);
             setSyncBadge('', '🟢 محفوظ أونلاين');
         } catch (err) {
             setSyncBadge('error', '🔴 محفوظ محلياً فقط');
         }
     }
-
     function handleLogin() {
         var uName = byId('loginUsername').value.trim();
         var uPass = byId('loginPassword').value.trim();
@@ -1416,19 +1367,16 @@
         }
         if (byId('rememberCredentialsChk').checked) saveAccountCredential(matched, uPass);
         else removeSavedAccount(matched.username);
-
         currentUser = matched;
         sessionStorage.setItem('shin_logged_user_id', matched.id);
         if (byId('autoLoginChk').checked) localStorage.setItem(PERSISTENT_USER_ID_KEY, matched.id);
         else localStorage.removeItem(PERSISTENT_USER_ID_KEY);
-
         byId('loginScreen').style.display = 'none';
         byId('mainAppContainer').style.display = 'block';
         applyRoleUI();
         renderAll();
         showToast('أهلاً بك ' + (matched.fullName || matched.username));
     }
-
     function handleLogout() {
         currentUser = null;
         sessionStorage.removeItem('shin_logged_user_id');
@@ -1437,27 +1385,22 @@
         byId('loginScreen').style.display = 'flex';
         renderSavedAccountsUI();
     }
-
     function applyRoleUI() {
         if (!currentUser) return;
         var adminMode = isMainAdmin();
         byId('currentUserBadge').innerText = 'المستخدم: ' + (currentUser.fullName || currentUser.username) + (adminMode ? ' (أدمن)' : ' (محدود/مخصص)');
-
         document.querySelectorAll('.admin-only').forEach(function(el) {
             el.classList.toggle('hidden-role', !adminMode);
         });
-
         byId('cardOpenPossibilities').style.display = (adminMode || hasPerm('canRequestPossibility') || hasPerm('canExecutePossibility')) ? 'flex' : 'none';
         byId('cardOpenReadyInstall').style.display = (adminMode || hasPerm('canViewReadyInstall')) ? 'flex' : 'none';
         byId('cardOpenTasks').style.display = (adminMode || hasPerm('canViewTasks') || hasPerm('canUpdateTaskRepair')) ? 'flex' : 'none';
         byId('cardOpenAddExt').style.display = (adminMode || hasPerm('canAddExtension')) ? 'flex' : 'none';
         byId('btnExportExcel').style.display = (adminMode || hasPerm('canExportExcel')) ? 'inline-block' : 'none';
         byId('bannerOpenLogs').style.display = (adminMode || hasPerm('canViewLogs')) ? 'flex' : 'none';
-
         var showGroups = adminMode || hasPerm('canViewGroups');
         byId('groupsSectionWrap').style.display = showGroups ? 'block' : 'none';
         byId('activitySectionWrap').style.display = (adminMode || hasPerm('canViewLogs')) ? 'block' : 'none';
-
         if (adminMode) {
             byId('possCardTitle').innerText = 'إرسال ومتابعة الإمكانيات';
             byId('possCardDesc').innerText = 'طلبات الكشف، التنفيذ، وإشعارات الإبلاغ';
@@ -1469,7 +1412,6 @@
         }
         updateNotificationBadges();
     }
-
     function getWaitlistForGroup(group) {
         return memoryPossibilities.filter(function(p) {
             if (p.availability === 'available') return false;
@@ -1478,21 +1420,17 @@
             return false;
         });
     }
-
     function getAllWaitlistCount() {
         return memoryPossibilities.filter(function(p) { return p.availability !== 'available'; }).length;
     }
-
     function getReadyInstallCount() {
         return memoryPossibilities.filter(function(p) { return p.availability === 'available'; }).length;
     }
-
     function getVisibleTasksForCurrentUser() {
         if (!currentUser) return [];
         if (isMainAdmin()) return memoryTasks;
         return memoryTasks.filter(function(t) { return isAssignedToCurrentUser(t); });
     }
-
     function renderAll() {
         renderGroups();
         renderRecentActivity();
@@ -1502,14 +1440,11 @@
         if (badgeEl) badgeEl.innerText = isMainAdmin() ? memoryTasks.length : getVisibleTasksForCurrentUser().length;
         updateNotificationBadges();
     }
-
     function renderGroups() {
         var grid = byId('groupsGrid');
         var q = byId('searchInput').value.trim().toLowerCase();
         grid.innerHTML = '';
-
         var totalVacant = 0, totalReserved = 0, totalFaulty = 0;
-
         memoryGroups.forEach(function(group) {
             var vCount = group.extensions.filter(function(e) { return e.status === 'vacant'; }).length;
             var rCount = group.extensions.filter(function(e) { return e.status === 'reserved'; }).length;
@@ -1517,24 +1452,19 @@
             var total = group.extensions.length;
             var boxesLen = Array.isArray(group.boxes) ? group.boxes.length : 0;
             var groupWaitlist = getWaitlistForGroup(group);
-
             totalVacant += vCount; totalReserved += rCount; totalFaulty += fCount;
-
             var matchSearch = !q ||
                 (group.name && group.name.toLowerCase().indexOf(q) !== -1) ||
                 (group.code && String(group.code).toLowerCase().indexOf(q) !== -1) ||
                 (group.cableNumber && String(group.cableNumber).toLowerCase().indexOf(q) !== -1) ||
                 (group.location && group.location.toLowerCase().indexOf(q) !== -1);
             if (!matchSearch) return;
-
             var pct = total > 0 ? (vCount / total) * 100 : 0;
             var card = document.createElement('div');
             card.className = 'group-card';
-
             var cableInfo = (group.cableNumber || group.cableRoute)
                 ? '<div style="font-size:12px; color:#0f766e; font-weight:700; margin-top:4px;">🔌 كبل: ' + escapeHtml(group.cableNumber || '-') + (group.cableRoute ? (' | مسار: ' + escapeHtml(group.cableRoute)) : '') + '</div>'
                 : '';
-
             card.innerHTML =
                 '<div class="group-card-top">' +
                     '<div>' +
@@ -1553,20 +1483,16 @@
                         '<div class="waitlist-badge">انتظار: ' + groupWaitlist.length + '</div>' +
                     '</div>' +
                 '</div>';
-
             var bottomDiv = document.createElement('div');
             bottomDiv.innerHTML = '<div class="progress-bar-bg"><div class="progress-bar-fill" style="width:' + pct + '%"></div></div>';
-
             var actionsDiv = document.createElement('div');
             actionsDiv.className = 'group-card-actions';
-
             var manageBtn = document.createElement('button');
             manageBtn.type = 'button';
             manageBtn.className = 'btn-manage';
             manageBtn.innerText = 'رئيسي وعلب المجموعة';
             manageBtn.addEventListener('click', function() { openGroupDetails(group.id); });
             actionsDiv.appendChild(manageBtn);
-
             if (isMainAdmin()) {
                 var editGrpBtn = document.createElement('button');
                 editGrpBtn.type = 'button';
@@ -1574,7 +1500,6 @@
                 editGrpBtn.innerText = '✏️ تعديل';
                 editGrpBtn.addEventListener('click', function() { openEditGroupModal(group.id); });
                 actionsDiv.appendChild(editGrpBtn);
-
                 var delBtn = document.createElement('button');
                 delBtn.type = 'button';
                 delBtn.className = 'btn-delete-group';
@@ -1586,7 +1511,6 @@
             card.appendChild(bottomDiv);
             grid.appendChild(card);
         });
-
         byId('totalGroupsStat').innerText = memoryGroups.length;
         byId('totalVacantStat').innerText = totalVacant;
         byId('totalReservedStat').innerText = totalReserved;
@@ -1595,7 +1519,6 @@
             grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:35px; color:var(--text-muted);">لا توجد مجموعات مسجلة حالياً.</div>';
         }
     }
-
     function renderRecentActivity() {
         var box = byId('recentActivityList');
         if (!memoryLogs || memoryLogs.length === 0) {
@@ -1608,7 +1531,6 @@
                 '<strong>' + escapeHtml(log.status) + '</strong> <span style="color:var(--text-muted);">(' + escapeHtml(log.reason) + ' — ' + escapeHtml(log.date) + ')</span></div>';
         }).join('');
     }
-
     // --- Group Creation & Editing ---
     function openAddGroupModal() {
         if (!isMainAdmin()) return;
@@ -1624,7 +1546,6 @@
         rebuildBoxLocationsInputs();
         openModal('addGroupModal');
     }
-
     function rebuildBoxLocationsInputs() {
         var count = Math.min(50, Math.max(0, parseInt(byId('newGroupBoxesCount').value, 10) || 0));
         var container = byId('boxLocationsContainer');
@@ -1640,12 +1561,10 @@
             container.appendChild(div);
         }
     }
-
     function parseMainsList(rawStr) {
         if (!rawStr) return [];
         return String(rawStr).split(/[,،\s\-]+/).map(function(s) { return s.trim(); }).filter(Boolean);
     }
-
     function createGroup() {
         var name = byId('newGroupName').value.trim();
         var code = byId('newGroupCode').value.trim();
@@ -1655,14 +1574,12 @@
         var boxesCount = parseInt(byId('newGroupBoxesCount').value, 10);
         var extCount = parseInt(byId('newGroupExtensionsCount').value, 10);
         var defaultStatus = byId('newGroupDefaultStatus').value;
-
         if (!name || isNaN(boxesCount) || boxesCount < 0 || isNaN(extCount) || extCount < 1) {
             var err = byId('addGroupError');
             err.innerText = 'يرجى إدخال اسم المجموعة وعدد الدواخل بشكل صحيح.';
             err.style.display = 'block';
             return;
         }
-
         var boxes = [];
         var locInputs = document.querySelectorAll('.box-loc-input');
         var mainsInputs = document.querySelectorAll('.box-mains-input');
@@ -1675,7 +1592,6 @@
                 mains: mainsInputs[b - 1] ? parseMainsList(mainsInputs[b - 1].value) : []
             });
         }
-
         var extensions = [];
         for (var i = 1; i <= extCount; i++) {
             extensions.push({
@@ -1686,7 +1602,6 @@
                 lastUpdatedBy: currentUser.fullName || currentUser.username
             });
         }
-
         memoryGroups.push({
             id: Date.now() + Math.floor(Math.random() * 10000),
             name: name,
@@ -1697,7 +1612,6 @@
             boxes: boxes,
             extensions: extensions
         });
-
         memoryLogs.unshift({
             date: new Date().toLocaleString('ar-SY'),
             userName: currentUser.fullName || currentUser.username,
@@ -1706,12 +1620,10 @@
             status: 'جديد',
             reason: 'كبل: ' + (cableNumber || '-') + ' | مسار: ' + (cableRoute || '-')
         });
-
         closeModal('addGroupModal');
         saveData();
         showToast('تمت إضافة المجموعة "' + name + '" بنجاح');
     }
-
     function openEditGroupModal(groupId) {
         if (!isMainAdmin()) return;
         var grp = memoryGroups.find(function(g) { return g.id === groupId; });
@@ -1725,7 +1637,6 @@
         byId('editGroupLocationInput').value = grp.location || '';
         openModal('editGroupModal');
     }
-
     function saveGroupEdit() {
         if (!isMainAdmin() || !editingGroupId) return;
         var grp = memoryGroups.find(function(g) { return g.id === editingGroupId; });
@@ -1742,7 +1653,6 @@
         grp.cableNumber = byId('editGroupCableNumberInput').value.trim();
         grp.cableRoute = byId('editGroupCableRouteInput').value.trim();
         grp.location = byId('editGroupLocationInput').value.trim() || 'غير محدد';
-
         memoryLogs.unshift({
             date: new Date().toLocaleString('ar-SY'),
             userName: currentUser.fullName || currentUser.username,
@@ -1755,14 +1665,12 @@
         saveData();
         showToast('تم تعديل بيانات المجموعة');
     }
-
     function deleteGroup(groupId) {
         if (!isMainAdmin() || !confirm('هل أنت متأكد من حذف هذه المجموعة؟')) return;
         memoryGroups = memoryGroups.filter(function(g) { return g.id !== groupId; });
         saveData();
         showToast('تم حذف المجموعة');
     }
-
     // --- Add Single Extension ---
     function openAddExtensionModal() {
         if (!isMainAdmin() && !hasPerm('canAddExtension')) return;
@@ -1775,7 +1683,6 @@
         byId('addExtNoteInput').value = '';
         openModal('addExtModal');
     }
-
     function addSingleExtension() {
         var gid = parseInt(byId('addExtGroupSelect').value, 10);
         var st = byId('addExtStatusSelect').value;
@@ -1803,7 +1710,6 @@
         saveData();
         showToast('تمت إضافة الداخل #' + extNum);
     }
-
     // --- Group Details ---
     function switchGroupTab(tabName) {
         currentGroupTab = tabName;
@@ -1812,7 +1718,6 @@
         byId('mainsTabPanel').style.display = tabName === 'mains' ? 'block' : 'none';
         byId('boxesTabPanel').style.display = tabName === 'boxes' ? 'block' : 'none';
     }
-
     function openGroupDetails(groupId, defaultTab) {
         currentGroupId = groupId;
         switchGroupTab(defaultTab || 'mains');
@@ -1820,26 +1725,21 @@
         renderGroupDetailsContent(groupId);
         openModal('groupDetailsModal');
     }
-
     function renderGroupDetailsContent(groupId) {
         var grp = memoryGroups.find(function(g) { return g.id === groupId; });
         if (!grp) return;
         if (!Array.isArray(grp.boxes)) grp.boxes = [];
-
         var vCount = grp.extensions.filter(function(e) { return e.status === 'vacant'; }).length;
         var rCount = grp.extensions.filter(function(e) { return e.status === 'reserved'; }).length;
         var fCount = grp.extensions.filter(function(e) { return e.status === 'faulty'; }).length;
         var groupWaitlist = getWaitlistForGroup(grp);
-
         byId('detailGroupTitle').innerText = grp.name + (grp.code ? (' [' + grp.code + ']') : '') + ' — ' + (grp.location || '');
         byId('detailGroupSummary').innerText =
             'كبل: ' + (grp.cableNumber || '-') + ' | مسار: ' + (grp.cableRoute || '-') +
             ' | دواخل: ' + grp.extensions.length + ' | علب: ' + grp.boxes.length +
             ' | شاغر: ' + vCount + ' | محجوز: ' + rCount + ' | عاطل: ' + fCount;
-
         byId('groupBoxesTabCount').innerText = grp.boxes.length;
         byId('mainsSummaryCounts').innerHTML = 'شاغر: ' + vCount + ' | <span style="color:#dc2626;">عاطل: ' + fCount + '</span>';
-
         var wlContainer = byId('groupWaitlistContainer');
         if (groupWaitlist.length === 0) {
             wlContainer.innerHTML = '<div style="font-size:13px; color:#6b21a8;">لا توجد طلبات كشف أو انتظار على هذه المجموعة حالياً.</div>';
@@ -1852,7 +1752,6 @@
                     return '<tr><td><strong>' + escapeHtml(w.name) + '</strong></td><td>' + escapeHtml(w.createdBy || '-') + '</td><td>' + escapeHtml(w.mobile || w.nearPhone || '-') + '</td><td>' + stBadge + '</td><td>' + escapeHtml(w.reason || '-') + '</td></tr>';
                 }).join('') + '</tbody></table></div>';
         }
-
         var extGrid = byId('extensionsOnlyGrid');
         extGrid.innerHTML = '';
         grp.extensions.forEach(function(item, idx) {
@@ -1871,10 +1770,8 @@
             card.innerHTML = '<div class="ext-num">داخل #' + item.number + '</div><div class="ext-status">' + statusLabel(item.status) + '</div><div class="ext-detail">' + escapeHtml(detailText) + '</div>';
             extGrid.appendChild(card);
         });
-
         renderGroupBoxesList(grp);
     }
-
     function renderGroupBoxesList(grp) {
         var container = byId('groupBoxesListContainer');
         container.innerHTML = '';
@@ -1892,7 +1789,6 @@
                 : '<div style="font-size:12px; color:var(--text-muted); margin-top:6px;">لا توجد أرقام رئيسيات محددة.</div>';
             card.innerHTML = '<div style="flex:1;"><div style="font-size:16px; font-weight:800; color:var(--primary-dark);">📦 ' + escapeHtml(box.boxName || ('علبة #' + (bIdx + 1))) + '</div>' +
                 '<div style="font-size:13px; color:var(--text-muted);">📍 الموقع: <strong>' + escapeHtml(box.location || 'غير محدد') + '</strong></div>' + chipsHtml + '</div>';
-
             if (canManage) {
                 var rightDiv = document.createElement('div');
                 rightDiv.style.cssText = 'display:flex; flex-direction:column; gap:8px; min-width:220px;';
@@ -1932,7 +1828,6 @@
             container.appendChild(card);
         });
     }
-
     function addBoxToCurrentGroup() {
         if (!isMainAdmin() && !hasPerm('canManageBoxes')) return;
         var grp = memoryGroups.find(function(g) { return g.id === currentGroupId; });
@@ -1959,12 +1854,15 @@
         renderGroupDetailsContent(grp.id);
         showToast('تمت إضافة العلبة');
     }
-
-    function openEditExtModal(extIndex) {
-        currentExtIndex = extIndex;
-        var grp = memoryGroups.find(function(g) { return g.id === currentGroupId; });
-        var ext = grp.extensions[extIndex];
+    function populateEditExtFields(grp, ext, keepNote, jumpMsg) {
         byId('editExtError').style.display = 'none';
+        var infoEl = byId('editExtJumpInfo');
+        if (jumpMsg) {
+            infoEl.innerText = jumpMsg;
+            infoEl.style.display = 'block';
+        } else {
+            infoEl.style.display = 'none';
+        }
         byId('editExtTitle').innerText = 'تعديل داخل #' + ext.number;
         byId('editExtLocationInfo').innerHTML = '<span>المجموعة: ' + escapeHtml(grp.name) + '</span><span>الحالة: ' + statusLabel(ext.status) + '</span>';
         byId('editExtStatus').value = ext.status;
@@ -1976,25 +1874,47 @@
         byId('editExtPhoneNumber').value = ext.phoneNumber || '';
         byId('editExtCopperLabel').value = ext.copperLabel || 'نحاسية المصرف';
         byId('editExtFaultIssue').value = ext.faultIssue || '';
-        byId('editExtNote').value = '';
+        if (!keepNote) byId('editExtNote').value = '';
         toggleReserveTypeUI();
         onStatusChangeUI();
+    }
+    function openEditExtModal(extIndex) {
+        currentExtIndex = extIndex;
+        var grp = memoryGroups.find(function(g) { return g.id === currentGroupId; });
+        if (!grp || !grp.extensions[extIndex]) return;
+        var ext = grp.extensions[extIndex];
+        populateEditExtFields(grp, ext, false, '');
         openModal('editExtModal');
     }
-
+    function jumpToExtensionByNumber(showNotFoundToast) {
+        var targetGroupId = parseInt(byId('editExtTargetGroup').value, 10) || currentGroupId;
+        var grp = memoryGroups.find(function(g) { return g.id === targetGroupId; });
+        if (!grp) return;
+        var num = parseInt(byId('editExtNewNumber').value, 10);
+        if (isNaN(num) || num <= 0) return;
+        var foundIdx = grp.extensions.findIndex(function(e) { return Number(e.number) === num; });
+        if (foundIdx !== -1) {
+            currentGroupId = grp.id;
+            currentExtIndex = foundIdx;
+            populateEditExtFields(grp, grp.extensions[foundIdx], false, 'تم الانتقال إلى داخل #' + num + ' في مجموعة ' + grp.name);
+        } else {
+            var infoEl = byId('editExtJumpInfo');
+            infoEl.innerText = 'الداخل #' + num + ' غير موجود في ' + grp.name + ' — عند الحفظ سيتم اعتماد الرقم للداخل الحالي.';
+            infoEl.style.display = 'block';
+            if (showNotFoundToast) showToast('الداخل #' + num + ' غير موجود بعد');
+        }
+    }
     function toggleReserveTypeUI() {
         var rType = byId('editExtReserveType').value;
         byId('phoneNumberGroup').style.display = rType === 'phone' ? 'block' : 'none';
         byId('copperDetailsGroup').style.display = rType === 'copper' ? 'block' : 'none';
     }
-
     function onStatusChangeUI() {
         var st = byId('editExtStatus').value;
         byId('reservedFieldsBlock').style.display = st === 'reserved' ? 'block' : 'none';
         byId('vacantReasonBlock').style.display = st === 'vacant' ? 'block' : 'none';
         byId('faultyFieldsBlock').style.display = st === 'faulty' ? 'block' : 'none';
     }
-
     function saveExtensionChange() {
         var note = byId('editExtNote').value.trim();
         var newStatus = byId('editExtStatus').value;
@@ -2010,7 +1930,6 @@
         var oldNum = ext.number;
         var targetGroup = memoryGroups.find(function(g) { return g.id === parseInt(byId('editExtTargetGroup').value, 10); });
         var newNum = parseInt(byId('editExtNewNumber').value, 10) || oldNum;
-
         ext.reserveType = newStatus === 'reserved' ? byId('editExtReserveType').value : '';
         ext.phoneNumber = (newStatus === 'reserved' && ext.reserveType === 'phone') ? byId('editExtPhoneNumber').value.trim() : '';
         ext.copperLabel = (newStatus === 'reserved' && ext.reserveType === 'copper') ? (byId('editExtCopperLabel').value.trim() || 'نحاسية المصرف') : '';
@@ -2019,11 +1938,12 @@
         ext.status = newStatus;
         ext.lastReason = note;
         ext.lastUpdatedBy = currentUser.fullName || currentUser.username;
-
         if (targetGroup.id !== oldGroup.id) {
             oldGroup.extensions.splice(currentExtIndex, 1);
             targetGroup.extensions.push(ext);
         }
+        currentGroupId = targetGroup.id;
+        currentExtIndex = targetGroup.extensions.indexOf(ext);
         memoryLogs.unshift({
             date: new Date().toLocaleString('ar-SY'),
             userName: currentUser.fullName || currentUser.username,
@@ -2033,18 +1953,16 @@
             reason: note
         });
         saveData();
-        closeModal('editExtModal');
-        openGroupDetails(targetGroup.id, 'mains');
-        showToast('تم حفظ التعديل');
+        renderGroupDetailsContent(targetGroup.id);
+        populateEditExtFields(targetGroup, ext, false, '✅ تم حفظ التعديل على داخل #' + newNum + ' — يمكنك المتابعة أو كتابة رقم داخل آخر.');
+        showToast('تم حفظ التعديل (النافذة ما زالت مفتوحة)');
     }
-
     // --- Possibilities & Subscriber Notification ---
     function buildDoneByBadge(executorName, timeText) {
         if (!executorName) return '';
         return '<div class="done-by-box"><span class="done-by-title">✅ تم تنفيذها من قبل</span><span class="done-by-user">' + escapeHtml(executorName) + '</span>' +
             (timeText ? '<small style="color:#047857;">' + escapeHtml(timeText) + '</small>' : '') + '</div>';
     }
-
     function openPossibilitiesModal() {
         byId('possError').style.display = 'none';
         var canReq = isMainAdmin() || hasPerm('canRequestPossibility');
@@ -2054,19 +1972,16 @@
         byId('possCreatorTitle').innerText = isMainAdmin()
             ? '➕ إرسال طلب إمكانية تركيب:'
             : '📡 إرسال طلب كشف إمكانية تركيب إلى الإدارة والمجموعة:';
-
         var aSel = byId('possAssigneeSelect');
         var nonAdminUsers = memoryUsers.filter(function(u) { return u.role !== 'admin'; });
         aSel.innerHTML = '<option value="">-- الإدارة / تلقائي --</option>' + nonAdminUsers.map(function(u) {
             return '<option value="' + escapeHtml(u.id) + '" data-name="' + escapeHtml(u.fullName || u.username) + '">' + escapeHtml(u.fullName || u.username) + '</option>';
         }).join('');
-
         byId('possGroupSelect').innerHTML = memoryGroups.length === 0
             ? '<option value="">-- لا توجد مجموعات --</option>'
             : memoryGroups.map(function(g) {
                 return '<option value="' + g.id + '">' + escapeHtml(g.name) + (g.code ? (' [' + escapeHtml(g.code) + ']') : '') + '</option>';
             }).join('');
-
         byId('possName').value = '';
         byId('possNearPhone').value = '';
         byId('possMobile').value = '';
@@ -2074,10 +1989,8 @@
         byId('possReason').value = '';
         byId('possReasonGroup').style.display = 'none';
         byId('possAvailability').value = isMainAdmin() ? 'available' : 'pending';
-
         renderAdminExecutionsBox();
         renderPossibilitiesTable();
-
         if (isMainAdmin()) {
             var keys = getExecutedPossibilitiesForAdmin().map(function(p) {
                 return String(p.id) + '_' + String(p.executedAt || '') + '_' + String(p.notifiedAt || '');
@@ -2089,7 +2002,6 @@
         }
         openModal('possibilitiesModal');
     }
-
     function renderAdminExecutionsBox() {
         var box = byId('adminPossExecutionBox');
         var listEl = byId('adminPossExecutionList');
@@ -2107,7 +2019,6 @@
             '</div>';
         }).join('');
     }
-
     function savePossibility() {
         if (!isMainAdmin() && !hasPerm('canRequestPossibility')) return;
         var name = byId('possName').value.trim();
@@ -2117,7 +2028,6 @@
         var groupId = byId('possGroupSelect').value;
         var availability = isMainAdmin() ? byId('possAvailability').value : 'pending';
         var reason = byId('possReason').value.trim();
-
         if (!name || (!nearPhone && !mobile)) {
             var err = byId('possError');
             err.innerText = 'يرجى إدخال اسم المشترك ورقم الهاتف القريب أو الموبايل.';
@@ -2130,13 +2040,11 @@
             err2.style.display = 'block';
             return;
         }
-
         var aSel = byId('possAssigneeSelect');
         var assigneeId = isMainAdmin() ? aSel.value : '';
         var assigneeName = isMainAdmin() && aSel.selectedIndex > 0 ? (aSel.options[aSel.selectedIndex].getAttribute('data-name') || '') : 'الإدارة';
         var grp = memoryGroups.find(function(g) { return String(g.id) === String(groupId); });
         var groupName = grp ? grp.name : 'غير محدد';
-
         memoryPossibilities.unshift({
             id: 'poss_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
             date: new Date().toLocaleString('ar-SY'),
@@ -2160,7 +2068,6 @@
             createdById: currentUser.id,
             createdBy: currentUser.fullName || currentUser.username
         });
-
         memoryLogs.unshift({
             date: new Date().toLocaleString('ar-SY'),
             userName: currentUser.fullName || currentUser.username,
@@ -2169,12 +2076,10 @@
             status: 'طلب جديد',
             reason: 'مجموعة: ' + groupName
         });
-
         saveData();
         renderPossibilitiesTable();
         showToast('تم إرسال طلب كشف الإمكانية بنجاح');
     }
-
     function togglePossibilityAvailability(possId, newState) {
         if (!isMainAdmin() && !hasPerm('canExecutePossibility')) {
             showToast('ليس لديك صلاحية تنفيذ الإمكانيات');
@@ -2194,11 +2099,9 @@
             item.availability = 'pending';
             item.reason = 'بانتظار الكشف';
         }
-
         item.executed = true;
         item.executedBy = currentUser.fullName || currentUser.username;
         item.executedAt = new Date().toLocaleString('ar-SY');
-
         memoryLogs.unshift({
             date: item.executedAt,
             userName: item.executedBy,
@@ -2207,13 +2110,11 @@
             status: newState === 'available' ? 'تتوفر إمكانية' : (newState === 'unavailable' ? 'لا تتوفر' : 'قيد الكشف'),
             reason: item.reason
         });
-
         saveData();
         renderPossibilitiesTable();
         renderAdminExecutionsBox();
         showToast('تم تحديث نتيجة الإمكانية');
     }
-
     function renderPossibilitiesTable() {
         var tbody = byId('possibilitiesTableBody');
         var adminMode = isMainAdmin();
@@ -2221,27 +2122,22 @@
         var list = adminMode
             ? memoryPossibilities
             : memoryPossibilities.filter(function(p) { return isAssignedToCurrentUser(p) || hasPerm('canExecutePossibility'); });
-
         if (list.length === 0) {
             tbody.innerHTML = '<tr><td colspan="9" style="text-align:center; padding:18px; color:var(--text-muted);">لا توجد طلبات إمكانيات مسجلة.</td></tr>';
             return;
         }
-
         tbody.innerHTML = list.map(function(p) {
             var statusHtml = p.availability === 'available'
                 ? '<span class="badge-pill available">✅ تتوفر إمكانية</span>'
                 : (p.availability === 'unavailable'
                     ? '<span class="badge-pill unavailable">❌ لا تتوفر (انتظار)</span><br><small style="color:#b91c1c; font-weight:700;">' + escapeHtml(p.reason || '') + '</small>'
                     : '<span class="badge-pill" style="background:#fef3c7; color:#92400e;">⏳ بانتظار الكشف</span>');
-
             var notifiedHtml = p.notified
                 ? '<br><small style="color:#0f766e; font-weight:800;">📞 تم إبلاغ المشترك (' + escapeHtml(p.notifiedBy || '') + ')</small>'
                 : '';
-
             var execBadge = p.executed && adminMode
                 ? '<div style="margin-top:4px;">' + buildDoneByBadge(p.executedBy || p.assignee, p.executedAt) + '</div>'
                 : '';
-
             var actionCell = canExec
                 ? '<select class="task-input" data-poss-toggle="' + p.id + '">' +
                     '<option value="pending"' + (p.availability === 'pending' ? ' selected' : '') + '>قيد الكشف</option>' +
@@ -2249,7 +2145,6 @@
                     '<option value="unavailable"' + (p.availability === 'unavailable' ? ' selected' : '') + '>لا تتوفر إمكانية</option>' +
                   '</select>'
                 : '<span style="font-size:12px; color:#64748b; font-weight:700;">بانتظار التنفيذ</span>';
-
             return '<tr>' +
                 '<td><strong>' + escapeHtml(p.name) + '</strong></td>' +
                 '<td>' + escapeHtml(p.createdBy || '-') + '</td>' +
@@ -2262,14 +2157,12 @@
                 '<td>' + actionCell + '</td>' +
             '</tr>';
         }).join('');
-
         tbody.querySelectorAll('[data-poss-toggle]').forEach(function(sel) {
             sel.addEventListener('change', function() {
                 togglePossibilityAvailability(sel.getAttribute('data-poss-toggle'), sel.value);
             });
         });
     }
-
     function openReadyInstallModal() {
         var tbody = byId('readyInstallTableBody');
         var canNotify = isMainAdmin() || hasPerm('canNotifySubscriber');
@@ -2294,7 +2187,6 @@
                     '</td>' +
                 '</tr>';
             }).join('');
-
             tbody.querySelectorAll('[data-notify-id]').forEach(function(btn) {
                 btn.addEventListener('click', function() {
                     var pid = btn.getAttribute('data-notify-id');
@@ -2320,7 +2212,6 @@
         }
         openModal('readyInstallModal');
     }
-
     // --- Tasks ---
     function resetTaskCreatorForm() {
         editingTaskId = null;
@@ -2335,7 +2226,6 @@
         byId('taskDraftRowsBody').innerHTML = '';
         addTaskDraftRow();
     }
-
     function openTasksModal() {
         byId('taskError').style.display = 'none';
         byId('adminTaskCreatorBox').classList.toggle('hidden-role', !isMainAdmin());
@@ -2354,7 +2244,6 @@
         renderSavedTasks();
         openModal('tasksModal');
     }
-
     function addTaskDraftRow(r) {
         r = r || {};
         var tbody = byId('taskDraftRowsBody');
@@ -2382,7 +2271,6 @@
         tr.querySelector('.btn-del-draft-row').addEventListener('click', function() { if (tbody.children.length > 1) tr.remove(); });
         tbody.appendChild(tr);
     }
-
     function saveTaskSheet() {
         if (!isMainAdmin()) return;
         var aSel = byId('taskAssigneeSelect');
@@ -2430,7 +2318,6 @@
         renderSavedTasks();
         showToast('تم حفظ المهمة');
     }
-
     function renderSavedTasks() {
         var container = byId('savedTasksListContainer');
         var adminMode = isMainAdmin();
@@ -2462,7 +2349,6 @@
             }
             headerDiv.appendChild(rightControls);
             card.appendChild(headerDiv);
-
             var rowsHtml = task.rows.map(function(r) {
                 var repairCell = '';
                 if (adminMode) {
@@ -2476,7 +2362,6 @@
                 return '<tr><td>' + escapeHtml(r.subName || '-') + '</td><td>' + escapeHtml(r.landline || '-') + '</td><td>' + escapeHtml(r.groupName || '-') + '</td><td><span class="fault-type-badge">' + escapeHtml(r.faultType || '-') + '</span></td><td>' + repairCell + '</td></tr>';
             }).join('');
             card.innerHTML += '<div style="overflow-x:auto;"><table class="log-table"><thead><tr><th>المشترك</th><th>الأرضي</th><th>المجموعة</th><th>نوع العطل</th><th>كيفية الإصلاح</th></tr></thead><tbody>' + rowsHtml + '</tbody></table></div>';
-
             if (!adminMode && canUpdateRepair) {
                 var saveBtn = document.createElement('button');
                 saveBtn.type = 'button'; saveBtn.className = 'btn-primary'; saveBtn.style.marginTop = '10px';
@@ -2503,7 +2388,6 @@
             container.appendChild(card);
         });
     }
-
     // --- Users & Permissions ---
     function setPermCheckboxes(permsObj) {
         document.querySelectorAll('#userPermsGrid input[data-perm]').forEach(function(chk) {
@@ -2511,7 +2395,6 @@
             chk.checked = Boolean(permsObj && permsObj[k]);
         });
     }
-
     function readPermCheckboxes() {
         var obj = {};
         document.querySelectorAll('#userPermsGrid input[data-perm]').forEach(function(chk) {
@@ -2519,7 +2402,6 @@
         });
         return obj;
     }
-
     function resetUserForm() {
         editingUserId = null;
         byId('usersModalTitle').innerText = 'إدارة الأشخاص والصلاحيات';
@@ -2530,7 +2412,6 @@
         byId('newPersonPassword').value = '';
         setPermCheckboxes({ canRequestPossibility: true });
     }
-
     function openUsersModal() {
         if (!isMainAdmin()) return;
         byId('usersError').style.display = 'none';
@@ -2538,7 +2419,6 @@
         renderUsersList();
         openModal('usersModal');
     }
-
     function savePersonUser() {
         var fullName = byId('newPersonFullName').value.trim();
         var username = byId('newPersonUsername').value.trim();
@@ -2546,13 +2426,11 @@
         var perms = readPermCheckboxes();
         var err = byId('usersError');
         err.style.display = 'none';
-
         if (!fullName || !username || !password) {
             err.innerText = 'يرجى تعبئة الاسم واسم المستخدم وكلمة المرور.';
             err.style.display = 'block';
             return;
         }
-
         if (editingUserId) {
             var u = memoryUsers.find(function(x) { return x.id === editingUserId; });
             if (u) {
@@ -2567,7 +2445,6 @@
             showToast('تم تحديث صلاحيات المستخدم');
             return;
         }
-
         if (memoryUsers.some(function(u) { return (u.username || '').toLowerCase() === username.toLowerCase(); })) {
             err.innerText = 'اسم المستخدم موجود مسبقاً.';
             err.style.display = 'block';
@@ -2579,7 +2456,6 @@
         renderUsersList();
         showToast('تمت إضافة المستخدم بالصلاحيات المحددة');
     }
-
     function renderUsersList() {
         var c = byId('usersListContainer');
         c.innerHTML = '';
@@ -2596,7 +2472,6 @@
                 '<div style="display:flex; gap:6px;">' +
                     (u.role === 'admin' ? '' : '<button type="button" class="btn-secondary u-edit-btn">✏️ صلاحيات</button><button type="button" class="btn-secondary u-del-btn" style="background:#fee2e2; color:#b91c1c;">حذف</button>') +
                 '</div></div><div style="margin-top:6px;">' + (tags || '<small style="color:#94a3b8;">بدون صلاحيات إضافية</small>') + '</div>';
-
             if (u.role !== 'admin') {
                 row.querySelector('.u-edit-btn').addEventListener('click', function() {
                     editingUserId = u.id;
@@ -2618,7 +2493,6 @@
             c.appendChild(row);
         });
     }
-
     function openLogsModal() {
         if (!isMainAdmin() && !hasPerm('canViewLogs')) return;
         byId('logsTableBody').innerHTML = memoryLogs.length === 0
@@ -2628,7 +2502,6 @@
             }).join('');
         openModal('logsModal');
     }
-
     function exportToExcelCSV() {
         if (!isMainAdmin() && !hasPerm('canExportExcel')) return;
         var rows = [['المجموعة', 'الرمز', 'الكبل', 'المسار', 'الموقع', 'رقم الداخل', 'الحالة', 'الملاحظة']];
@@ -2643,7 +2516,6 @@
         a.download = 'shin_center_groups.csv';
         a.click();
     }
-
     function bindEvents() {
         byId('loginSubmitBtn').addEventListener('click', handleLogin);
         byId('loginPassword').addEventListener('keydown', function(e) { if (e.key === 'Enter') handleLogin(); });
@@ -2655,28 +2527,31 @@
         byId('btnOpenUsers').addEventListener('click', openUsersModal);
         byId('btnExportExcel').addEventListener('click', exportToExcelCSV);
         byId('btnRefreshCloud').addEventListener('click', fetchCloudData);
-
         byId('cardOpenAddGroup').addEventListener('click', openAddGroupModal);
         byId('cardOpenPossibilities').addEventListener('click', openPossibilitiesModal);
         byId('cardOpenReadyInstall').addEventListener('click', openReadyInstallModal);
         byId('cardOpenTasks').addEventListener('click', openTasksModal);
         byId('cardOpenAddExt').addEventListener('click', openAddExtensionModal);
         byId('bannerOpenLogs').addEventListener('click', openLogsModal);
-
         byId('searchInput').addEventListener('input', renderGroups);
         byId('newGroupBoxesCount').addEventListener('input', rebuildBoxLocationsInputs);
         byId('btnCreateGroup').addEventListener('click', createGroup);
         byId('btnSaveGroupEdit').addEventListener('click', saveGroupEdit);
         byId('btnSaveSingleExt').addEventListener('click', addSingleExtension);
-
         byId('tabBtnMains').addEventListener('click', function() { switchGroupTab('mains'); });
         byId('tabBtnBoxes').addEventListener('click', function() { switchGroupTab('boxes'); });
         byId('btnAddBoxToGroup').addEventListener('click', addBoxToCurrentGroup);
-
         byId('editExtStatus').addEventListener('change', onStatusChangeUI);
         byId('editExtReserveType').addEventListener('change', toggleReserveTypeUI);
+        byId('btnJumpToExtNumber').addEventListener('click', function() { jumpToExtensionByNumber(true); });
+        byId('editExtNewNumber').addEventListener('keydown', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                jumpToExtensionByNumber(true);
+            }
+        });
+        byId('editExtNewNumber').addEventListener('change', function() { jumpToExtensionByNumber(false); });
         byId('btnSaveExtChange').addEventListener('click', saveExtensionChange);
-
         byId('btnPresetRequestOnly').addEventListener('click', function() { setPermCheckboxes({ canRequestPossibility: true }); });
         byId('btnPresetAll').addEventListener('click', function() {
             var all = {}; PERM_KEYS.forEach(function(k) { all[k] = true; }); setPermCheckboxes(all);
@@ -2684,7 +2559,6 @@
         byId('btnPresetNone').addEventListener('click', function() { setPermCheckboxes({}); });
         byId('btnAddPersonUser').addEventListener('click', savePersonUser);
         byId('btnCancelEditUser').addEventListener('click', resetUserForm);
-
         byId('btnBackFromEditExt').addEventListener('click', function() {
             closeModal('editExtModal');
             if (currentGroupId) openGroupDetails(currentGroupId, 'mains');
@@ -2695,15 +2569,23 @@
         document.querySelectorAll('[data-close]').forEach(function(btn) {
             btn.addEventListener('click', function() { closeModal(btn.getAttribute('data-close')); });
         });
-
         byId('possAvailability').addEventListener('change', function() {
             byId('possReasonGroup').style.display = this.value === 'unavailable' ? 'block' : 'none';
         });
         byId('btnSavePossibility').addEventListener('click', savePossibility);
         byId('btnAddTaskDraftRow').addEventListener('click', function() { addTaskDraftRow(); });
         byId('btnSaveTaskSheet').addEventListener('click', saveTaskSheet);
+        window.addEventListener('online', function() {
+            if (pendingCloudSync) fetchCloudData();
+        });
+        window.addEventListener('beforeunload', function() {
+            if (pendingCloudSync && navigator.sendBeacon) {
+                try {
+                    navigator.sendBeacon(FIREBASE_DB_URL + '/shin_data.json', JSON.stringify(buildPayload()));
+                } catch (e) {}
+            }
+        });
     }
-
     loadLocalFallback();
     renderSavedAccountsUI();
     bindEvents();
