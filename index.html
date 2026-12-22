@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مجموعات مركز هاتف شين –By: Ashraf Bala V7.0 </title>
+    <title>مجموعات مركز هاتف شين - By:Ashraf BalaV7.01</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -79,21 +79,9 @@
             accent-color: var(--primary-dark);
             cursor: pointer;
         }
-        .saved-accounts-box {
-            margin-bottom: 14px;
-            text-align: right;
-        }
-        .saved-accounts-title {
-            font-size: 12px;
-            font-weight: 800;
-            color: var(--text-muted);
-            margin-bottom: 6px;
-        }
-        .saved-accounts-chips {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px;
-        }
+        .saved-accounts-box { margin-bottom: 14px; text-align: right; }
+        .saved-accounts-title { font-size: 12px; font-weight: 800; color: var(--text-muted); margin-bottom: 6px; }
+        .saved-accounts-chips { display: flex; flex-wrap: wrap; gap: 6px; }
         .saved-chip {
             background: #eff6ff;
             border: 1px solid #bfdbfe;
@@ -107,9 +95,7 @@
             gap: 6px;
             cursor: pointer;
         }
-        .saved-chip:hover {
-            background: #dbeafe;
-        }
+        .saved-chip:hover { background: #dbeafe; }
         .saved-chip-del {
             background: #fee2e2;
             color: #b91c1c;
@@ -190,12 +176,7 @@
             padding: 12px 14px;
             margin-bottom: 16px;
         }
-        .exec-alert-box h4 {
-            color: #065f46;
-            font-size: 14px;
-            font-weight: 800;
-            margin-bottom: 8px;
-        }
+        .exec-alert-box h4 { color: #065f46; font-size: 14px; font-weight: 800; margin-bottom: 8px; }
         .exec-alert-item {
             background: #ffffff;
             border: 1px solid #a7f3d0;
@@ -218,16 +199,8 @@
             line-height: 1.5;
             text-align: right;
         }
-        .done-by-title {
-            font-weight: 800;
-            color: #047857;
-            display: block;
-        }
-        .done-by-user {
-            font-weight: 800;
-            color: #1e293b;
-            display: block;
-        }
+        .done-by-title { font-weight: 800; color: #047857; display: block; }
+        .done-by-user { font-weight: 800; color: #1e293b; display: block; }
 
         .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; }
         .search-input { padding: 10px 15px; border-radius: 12px; border: 1px solid #cbd5e1; width: 280px; font-size: 14px; background: white; }
@@ -236,6 +209,7 @@
         .group-card { background: white; border-radius: 20px; padding: 20px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04); border: 1px solid #e2e8f0; display: flex; flex-direction: column; justify-content: space-between; }
         .group-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; gap: 10px; }
         .group-name { font-size: 18px; font-weight: 800; color: var(--primary-dark); }
+        .group-code-pill { display: inline-block; background: #dbeafe; color: #1e40af; font-size: 12px; font-weight: 800; padding: 2px 9px; border-radius: 8px; margin-right: 6px; }
         .group-loc { display: inline-block; background: #f1f5f9; color: #334155; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 8px; margin-top: 5px; }
         .group-meta { font-size: 13px; color: var(--text-muted); margin-top: 8px; line-height: 1.7; }
         .mini-counts { display: flex; gap: 6px; flex-direction: column; text-align: center; }
@@ -263,7 +237,7 @@
 
         .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.65); display: none; justify-content: center; align-items: center; z-index: 9999; padding: 18px; }
         .modal-box { background: white; border-radius: 22px; width: 100%; max-width: 960px; max-height: 92vh; overflow-y: auto; padding: 24px; }
-        .modal-box.small { max-width: 520px; }
+        .modal-box.small { max-width: 580px; }
         .modal-box.wide { max-width: 1180px; }
         .modal-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 14px; margin-bottom: 18px; gap: 10px; flex-wrap: wrap; }
         .modal-nav-btns { display: flex; align-items: center; gap: 8px; }
@@ -280,6 +254,42 @@
         .btn-primary:hover { opacity: 0.93; }
         .btn-secondary { background: #e2e8f0; color: #1e293b; border: none; padding: 7px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
         .btn-secondary:hover { background: #cbd5e1; }
+
+        .perms-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 8px;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 12px;
+            margin-bottom: 14px;
+        }
+        .perm-check {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: #1e293b;
+            background: white;
+            border: 1px solid #e2e8f0;
+            padding: 7px 10px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .perm-check input { width: 16px; height: 16px; accent-color: var(--primary-dark); cursor: pointer; }
+        .perm-tag {
+            display: inline-block;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            color: #1e40af;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 999px;
+            margin: 2px 2px 0 0;
+        }
 
         .ext-info-banner { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; padding: 12px 14px; border-radius: 14px; margin-bottom: 14px; font-size: 13px; font-weight: 700; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
         .box-section { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 15px; margin-bottom: 15px; }
@@ -299,7 +309,6 @@
         .ext-item.reserved { background: #dcfce7; border-color: #16a34a; color: #14532d; }
         .ext-item.faulty { background: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
         .ext-num { font-size: 15px; font-weight: 800; }
-        .ext-box-tag { font-size: 11px; font-weight: 700; margin-bottom: 5px; opacity: 0.9; }
         .ext-status { font-size: 11px; font-weight: 800; padding: 2px 9px; border-radius: 8px; display: inline-block; margin-bottom: 6px; }
         .vacant .ext-status { background: #eab308; color: #1e293b; }
         .reserved .ext-status { background: #16a34a; color: white; }
@@ -334,7 +343,7 @@
     <div class="login-card">
         <div class="login-logo">شين</div>
         <h1>مجموعات مركز هاتف شين</h1>
-        <p>By:Ashraf Bala V:7.0 — تسجيل الدخول إلى النظام</p>
+        <p>By:Ashraf Bala — تسجيل الدخول إلى النظام</p>
         <div class="inline-error" id="loginError"></div>
 
         <div class="saved-accounts-box" id="savedAccountsBox" style="display:none;">
@@ -374,7 +383,7 @@
         <div class="top-actions">
             <span class="sync-badge loading" id="syncStatus">⏳ جاري الاتصال بالسحابة...</span>
             <span class="role-badge" id="currentUserBadge">الحساب: الأدمن الرئيسي</span>
-            <button type="button" class="icon-btn admin-only" id="btnOpenUsers">👥 إدارة الأشخاص</button>
+            <button type="button" class="icon-btn admin-only" id="btnOpenUsers">👥 إدارة الأشخاص والصلاحيات</button>
             <button type="button" class="icon-btn green" id="btnExportExcel">📊 تصدير Excel</button>
             <button type="button" class="icon-btn" id="btnRefreshCloud">🔄 تحديث</button>
             <button type="button" class="icon-btn red" id="btnLogout">🚪 خروج</button>
@@ -382,7 +391,7 @@
         <div class="brand-title">
             <div>
                 <h2>مجموعات مركز هاتف شين</h2>
-                <small>By:Ashraf Bala V7.0</small>
+                <small>By:Ashraf Bala V:7.01</small>
             </div>
             <div class="brand-badge">شين</div>
         </div>
@@ -400,15 +409,15 @@
             </div>
             <div class="stat-box" id="statCardVacant" title="اضغط لعرض عدد الشواغر في كل مجموعة">
                 <span id="totalVacantStat" style="color: #fde047;">0</span>
-                <small>شاغر </small>
+                <small>شاغر (أصفر)</small>
             </div>
             <div class="stat-box" id="statCardReserved" title="اضغط لعرض عدد المحجوز في كل مجموعة">
                 <span id="totalReservedStat" style="color: #4ade80;">0</span>
-                <small>محجوز</small>
+                <small>محجوز (أخضر)</small>
             </div>
             <div class="stat-box" id="statCardFaulty" title="اضغط لعرض عدد العواطل في كل مجموعة">
                 <span id="totalFaultyStat" style="color: #f87171;">0</span>
-                <small>عاطل</small>
+                <small>عاطل (أحمر)</small>
             </div>
             <div class="stat-box" id="statCardWaitlist" title="اضغط لعرض جميع طلبات الانتظار">
                 <span id="totalWaitlistStat" style="color: #e9d5ff;">0</span>
@@ -422,7 +431,7 @@
         <div class="add-group-bar admin-only" id="cardOpenAddGroup">
             <div>
                 <h3>إضافة مجموعة جديدة</h3>
-                <p>الاسم/الرقم، الموقع، الدواخل، والعلب</p>
+                <p>الاسم، الرمز، الكبل ومساره، الدواخل، والعلب</p>
             </div>
             <div class="plus-circle">+</div>
         </div>
@@ -431,7 +440,7 @@
             <span class="tg-notif-badge" id="possNotifBadge" style="display:none;">0</span>
             <div>
                 <h3 id="possCardTitle">إمكانيات</h3>
-                <p id="possCardDesc">إرسال وتنفيذ طلبات إمكانية تركيب خط أرضي</p>
+                <p id="possCardDesc">طلب كشف إمكانية وتنفيذها ومتابعة الإبلاغ</p>
             </div>
             <div class="plus-circle" style="background:#0d8a53;">📡</div>
         </div>
@@ -462,28 +471,29 @@
         </div>
     </div>
 
-    <div class="section-header">
-        <h2>المجموعات المسجلة</h2>
-        <input type="text" class="search-input" id="searchInput" placeholder="🔍 ابحث عن اسم مجموعة أو موقع...">
+    <div id="groupsSectionWrap">
+        <div class="section-header">
+            <h2>المجموعات المسجلة</h2>
+            <input type="text" class="search-input" id="searchInput" placeholder="🔍 ابحث عن اسم مجموعة أو رمز أو كبل أو موقع...">
+        </div>
+        <div class="groups-grid" id="groupsGrid"></div>
     </div>
 
-    <div class="groups-grid" id="groupsGrid"></div>
-
-    <div class="activity-panel">
-        <h3 style="margin-bottom:10px; color:var(--primary-dark);">آخر تعديلات الأشخاص على الدواخل</h3>
+    <div class="activity-panel" id="activitySectionWrap">
+        <h3 style="margin-bottom:10px; color:var(--primary-dark);">آخر تعديلات الأشخاص على الدواخل والإمكانيات</h3>
         <div id="recentActivityList"></div>
     </div>
 
     <div class="logs-banner" id="bannerOpenLogs">
         <div>
             <h3>سجل التغييرات والحركات الكامل</h3>
-            <p>عرض كافة الحركات: من قام بالتعديل، المجموعة، العلبة، الداخل، الحالة، الرقم/النحاسية أو العطل، والسبب</p>
+            <p>عرض كافة الحركات: من قام بالتعديل، المجموعة، العلبة، الداخل، الإمكانيات، الإبلاغ، والسبب</p>
         </div>
         <div style="font-size: 24px;">📋</div>
     </div>
 
     <footer class="app-footer">
-        مجموعات مركز هاتف شين — <span>By:Ashraf Bala V7.0</span>
+        مجموعات مركز هاتف شين — <span>By:Ashraf Bala</span>
     </footer>
 </div>
 
@@ -517,12 +527,24 @@
         <div class="inline-error" id="addGroupError"></div>
         <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px;">
             <div class="form-group">
-                <label>اسم أو رقم المجموعة:</label>
-                <input type="text" id="newGroupName" placeholder="مثال: مجموعة 1">
+                <label>اسم المجموعة:</label>
+                <input type="text" id="newGroupName" placeholder="مثال: الربيع / وسط شين">
+            </div>
+            <div class="form-group">
+                <label>رمز المجموعة:</label>
+                <input type="text" id="newGroupCode" placeholder="مثال: G-01 أو 105">
+            </div>
+            <div class="form-group">
+                <label>رقم الكبل (اختياري):</label>
+                <input type="text" id="newGroupCableNumber" placeholder="مثال: كبل 14">
+            </div>
+            <div class="form-group">
+                <label>مسار الكبل (اختياري):</label>
+                <input type="text" id="newGroupCableRoute" placeholder="مثال: من المقسم حتى مفرق الأطباء">
             </div>
             <div class="form-group">
                 <label>موقع المجموعة:</label>
-                <input type="text" id="newGroupLocation" placeholder="مثال: شارع الأطباء / وسط شين">
+                <input type="text" id="newGroupLocation" placeholder="مثال: شارع الأطباء">
             </div>
             <div class="form-group">
                 <label>عدد العلب في المجموعة:</label>
@@ -535,9 +557,9 @@
             <div class="form-group">
                 <label>الحالة الافتراضية للدواخل:</label>
                 <select id="newGroupDefaultStatus">
-                    <option value="vacant">شاغر </option>
-                    <option value="reserved">محجوز </option>
-                    <option value="faulty">عاطل</option>
+                    <option value="vacant">شاغر (أصفر)</option>
+                    <option value="reserved">محجوز (أخضر)</option>
+                    <option value="faulty">عاطل (أحمر)</option>
                 </select>
             </div>
         </div>
@@ -549,11 +571,11 @@
     </div>
 </div>
 
-<!-- Modal 1B: Edit Group Name/Number & Location (Admin) -->
+<!-- Modal 1B: Edit Group (Admin) -->
 <div class="modal-overlay" id="editGroupModal">
     <div class="modal-box small">
         <div class="modal-header">
-            <h3>✏️ تعديل اسم / رقم المجموعة</h3>
+            <h3>✏️ تعديل بيانات المجموعة</h3>
             <div class="modal-nav-btns">
                 <button type="button" class="back-btn" data-back="editGroupModal">↩ رجوع</button>
                 <button type="button" class="close-btn" data-close="editGroupModal">✕ إغلاق</button>
@@ -561,8 +583,20 @@
         </div>
         <div class="inline-error" id="editGroupError"></div>
         <div class="form-group">
-            <label>اسم أو رقم المجموعة:</label>
-            <input type="text" id="editGroupNameInput" placeholder="مثال: مجموعة 5 أو الربيع">
+            <label>اسم المجموعة:</label>
+            <input type="text" id="editGroupNameInput" placeholder="مثال: الربيع">
+        </div>
+        <div class="form-group">
+            <label>رمز المجموعة:</label>
+            <input type="text" id="editGroupCodeInput" placeholder="مثال: G-01">
+        </div>
+        <div class="form-group">
+            <label>رقم الكبل (اختياري):</label>
+            <input type="text" id="editGroupCableNumberInput" placeholder="مثال: كبل 14">
+        </div>
+        <div class="form-group">
+            <label>مسار الكبل (اختياري):</label>
+            <input type="text" id="editGroupCableRouteInput" placeholder="مثال: من المقسم حتى مفرق الأطباء">
         </div>
         <div class="form-group">
             <label>موقع المجموعة:</label>
@@ -588,15 +622,15 @@
             <select id="addExtGroupSelect"></select>
         </div>
         <div class="form-group">
-            <label>رقم الداخل (اختياري - يُملأ تلقائياً إذا تُرك فارغاً):</label>
+            <label>رقم الداخل (اختياري):</label>
             <input type="number" id="addExtNumberInput" min="1" placeholder="مثال: 25">
         </div>
         <div class="form-group">
             <label>الحالة الأولية:</label>
             <select id="addExtStatusSelect">
-                <option value="vacant">شاغر</option>
-                <option value="reserved">محجوز </option>
-                <option value="faulty">عاطل</option>
+                <option value="vacant">شاغر (أصفر)</option>
+                <option value="reserved">محجوز (أخضر)</option>
+                <option value="faulty">عاطل (أحمر)</option>
             </select>
         </div>
         <div class="form-group">
@@ -607,7 +641,7 @@
     </div>
 </div>
 
-<!-- Modal 3: Group Details (تبويب رئيسي | تبويب علب) -->
+<!-- Modal 3: Group Details -->
 <div class="modal-overlay" id="groupDetailsModal">
     <div class="modal-box">
         <div class="modal-header">
@@ -626,8 +660,9 @@
             <button type="button" class="group-tab-btn" id="tabBtnBoxes">📦 علب (<span id="groupBoxesTabCount">0</span>)</button>
         </div>
 
+        <!-- طلبات كشف الإمكانية والانتظار الخاصة بالمجموعة -->
         <div class="waitlist-box" id="groupWaitlistSection">
-            <h4>⏳ طلبات الانتظار في هذه المجموعة (لا تتوفر إمكانية)</h4>
+            <h4>📡 طلبات كشف الإمكانية والانتظار في هذه المجموعة</h4>
             <div id="groupWaitlistContainer"></div>
         </div>
 
@@ -643,15 +678,12 @@
 
         <div id="boxesTabPanel" style="display:none;">
             <div class="inline-error" id="boxManageError"></div>
-
-            <div class="box-section admin-only" id="addBoxFormSection">
-                <div class="box-title">
-                    <span>➕ إضافة علبة جديدة وتحديد أرقام الرئيسيات فيها</span>
-                </div>
+            <div class="box-section" id="addBoxFormSection">
+                <div class="box-title"><span>➕ إضافة علبة جديدة وتحديد أرقام الرئيسيات فيها</span></div>
                 <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:12px;">
                     <div class="form-group" style="margin-bottom:0;">
                         <label>اسم / رقم العلبة:</label>
-                        <input type="text" id="newBoxNameInput" placeholder="مثال: علبة #1 أو علبة جامع شين">
+                        <input type="text" id="newBoxNameInput" placeholder="مثال: علبة #1">
                     </div>
                     <div class="form-group" style="margin-bottom:0;">
                         <label>موقع العلبة:</label>
@@ -664,7 +696,6 @@
                 </div>
                 <button type="button" class="btn-primary" style="margin-top:12px;" id="btnAddBoxToGroup">إضافة العلبة</button>
             </div>
-
             <div id="groupBoxesListContainer"></div>
         </div>
     </div>
@@ -685,9 +716,9 @@
         <div class="form-group">
             <label>الحالة الجديدة للداخل:</label>
             <select id="editExtStatus">
-                <option value="vacant">شاغر </option>
-                <option value="reserved">محجوز </option>
-                <option value="faulty">عاطل </option>
+                <option value="vacant">شاغر (أصفر)</option>
+                <option value="reserved">محجوز (أخضر)</option>
+                <option value="faulty">عاطل (أحمر)</option>
             </select>
         </div>
         <div class="form-group">
@@ -709,7 +740,7 @@
             </div>
             <div class="form-group" id="phoneNumberGroup">
                 <label>الرقم الأرضي المحجوز:</label>
-                <input type="text" id="editExtPhoneNumber" placeholder="مثال: 031-xxxxxxx أو رقم المشترك">
+                <input type="text" id="editExtPhoneNumber" placeholder="مثال: 031-xxxxxxx">
             </div>
             <div class="form-group" id="copperDetailsGroup" style="display:none;">
                 <label>بيان النحاسية:</label>
@@ -723,7 +754,7 @@
                 <select id="editExtVacateReason">
                     <option value="إلغاء اشتراك">إلغاء اشتراك</option>
                     <option value="نقل اشتراك">نقل اشتراك</option>
-                    <option value="تم إصلاح العطل">تم إصلاح العطل (تحويل من عاطل إلى شاغر)</option>
+                    <option value="تم إصلاح العطل">تم إصلاح العطل</option>
                     <option value="تحرير خط">تحرير خط</option>
                     <option value="أخرى">سبب آخر</option>
                 </select>
@@ -733,7 +764,7 @@
         <div id="faultyFieldsBlock" style="display:none; background:#fee2e2; padding:12px; border-radius:14px; margin-bottom:14px; border:1px solid #fca5a5;">
             <div class="form-group">
                 <label>مشكلة الداخل العطلان (إجباري عند العطل *):</label>
-                <input type="text" id="editExtFaultIssue" placeholder="مثال: أرضي / قطع كبل / تشويش / تماس">
+                <input type="text" id="editExtFaultIssue" placeholder="مثال: أرضي / قطع كبل / تشويش">
             </div>
         </div>
 
@@ -773,11 +804,11 @@
     </div>
 </div>
 
-<!-- Modal 6: Manage Users (Admin) -->
+<!-- Modal 6: Manage Users & Permissions (Admin) -->
 <div class="modal-overlay" id="usersModal">
     <div class="modal-box small">
         <div class="modal-header">
-            <h3>إدارة الأشخاص وكلمات المرور</h3>
+            <h3 id="usersModalTitle">إدارة الأشخاص والصلاحيات</h3>
             <div class="modal-nav-btns">
                 <button type="button" class="back-btn" data-back="usersModal">↩ رجوع</button>
                 <button type="button" class="close-btn" data-close="usersModal">✕ إغلاق</button>
@@ -796,7 +827,34 @@
             <label>كلمة المرور (Password):</label>
             <input type="text" id="newPersonPassword" placeholder="مثال: 12345">
         </div>
-        <button type="button" class="btn-primary" style="margin-bottom:16px;" id="btnAddPersonUser">إضافة المستخدم</button>
+
+        <div class="form-group" style="margin-bottom:8px;">
+            <label>تحديد صلاحيات الشخص (ماذا يرى، يضيف، ويعدّل):</label>
+            <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+                <button type="button" class="btn-secondary" id="btnPresetRequestOnly">📡 طلب كشف إمكانية فقط</button>
+                <button type="button" class="btn-secondary" id="btnPresetAll">✅ كل الصلاحيات</button>
+                <button type="button" class="btn-secondary" id="btnPresetNone">⬜ تفريغ</button>
+            </div>
+            <div class="perms-grid" id="userPermsGrid">
+                <label class="perm-check"><input type="checkbox" data-perm="canRequestPossibility" checked> إرسال طلب كشف إمكانية</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canExecutePossibility"> تنفيذ الإمكانيات (تتوفر/لا)</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canViewReadyInstall"> رؤية إمكانيات التركيب</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canNotifySubscriber"> تأكيد إبلاغ المشترك</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canViewGroups"> رؤية المجموعات والدواخل</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canEditExtensions"> تعديل الدواخل</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canAddExtension"> إضافة داخل جديد</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canManageBoxes"> إدارة العلب والرئيسيات</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canViewTasks"> رؤية المهام</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canUpdateTaskRepair"> تحديث إصلاح المهام</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canViewLogs"> رؤية سجل التغييرات</label>
+                <label class="perm-check"><input type="checkbox" data-perm="canExportExcel"> تصدير Excel</label>
+            </div>
+        </div>
+
+        <div style="display:flex; gap:8px; margin-bottom:16px;">
+            <button type="button" class="btn-primary" id="btnAddPersonUser">إضافة المستخدم بالصلاحيات</button>
+            <button type="button" class="btn-secondary" id="btnCancelEditUser" style="display:none; padding:12px 16px;">إلغاء التعديل</button>
+        </div>
         <div id="usersListContainer"></div>
     </div>
 </div>
@@ -813,16 +871,18 @@
         </div>
         <div class="inline-error" id="possError"></div>
 
+        <!-- إشعارات التنفيذ والإبلاغ للأدمن -->
         <div class="exec-alert-box admin-only" id="adminPossExecutionBox" style="display:none;">
-            <h4>🔔 إشعارات تنفيذ الإمكانيات من المستخدمين:</h4>
+            <h4>🔔 إشعارات تنفيذ الإمكانيات وإبلاغ المشتركين:</h4>
             <div id="adminPossExecutionList"></div>
         </div>
 
-        <div id="adminPossCreatorBox" class="admin-only" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:16px; padding:16px; margin-bottom:18px;">
-            <strong style="display:block; color:var(--primary-dark); font-size:14px; margin-bottom:12px;">➕ إرسال طلب إمكانية إلى مستخدم للتنفيذ:</strong>
+        <!-- نموذج إرسال طلب كشف إمكانية (للأدمن أو أي مستخدم يملك صلاحية canRequestPossibility) -->
+        <div id="possCreatorBox" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:16px; padding:16px; margin-bottom:18px;">
+            <strong id="possCreatorTitle" style="display:block; color:var(--primary-dark); font-size:14px; margin-bottom:12px;">➕ إرسال طلب كشف إمكانية تركيب:</strong>
             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:12px;">
-                <div class="form-group">
-                    <label>المستخدم المكلف بتنفيذ الإمكانية:</label>
+                <div class="form-group admin-only" id="possAssigneeWrap">
+                    <label>المستخدم المكلف بتنفيذ الإمكانية (اختياري):</label>
                     <select id="possAssigneeSelect"></select>
                 </div>
                 <div class="form-group">
@@ -842,12 +902,13 @@
                     <input type="text" id="possAddress" placeholder="الحي / الشارع / قرب...">
                 </div>
                 <div class="form-group">
-                    <label>المجموعة المرتبطة:</label>
+                    <label>المجموعة المطلوب فيها الإمكانية:</label>
                     <select id="possGroupSelect"></select>
                 </div>
-                <div class="form-group">
+                <div class="form-group admin-only" id="possAvailWrap">
                     <label>حالة الإمكانية الأولية:</label>
                     <select id="possAvailability">
+                        <option value="pending">قيد الكشف (بانتظار النتيجة)</option>
                         <option value="available">تتوفر إمكانية</option>
                         <option value="unavailable">لا تتوفر إمكانية (تحويل لقائمة الانتظار)</option>
                     </select>
@@ -855,23 +916,24 @@
             </div>
             <div class="form-group" id="possReasonGroup" style="display:none;">
                 <label>سبب عدم توفر الإمكانية (إجباري عند عدم التوفر *):</label>
-                <input type="text" id="possReason" placeholder="مثال: لا يوجد دواخل شاغرة / الكبل ممتلئ / بعد المسافة">
+                <input type="text" id="possReason" placeholder="مثال: لا يوجد دواخل شاغرة / الكبل ممتلئ">
             </div>
-            <button type="button" class="btn-primary" id="btnSavePossibility">إرسال الإمكانية للمستخدم</button>
+            <button type="button" class="btn-primary" id="btnSavePossibility">إرسال طلب كشف الإمكانية</button>
         </div>
 
-        <h4 id="possTableHeading" style="margin-bottom:10px; color:var(--primary-dark);">سجل الإمكانيات وتنفيذها:</h4>
+        <h4 id="possTableHeading" style="margin-bottom:10px; color:var(--primary-dark);">سجل طلبات الإمكانيات ونتائجها:</h4>
         <div style="overflow-x:auto;">
             <table class="log-table">
                 <thead>
                     <tr>
                         <th>الاسم</th>
+                        <th>مُرسل الطلب</th>
                         <th>المكلف بالتنفيذ</th>
                         <th>الرقم القريب</th>
                         <th>الموبايل</th>
                         <th>العنوان</th>
                         <th>المجموعة</th>
-                        <th>حالة الإمكانية / السبب</th>
+                        <th>النتيجة / الإبلاغ</th>
                         <th>تنفيذ الإمكانية</th>
                     </tr>
                 </thead>
@@ -928,9 +990,8 @@
         <div id="adminTaskCreatorBox" class="admin-only" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:16px; padding:16px; margin-bottom:16px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
                 <strong id="taskFormModeTitle" style="color:var(--primary-dark); font-size:15px;">➕ إنشاء مهمة جديدة وإرسالها للمستخدم</strong>
-                <button type="button" class="btn-secondary" id="btnCancelTaskEdit" style="display:none; background:#fee2e2; color:#b91c1c;">إلغاء التعديل والعودة لإنشاء مهمة جديدة</button>
+                <button type="button" class="btn-secondary" id="btnCancelTaskEdit" style="display:none; background:#fee2e2; color:#b91c1c;">إلغاء التعديل</button>
             </div>
-
             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:12px; margin-bottom:12px;">
                 <div class="form-group" style="margin-bottom:0;">
                     <label>اسم المكلف بالمهمة (المستخدم):</label>
@@ -941,34 +1002,22 @@
                     <input type="date" id="taskDateInput">
                 </div>
             </div>
-
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
-                <strong style="color:var(--primary-dark); font-size:14px;">جدول معلومات المهمة ونوع العطل (المُرسلة للمستخدم):</strong>
-                <button type="button" class="btn-secondary" id="btnAddTaskDraftRow">+ إضافة صف جديد للجدول</button>
+                <strong style="color:var(--primary-dark); font-size:14px;">جدول معلومات المهمة ونوع العطل:</strong>
+                <button type="button" class="btn-secondary" id="btnAddTaskDraftRow">+ إضافة صف جديد</button>
             </div>
-
             <div style="overflow-x:auto;">
                 <table class="log-table">
                     <thead>
                         <tr>
-                            <th>اسم المشترك</th>
-                            <th>رقم الأرضي</th>
-                            <th>رقم الموبايل</th>
-                            <th>المجموعة</th>
-                            <th>الرئيسي</th>
-                            <th>الفرعي</th>
-                            <th>العلبة</th>
-                            <th>نوع العطل (خاص بالأدمن)</th>
-                            <th>ملاحظة</th>
-                            <th>إمكانية تركيب</th>
-                            <th>سبب عدم الإمكانية</th>
-                            <th>حذف</th>
+                            <th>اسم المشترك</th><th>الأرضي</th><th>الموبايل</th><th>المجموعة</th>
+                            <th>الرئيسي</th><th>الفرعي</th><th>العلبة</th><th>نوع العطل</th>
+                            <th>ملاحظة</th><th>إمكانية تركيب</th><th>سبب عدم الإمكانية</th><th>حذف</th>
                         </tr>
                     </thead>
                     <tbody id="taskDraftRowsBody"></tbody>
                 </table>
             </div>
-
             <button type="button" class="btn-primary" style="margin-top:14px;" id="btnSaveTaskSheet">حفظ وإرسال المهمة للمستخدم</button>
         </div>
 
@@ -982,10 +1031,41 @@
     var FIREBASE_DB_URL = "https://shin-center-default-rtdb.firebaseio.com";
     var DEFAULT_ADMIN = {
         id: "admin",
-        fullName: " (الرئيسي)",
+        fullName: "أشرف بالا (الأدمن الرئيسي)",
         username: "admin",
         password: "123",
-        role: "admin"
+        role: "admin",
+        permissions: {}
+    };
+
+    var PERM_KEYS = [
+        'canRequestPossibility',
+        'canExecutePossibility',
+        'canViewReadyInstall',
+        'canNotifySubscriber',
+        'canViewGroups',
+        'canEditExtensions',
+        'canAddExtension',
+        'canManageBoxes',
+        'canViewTasks',
+        'canUpdateTaskRepair',
+        'canViewLogs',
+        'canExportExcel'
+    ];
+
+    var PERM_LABELS = {
+        canRequestPossibility: 'طلب إمكانية',
+        canExecutePossibility: 'تنفيذ إمكانية',
+        canViewReadyInstall: 'رؤية التركيب',
+        canNotifySubscriber: 'إبلاغ مشترك',
+        canViewGroups: 'رؤية المجموعات',
+        canEditExtensions: 'تعديل الدواخل',
+        canAddExtension: 'إضافة داخل',
+        canManageBoxes: 'إدارة العلب',
+        canViewTasks: 'رؤية المهام',
+        canUpdateTaskRepair: 'تحديث الإصلاح',
+        canViewLogs: 'رؤية السجل',
+        canExportExcel: 'Excel'
     };
 
     var SAVED_ACCOUNTS_KEY = "shin_saved_accounts_list";
@@ -1002,6 +1082,7 @@
     var currentUser = null;
     var currentGroupId = null;
     var editingGroupId = null;
+    var editingUserId = null;
     var currentGroupTab = 'mains';
     var currentExtIndex = null;
     var editingTaskId = null;
@@ -1011,6 +1092,13 @@
 
     function isMainAdmin() {
         return currentUser && currentUser.role === 'admin';
+    }
+
+    function hasPerm(permKey) {
+        if (!currentUser) return false;
+        if (isMainAdmin()) return true;
+        var p = currentUser.permissions || {};
+        return Boolean(p[permKey]);
     }
 
     function showToast(msg) {
@@ -1023,9 +1111,7 @@
     function openModal(id, skipHistory) {
         var el = byId(id);
         if (!el) return;
-        if (!skipHistory) {
-            modalHistory.push(id);
-        }
+        if (!skipHistory) modalHistory.push(id);
         el.style.display = 'flex';
     }
 
@@ -1068,21 +1154,14 @@
         try {
             var raw = localStorage.getItem(SEEN_NOTIFS_KEY);
             return raw ? JSON.parse(raw) : {};
-        } catch (e) {
-            return {};
-        }
+        } catch (e) { return {}; }
     }
 
     function getUserSeenBucket() {
         if (!currentUser) return { possIds: [], taskIds: [], execKeys: [] };
         var map = getSeenMap();
         var key = String(currentUser.id || currentUser.username);
-        if (!map[key]) {
-            map[key] = { possIds: [], taskIds: [], execKeys: [] };
-        }
-        if (!Array.isArray(map[key].possIds)) map[key].possIds = [];
-        if (!Array.isArray(map[key].taskIds)) map[key].taskIds = [];
-        if (!Array.isArray(map[key].execKeys)) map[key].execKeys = [];
+        if (!map[key]) map[key] = { possIds: [], taskIds: [], execKeys: [] };
         return map[key];
     }
 
@@ -1110,15 +1189,17 @@
         var myFullName = (currentUser.fullName || '').trim();
         var myUsername = (currentUser.username || '').trim().toLowerCase();
         if (item.assigneeId && String(item.assigneeId) === myId) return true;
+        if (item.createdById && String(item.createdById) === myId) return true;
         var aName = (item.assignee || '').trim();
-        if (myFullName && aName === myFullName) return true;
-        if (myUsername && aName.toLowerCase() === myUsername) return true;
+        var cName = (item.createdBy || '').trim();
+        if (myFullName && (aName === myFullName || cName === myFullName)) return true;
+        if (myUsername && (aName.toLowerCase() === myUsername || cName.toLowerCase() === myUsername)) return true;
         return false;
     }
 
     function getExecutedPossibilitiesForAdmin() {
         return memoryPossibilities.filter(function(p) {
-            return p.executed === true || Boolean(p.executedAt);
+            return p.executed === true || Boolean(p.executedAt) || p.notified === true || Boolean(p.notifiedAt);
         });
     }
 
@@ -1134,8 +1215,8 @@
         if (isMainAdmin()) {
             var execList = getExecutedPossibilitiesForAdmin();
             possCount = execList.filter(function(p) {
-                var execKey = String(p.id) + '_' + String(p.executedAt || '');
-                return seen.execKeys.indexOf(execKey) === -1;
+                var k = String(p.id) + '_' + String(p.executedAt || '') + '_' + String(p.notifiedAt || '');
+                return seen.execKeys.indexOf(k) === -1;
             }).length;
 
             tasksCount = memoryTasks.filter(function(t) {
@@ -1145,27 +1226,18 @@
             }).length;
         } else {
             possCount = memoryPossibilities.filter(function(p) {
-                return isAssignedToCurrentUser(p) && !p.executed && seen.possIds.indexOf(String(p.id)) === -1;
+                return isAssignedToCurrentUser(p) && seen.possIds.indexOf(String(p.id)) === -1;
             }).length;
-
             tasksCount = getVisibleTasksForCurrentUser().filter(function(t) {
                 return seen.taskIds.indexOf(String(t.id)) === -1;
             }).length;
         }
 
-        if (possCount > 0) {
-            possBadge.style.display = 'inline-flex';
-            possBadge.innerText = String(possCount);
-        } else {
-            possBadge.style.display = 'none';
-        }
+        possBadge.style.display = possCount > 0 ? 'inline-flex' : 'none';
+        if (possCount > 0) possBadge.innerText = String(possCount);
 
-        if (tasksCount > 0) {
-            tasksBadge.style.display = 'inline-flex';
-            tasksBadge.innerText = String(tasksCount);
-        } else {
-            tasksBadge.style.display = 'none';
-        }
+        tasksBadge.style.display = tasksCount > 0 ? 'inline-flex' : 'none';
+        if (tasksCount > 0) tasksBadge.innerText = String(tasksCount);
     }
 
     function getSavedAccounts() {
@@ -1173,9 +1245,7 @@
             var raw = localStorage.getItem(SAVED_ACCOUNTS_KEY);
             var parsed = raw ? JSON.parse(raw) : [];
             return Array.isArray(parsed) ? parsed : [];
-        } catch (e) {
-            return [];
-        }
+        } catch (e) { return []; }
     }
 
     function saveAccountCredential(userObj, password) {
@@ -1184,17 +1254,9 @@
             var idx = list.findIndex(function(item) {
                 return (item.username || '').toLowerCase() === (userObj.username || '').toLowerCase();
             });
-            var entry = {
-                id: userObj.id,
-                fullName: userObj.fullName || userObj.username,
-                username: userObj.username,
-                password: password
-            };
-            if (idx !== -1) {
-                list[idx] = entry;
-            } else {
-                list.unshift(entry);
-            }
+            var entry = { id: userObj.id, fullName: userObj.fullName || userObj.username, username: userObj.username, password: password };
+            if (idx !== -1) list[idx] = entry;
+            else list.unshift(entry);
             localStorage.setItem(SAVED_ACCOUNTS_KEY, JSON.stringify(list));
             localStorage.setItem(LAST_CRED_KEY, JSON.stringify(entry));
         } catch (e) {}
@@ -1206,13 +1268,6 @@
                 return (item.username || '').toLowerCase() !== (username || '').toLowerCase();
             });
             localStorage.setItem(SAVED_ACCOUNTS_KEY, JSON.stringify(list));
-            var lastRaw = localStorage.getItem(LAST_CRED_KEY);
-            if (lastRaw) {
-                var lastObj = JSON.parse(lastRaw);
-                if (lastObj && (lastObj.username || '').toLowerCase() === (username || '').toLowerCase()) {
-                    localStorage.removeItem(LAST_CRED_KEY);
-                }
-            }
             renderSavedAccountsUI();
         } catch (e) {}
     }
@@ -1221,7 +1276,6 @@
         var box = byId('savedAccountsBox');
         var chipsContainer = byId('savedAccountsChips');
         var list = getSavedAccounts();
-
         try {
             var lastRaw = localStorage.getItem(LAST_CRED_KEY);
             if (lastRaw && !byId('loginUsername').value) {
@@ -1233,39 +1287,24 @@
             }
         } catch (e) {}
 
-        if (!list || list.length === 0) {
-            box.style.display = 'none';
-            chipsContainer.innerHTML = '';
-            return;
-        }
-
+        if (!list || list.length === 0) { box.style.display = 'none'; return; }
         box.style.display = 'block';
         chipsContainer.innerHTML = '';
         list.forEach(function(acc) {
             var chip = document.createElement('div');
             chip.className = 'saved-chip';
-            chip.title = 'اضغط لتعبئة البيانات والدخول السريع';
-
             var labelSpan = document.createElement('span');
             labelSpan.innerText = '👤 ' + acc.fullName + ' (' + acc.username + ')';
             labelSpan.addEventListener('click', function() {
                 byId('loginUsername').value = acc.username;
                 byId('loginPassword').value = acc.password;
-                byId('rememberCredentialsChk').checked = true;
                 handleLogin();
             });
-
             var delBtn = document.createElement('button');
             delBtn.type = 'button';
             delBtn.className = 'saved-chip-del';
-            delBtn.title = 'إزالة الحفظ من هذا الجهاز';
             delBtn.innerText = '×';
-            delBtn.addEventListener('click', function(e) {
-                e.stopPropagation();
-                removeSavedAccount(acc.username);
-                showToast('تم مسح كلمة المرور المحفوظة لهذا الحساب');
-            });
-
+            delBtn.addEventListener('click', function(e) { e.stopPropagation(); removeSavedAccount(acc.username); });
             chip.appendChild(labelSpan);
             chip.appendChild(delBtn);
             chipsContainer.appendChild(chip);
@@ -1292,8 +1331,7 @@
     }
 
     function ensureAdminExists() {
-        var hasAdmin = memoryUsers.some(function(u) { return u.id === 'admin'; });
-        if (!hasAdmin) {
+        if (!memoryUsers.some(function(u) { return u.id === 'admin'; })) {
             memoryUsers.unshift(DEFAULT_ADMIN);
         }
     }
@@ -1308,9 +1346,7 @@
                 memoryLogs = Array.isArray(data.logs) ? data.logs : [];
                 memoryPossibilities = Array.isArray(data.possibilities) ? data.possibilities : [];
                 memoryTasks = Array.isArray(data.tasks) ? data.tasks : [];
-                if (Array.isArray(data.users) && data.users.length > 0) {
-                    memoryUsers = data.users;
-                }
+                if (Array.isArray(data.users) && data.users.length > 0) memoryUsers = data.users;
             }
             ensureAdminExists();
             localStorage.setItem('shin_v4_groups', JSON.stringify(memoryGroups));
@@ -1324,18 +1360,10 @@
             setSyncBadge('error', '🔴 وضع محلي (تعذر السحابة)');
         }
         if (currentUser) {
+            var refreshed = memoryUsers.find(function(u) { return u.id === currentUser.id; });
+            if (refreshed) currentUser = refreshed;
             applyRoleUI();
             renderAll();
-            if (byId('tasksModal').style.display === 'flex') {
-                renderSavedTasks();
-            }
-            if (byId('possibilitiesModal').style.display === 'flex') {
-                renderPossibilitiesTable();
-                renderAdminExecutionsBox();
-            }
-            if (byId('groupDetailsModal').style.display === 'flex' && currentGroupId) {
-                renderGroupDetailsContent(currentGroupId);
-            }
         }
     }
 
@@ -1370,11 +1398,8 @@
     function handleLogin() {
         var uName = byId('loginUsername').value.trim();
         var uPass = byId('loginPassword').value.trim();
-        var rememberCred = byId('rememberCredentialsChk').checked;
-        var keepLoggedIn = byId('autoLoginChk').checked;
         var errBox = byId('loginError');
         errBox.style.display = 'none';
-
         if (!uName || !uPass) {
             errBox.innerText = 'يرجى إدخال اسم المستخدم وكلمة المرور.';
             errBox.style.display = 'block';
@@ -1389,20 +1414,13 @@
             errBox.style.display = 'block';
             return;
         }
-
-        if (rememberCred) {
-            saveAccountCredential(matched, uPass);
-        } else {
-            removeSavedAccount(matched.username);
-        }
+        if (byId('rememberCredentialsChk').checked) saveAccountCredential(matched, uPass);
+        else removeSavedAccount(matched.username);
 
         currentUser = matched;
         sessionStorage.setItem('shin_logged_user_id', matched.id);
-        if (keepLoggedIn) {
-            localStorage.setItem(PERSISTENT_USER_ID_KEY, matched.id);
-        } else {
-            localStorage.removeItem(PERSISTENT_USER_ID_KEY);
-        }
+        if (byId('autoLoginChk').checked) localStorage.setItem(PERSISTENT_USER_ID_KEY, matched.id);
+        else localStorage.removeItem(PERSISTENT_USER_ID_KEY);
 
         byId('loginScreen').style.display = 'none';
         byId('mainAppContainer').style.display = 'block';
@@ -1415,7 +1433,6 @@
         currentUser = null;
         sessionStorage.removeItem('shin_logged_user_id');
         localStorage.removeItem(PERSISTENT_USER_ID_KEY);
-        byId('loginError').style.display = 'none';
         byId('mainAppContainer').style.display = 'none';
         byId('loginScreen').style.display = 'flex';
         renderSavedAccountsUI();
@@ -1424,379 +1441,38 @@
     function applyRoleUI() {
         if (!currentUser) return;
         var adminMode = isMainAdmin();
-        byId('currentUserBadge').innerText = 'المستخدم: ' + (currentUser.fullName || currentUser.username);
-        var adminEls = document.querySelectorAll('.admin-only');
-        adminEls.forEach(function(el) {
-            if (adminMode) el.classList.remove('hidden-role');
-            else el.classList.add('hidden-role');
+        byId('currentUserBadge').innerText = 'المستخدم: ' + (currentUser.fullName || currentUser.username) + (adminMode ? ' (أدمن)' : ' (محدود/مخصص)');
+
+        document.querySelectorAll('.admin-only').forEach(function(el) {
+            el.classList.toggle('hidden-role', !adminMode);
         });
+
+        byId('cardOpenPossibilities').style.display = (adminMode || hasPerm('canRequestPossibility') || hasPerm('canExecutePossibility')) ? 'flex' : 'none';
+        byId('cardOpenReadyInstall').style.display = (adminMode || hasPerm('canViewReadyInstall')) ? 'flex' : 'none';
+        byId('cardOpenTasks').style.display = (adminMode || hasPerm('canViewTasks') || hasPerm('canUpdateTaskRepair')) ? 'flex' : 'none';
+        byId('cardOpenAddExt').style.display = (adminMode || hasPerm('canAddExtension')) ? 'flex' : 'none';
+        byId('btnExportExcel').style.display = (adminMode || hasPerm('canExportExcel')) ? 'inline-block' : 'none';
+        byId('bannerOpenLogs').style.display = (adminMode || hasPerm('canViewLogs')) ? 'flex' : 'none';
+
+        var showGroups = adminMode || hasPerm('canViewGroups');
+        byId('groupsSectionWrap').style.display = showGroups ? 'block' : 'none';
+        byId('activitySectionWrap').style.display = (adminMode || hasPerm('canViewLogs')) ? 'block' : 'none';
 
         if (adminMode) {
             byId('possCardTitle').innerText = 'إرسال ومتابعة الإمكانيات';
-            byId('possCardDesc').innerText = 'إرسال الإمكانيات للمستخدمين ومتابعة إشعارات التنفيذ';
-            byId('possTableHeading').innerText = 'سجل الإمكانيات المُرسلة وحالة تنفيذها:';
+            byId('possCardDesc').innerText = 'طلبات الكشف، التنفيذ، وإشعارات الإبلاغ';
             byId('tasksCardTitle').innerText = 'إنشاء وإدارة مهام المستخدمين';
-            byId('tasksCardDesc').innerHTML = 'إرسال المهام وتحديد نوع العطل ومتابعة الإصلاح (<span id="tasksCountBadge">' + memoryTasks.length + '</span>)';
         } else {
-            var myPossCount = memoryPossibilities.filter(function(p) { return isAssignedToCurrentUser(p); }).length;
-            var myTasksCount = getVisibleTasksForCurrentUser().length;
-            byId('possCardTitle').innerText = 'الإمكانيات الموكلة إليك';
-            byId('possCardDesc').innerText = 'عرض الإمكانيات المرسلة إليك وتنفيذها (' + myPossCount + ')';
-            byId('possTableHeading').innerText = 'الإمكانيات الموكلة إليك لتنفيذها:';
-            byId('tasksCardTitle').innerText = 'مهامي الواردة من الإدارة';
-            byId('tasksCardDesc').innerHTML = 'عرض المهام الموكلة إليك وتسجيل كيفية الإصلاح (<span id="tasksCountBadge">' + myTasksCount + '</span>)';
+            byId('possCardTitle').innerText = hasPerm('canRequestPossibility') && !hasPerm('canExecutePossibility') ? 'طلب كشف إمكانية تركيب' : 'الإمكانيات';
+            byId('possCardDesc').innerText = 'إرسال طلبات الكشف ومتابعة النتيجة';
+            byId('tasksCardTitle').innerText = 'مهامي الواردة';
         }
         updateNotificationBadges();
     }
 
-    function openStatBreakdown(type) {
-        var titleEl = byId('statBreakdownTitle');
-        var subEl = byId('statBreakdownSubtitle');
-        var bodyEl = byId('statBreakdownBody');
-        bodyEl.innerHTML = '';
-
-        if (type === 'groups') {
-            titleEl.innerText = '📊 تفصيل جميع المجموعات';
-            subEl.innerText = 'العدد الكلي للدواخل، الشاغر، المحجوز، العاطل، وطلبات الانتظار لكل مجموعة';
-            if (memoryGroups.length === 0) {
-                bodyEl.innerHTML = '<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد مجموعات مسجلة حالياً.</div>';
-            } else {
-                var html = '<div style="overflow-x:auto;"><table class="log-table"><thead><tr>' +
-                    '<th>اسم المجموعة</th><th>الموقع</th><th>العدد الكلي</th><th>شاغر</th><th>محجوز</th><th>عاطل</th><th>طلبات الانتظار</th><th>عرض</th>' +
-                    '</tr></thead><tbody>';
-                memoryGroups.forEach(function(g) {
-                    var total = g.extensions.length;
-                    var v = g.extensions.filter(function(e) { return e.status === 'vacant'; }).length;
-                    var r = g.extensions.filter(function(e) { return e.status === 'reserved'; }).length;
-                    var f = g.extensions.filter(function(e) { return e.status === 'faulty'; }).length;
-                    var w = getWaitlistForGroup(g).length;
-                    html += '<tr>' +
-                        '<td><strong>' + escapeHtml(g.name) + '</strong></td>' +
-                        '<td>' + escapeHtml(g.location || '-') + '</td>' +
-                        '<td><strong>' + total + '</strong></td>' +
-                        '<td><strong style="color:#a16207;">' + v + '</strong></td>' +
-                        '<td><strong style="color:#15803d;">' + r + '</strong></td>' +
-                        '<td><strong style="color:#b91c1c;">' + f + '</strong></td>' +
-                        '<td><strong style="color:#6b21a8;">' + w + '</strong></td>' +
-                        '<td><button type="button" class="btn-secondary" data-open-grp="' + g.id + '">فتح المجموعة</button></td>' +
-                        '</tr>';
-                });
-                html += '</tbody></table></div>';
-                bodyEl.innerHTML = html;
-                bodyEl.querySelectorAll('[data-open-grp]').forEach(function(btn) {
-                    btn.addEventListener('click', function() {
-                        var gid = parseFloat(btn.getAttribute('data-open-grp'));
-                        openGroupDetails(gid);
-                    });
-                });
-            }
-            openModal('statBreakdownModal');
-            return;
-        }
-
-        if (type === 'vacant' || type === 'reserved' || type === 'faulty') {
-            var labelMap = {
-                vacant: { title: '🟡 تفصيل الشواغر حسب المجموعة', sub: 'عدد الدواخل الشاغرة في كل مجموعة', word: 'شاغر', bg: '#fef9c3', color: '#854d0e' },
-                reserved: { title: '🟢 تفصيل المحجوز حسب المجموعة', sub: 'عدد الدواخل المحجوزة في كل مجموعة', word: 'محجوز', bg: '#dcfce7', color: '#166534' },
-                faulty: { title: '🔴 تفصيل العواطل حسب المجموعة', sub: 'عدد الدواخل العاطلة في كل مجموعة', word: 'عاطل', bg: '#fee2e2', color: '#991b1b' }
-            };
-            var cfg = labelMap[type];
-            titleEl.innerText = cfg.title;
-            subEl.innerText = cfg.sub;
-
-            if (memoryGroups.length === 0) {
-                bodyEl.innerHTML = '<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد مجموعات مسجلة حالياً.</div>';
-            } else {
-                memoryGroups.forEach(function(g) {
-                    var cnt = g.extensions.filter(function(e) { return e.status === type; }).length;
-                    var row = document.createElement('div');
-                    row.className = 'stat-breakdown-row';
-
-                    var left = document.createElement('div');
-                    left.innerHTML = '<strong>' + escapeHtml(g.name) + '</strong> <small style="color:var(--text-muted);">(' + escapeHtml(g.location || 'غير محدد') + ')</small>';
-
-                    var right = document.createElement('div');
-                    right.style.cssText = 'display:flex; align-items:center; gap:10px;';
-
-                    var badge = document.createElement('span');
-                    badge.className = 'stat-breakdown-num';
-                    badge.style.background = cfg.bg;
-                    badge.style.color = cfg.color;
-                    badge.innerText = cnt + ' ' + cfg.word;
-
-                    var openBtn = document.createElement('button');
-                    openBtn.type = 'button';
-                    openBtn.className = 'btn-secondary';
-                    openBtn.innerText = 'عرض الدواخل';
-                    openBtn.addEventListener('click', function() { openGroupDetails(g.id); });
-
-                    right.appendChild(badge);
-                    right.appendChild(openBtn);
-                    row.appendChild(left);
-                    row.appendChild(right);
-                    bodyEl.appendChild(row);
-                });
-            }
-            openModal('statBreakdownModal');
-            return;
-        }
-
-        if (type === 'waitlist') {
-            var wlItems = memoryPossibilities.filter(function(p) { return p.availability === 'unavailable'; });
-            titleEl.innerText = '⏳ جميع طلبات الانتظار (' + wlItems.length + ')';
-            subEl.innerText = 'عرض الاسم، اسم المجموعة، سبب الانتظار، وبيانات الطلب';
-
-            if (wlItems.length === 0) {
-                bodyEl.innerHTML = '<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد طلبات انتظار مسجلة حالياً.</div>';
-            } else {
-                var wHtml = '<div style="overflow-x:auto;"><table class="log-table"><thead><tr>' +
-                    '<th>الاسم</th><th>اسم المجموعة</th><th>سبب الانتظار</th><th>الرقم القريب</th><th>الموبايل</th><th>العنوان</th><th>إجراء</th>' +
-                    '</tr></thead><tbody>';
-                wlItems.forEach(function(w) {
-                    wHtml += '<tr>' +
-                        '<td><strong>' + escapeHtml(w.name || '-') + '</strong></td>' +
-                        '<td><strong>' + escapeHtml(w.groupName || 'غير محدد') + '</strong></td>' +
-                        '<td style="color:#b91c1c; font-weight:800;">' + escapeHtml(w.reason || 'غير محدد') + '</td>' +
-                        '<td>' + escapeHtml(w.nearPhone || '-') + '</td>' +
-                        '<td>' + escapeHtml(w.mobile || '-') + '</td>' +
-                        '<td>' + escapeHtml(w.address || '-') + '</td>' +
-                        '<td><button type="button" class="btn-secondary" data-wl-avail="' + w.id + '">✅ توفرت إمكانية</button></td>' +
-                        '</tr>';
-                });
-                wHtml += '</tbody></table></div>';
-                bodyEl.innerHTML = wHtml;
-                bodyEl.querySelectorAll('[data-wl-avail]').forEach(function(btn) {
-                    btn.addEventListener('click', function() {
-                        togglePossibilityAvailability(btn.getAttribute('data-wl-avail'), 'available');
-                        openStatBreakdown('waitlist');
-                    });
-                });
-            }
-            openModal('statBreakdownModal');
-        }
-    }
-
-    function openAddGroupModal() {
-        if (!isMainAdmin()) return;
-        byId('addGroupError').style.display = 'none';
-        byId('newGroupName').value = '';
-        byId('newGroupLocation').value = '';
-        byId('newGroupBoxesCount').value = '2';
-        byId('newGroupExtensionsCount').value = '20';
-        byId('newGroupDefaultStatus').value = 'vacant';
-        rebuildBoxLocationsInputs();
-        openModal('addGroupModal');
-    }
-
-    function rebuildBoxLocationsInputs() {
-        var count = parseInt(byId('newGroupBoxesCount').value, 10);
-        if (isNaN(count) || count < 0) count = 0;
-        if (count > 50) count = 50;
-        var container = byId('boxLocationsContainer');
-        container.innerHTML = '';
-        for (var b = 1; b <= count; b++) {
-            var div = document.createElement('div');
-            div.style.cssText = 'background:#f8fafc; padding:10px; border-radius:12px; border:1px solid #e2e8f0;';
-            div.innerHTML =
-                '<label style="font-size:12px; font-weight:800; display:block; margin-bottom:4px;">موقع علبة #' + b + ':</label>' +
-                '<input type="text" class="box-loc-input" data-box="' + b + '" placeholder="مثال: قرب المخفر" style="margin-bottom:6px;">' +
-                '<label style="font-size:12px; font-weight:800; display:block; margin-bottom:4px;">أرقام الرئيسيات في علبة #' + b + ':</label>' +
-                '<input type="text" class="box-mains-input" data-box="' + b + '" placeholder="مثال: 1, 2, 3">';
-            container.appendChild(div);
-        }
-    }
-
-    function parseMainsList(rawStr) {
-        if (!rawStr) return [];
-        return String(rawStr)
-            .split(/[,،\s\-]+/)
-            .map(function(s) { return s.trim(); })
-            .filter(function(s) { return s.length > 0; });
-    }
-
-    function createGroup() {
-        var name = byId('newGroupName').value.trim();
-        var location = byId('newGroupLocation').value.trim() || 'غير محدد';
-        var boxesCount = parseInt(byId('newGroupBoxesCount').value, 10);
-        var extCount = parseInt(byId('newGroupExtensionsCount').value, 10);
-        var defaultStatus = byId('newGroupDefaultStatus').value;
-
-        if (!name || isNaN(boxesCount) || boxesCount < 0 || isNaN(extCount) || extCount < 1) {
-            var err = byId('addGroupError');
-            err.innerText = 'يرجى إدخال اسم المجموعة وعدد الدواخل بشكل صحيح.';
-            err.style.display = 'block';
-            return;
-        }
-
-        var boxes = [];
-        var locInputs = document.querySelectorAll('.box-loc-input');
-        var mainsInputs = document.querySelectorAll('.box-mains-input');
-        for (var b = 1; b <= boxesCount; b++) {
-            var locVal = locInputs[b - 1] ? locInputs[b - 1].value.trim() : '';
-            var mainsVal = mainsInputs[b - 1] ? parseMainsList(mainsInputs[b - 1].value) : [];
-            boxes.push({
-                id: 'box_' + Date.now() + '_' + b + '_' + Math.floor(Math.random() * 1000),
-                boxNumber: b,
-                boxName: 'علبة #' + b,
-                location: locVal || 'غير محدد',
-                mains: mainsVal
-            });
-        }
-
-        var extensions = [];
-        for (var i = 1; i <= extCount; i++) {
-            extensions.push({
-                number: i,
-                status: defaultStatus,
-                reserveType: '',
-                phoneNumber: '',
-                copperLabel: '',
-                faultIssue: '',
-                lastReason: defaultStatus === 'faulty' ? 'عطل مبدئي' : 'إنشاء أولي',
-                lastUpdatedBy: currentUser.fullName || currentUser.username
-            });
-        }
-
-        memoryGroups.push({
-            id: Date.now() + Math.floor(Math.random() * 10000),
-            name: name,
-            location: location,
-            boxes: boxes,
-            extensions: extensions
-        });
-
-        memoryLogs.unshift({
-            date: new Date().toLocaleString('ar-SY'),
-            userName: currentUser.fullName || currentUser.username,
-            groupName: name,
-            locationLabel: 'إضافة مجموعة (' + extCount + ' داخل، ' + boxesCount + ' علبة)',
-            status: 'جديد',
-            reason: 'موقع المجموعة: ' + location
-        });
-
-        closeModal('addGroupModal');
-        saveData();
-        showToast('تمت إضافة المجموعة "' + name + '" بنجاح');
-    }
-
-    function openEditGroupModal(groupId) {
-        if (!isMainAdmin()) return;
-        var grp = memoryGroups.find(function(g) { return g.id === groupId; });
-        if (!grp) return;
-        editingGroupId = groupId;
-        byId('editGroupError').style.display = 'none';
-        byId('editGroupNameInput').value = grp.name || '';
-        byId('editGroupLocationInput').value = grp.location || '';
-        openModal('editGroupModal');
-    }
-
-    function saveGroupEdit() {
-        if (!isMainAdmin() || !editingGroupId) return;
-        var grp = memoryGroups.find(function(g) { return g.id === editingGroupId; });
-        if (!grp) return;
-
-        var newName = byId('editGroupNameInput').value.trim();
-        var newLoc = byId('editGroupLocationInput').value.trim() || 'غير محدد';
-        var errBox = byId('editGroupError');
-        errBox.style.display = 'none';
-
-        if (!newName) {
-            errBox.innerText = 'يرجى إدخال اسم أو رقم المجموعة.';
-            errBox.style.display = 'block';
-            return;
-        }
-
-        var oldName = grp.name;
-        grp.name = newName;
-        grp.location = newLoc;
-
-        memoryLogs.unshift({
-            date: new Date().toLocaleString('ar-SY'),
-            userName: currentUser.fullName || currentUser.username,
-            groupName: newName,
-            locationLabel: 'تعديل المجموعة من "' + oldName + '" إلى "' + newName + '"',
-            status: 'معدّل',
-            reason: 'الموقع: ' + newLoc
-        });
-
-        closeModal('editGroupModal');
-        saveData();
-        showToast('تم تعديل المجموعة بنجاح');
-    }
-
-    function deleteGroup(groupId) {
-        if (!isMainAdmin()) return;
-        if (!confirm('هل أنت متأكد من حذف هذه المجموعة؟')) return;
-        var grp = memoryGroups.find(function(g) { return g.id === groupId; });
-        memoryGroups = memoryGroups.filter(function(g) { return g.id !== groupId; });
-        if (grp) {
-            memoryLogs.unshift({
-                date: new Date().toLocaleString('ar-SY'),
-                userName: currentUser.fullName || currentUser.username,
-                groupName: grp.name,
-                locationLabel: 'حذف مجموعة',
-                status: 'محذوف',
-                reason: 'تم حذف المجموعة بواسطة الأدمن'
-            });
-        }
-        saveData();
-        showToast('تم حذف المجموعة');
-    }
-
-    function openAddExtensionModal() {
-        if (memoryGroups.length === 0) {
-            showToast('يرجى إضافة مجموعة أولاً قبل إضافة داخل');
-            return;
-        }
-        byId('addExtError').style.display = 'none';
-        var sel = byId('addExtGroupSelect');
-        sel.innerHTML = memoryGroups.map(function(g) {
-            return '<option value="' + g.id + '">' + escapeHtml(g.name) + ' (' + escapeHtml(g.location || '') + ')</option>';
-        }).join('');
-        byId('addExtNumberInput').value = '';
-        byId('addExtNoteInput').value = '';
-        openModal('addExtModal');
-    }
-
-    function addSingleExtension() {
-        var gid = parseInt(byId('addExtGroupSelect').value, 10);
-        var st = byId('addExtStatusSelect').value;
-        var note = byId('addExtNoteInput').value.trim();
-        var grp = memoryGroups.find(function(g) { return g.id === gid; });
-        if (!grp) return;
-
-        var maxNum = grp.extensions.reduce(function(m, e) { return e.number > m ? e.number : m; }, 0);
-        var customNum = parseInt(byId('addExtNumberInput').value, 10);
-        var extNum = (!isNaN(customNum) && customNum > 0) ? customNum : (maxNum + 1);
-
-        grp.extensions.push({
-            number: extNum,
-            status: st,
-            reserveType: '',
-            phoneNumber: '',
-            copperLabel: '',
-            faultIssue: st === 'faulty' ? (note || 'عطل') : '',
-            lastReason: note || 'إضافة داخل جديد',
-            lastUpdatedBy: currentUser.fullName || currentUser.username
-        });
-
-        memoryLogs.unshift({
-            date: new Date().toLocaleString('ar-SY'),
-            userName: currentUser.fullName || currentUser.username,
-            groupName: grp.name,
-            locationLabel: 'داخل #' + extNum,
-            status: statusLabel(st),
-            reason: note || 'إضافة داخل جديد'
-        });
-
-        closeModal('addExtModal');
-        saveData();
-        showToast('تمت إضافة الداخل #' + extNum);
-    }
-
     function getWaitlistForGroup(group) {
         return memoryPossibilities.filter(function(p) {
-            if (p.availability !== 'unavailable') return false;
+            if (p.availability === 'available') return false;
             if (p.groupId && String(p.groupId) === String(group.id)) return true;
             if (p.groupName && p.groupName.trim() === group.name.trim()) return true;
             return false;
@@ -1804,7 +1480,7 @@
     }
 
     function getAllWaitlistCount() {
-        return memoryPossibilities.filter(function(p) { return p.availability === 'unavailable'; }).length;
+        return memoryPossibilities.filter(function(p) { return p.availability !== 'available'; }).length;
     }
 
     function getReadyInstallCount() {
@@ -1823,9 +1499,7 @@
         byId('totalWaitlistStat').innerText = getAllWaitlistCount();
         byId('readyInstallCountBadge').innerText = getReadyInstallCount();
         var badgeEl = byId('tasksCountBadge');
-        if (badgeEl) {
-            badgeEl.innerText = isMainAdmin() ? memoryTasks.length : getVisibleTasksForCurrentUser().length;
-        }
+        if (badgeEl) badgeEl.innerText = isMainAdmin() ? memoryTasks.length : getVisibleTasksForCurrentUser().length;
         updateNotificationBadges();
     }
 
@@ -1844,12 +1518,12 @@
             var boxesLen = Array.isArray(group.boxes) ? group.boxes.length : 0;
             var groupWaitlist = getWaitlistForGroup(group);
 
-            totalVacant += vCount;
-            totalReserved += rCount;
-            totalFaulty += fCount;
+            totalVacant += vCount; totalReserved += rCount; totalFaulty += fCount;
 
             var matchSearch = !q ||
-                group.name.toLowerCase().indexOf(q) !== -1 ||
+                (group.name && group.name.toLowerCase().indexOf(q) !== -1) ||
+                (group.code && String(group.code).toLowerCase().indexOf(q) !== -1) ||
+                (group.cableNumber && String(group.cableNumber).toLowerCase().indexOf(q) !== -1) ||
                 (group.location && group.location.toLowerCase().indexOf(q) !== -1);
             if (!matchSearch) return;
 
@@ -1857,15 +1531,20 @@
             var card = document.createElement('div');
             card.className = 'group-card';
 
-            var topHtml =
+            var cableInfo = (group.cableNumber || group.cableRoute)
+                ? '<div style="font-size:12px; color:#0f766e; font-weight:700; margin-top:4px;">🔌 كبل: ' + escapeHtml(group.cableNumber || '-') + (group.cableRoute ? (' | مسار: ' + escapeHtml(group.cableRoute)) : '') + '</div>'
+                : '';
+
+            card.innerHTML =
                 '<div class="group-card-top">' +
                     '<div>' +
-                        '<div class="group-name">' + escapeHtml(group.name) + '</div>' +
-                        '<div class="group-loc">📍 موقع المجموعة: ' + escapeHtml(group.location || 'غير محدد') + '</div>' +
+                        '<div class="group-name">' + escapeHtml(group.name) + (group.code ? '<span class="group-code-pill">رمز: ' + escapeHtml(group.code) + '</span>' : '') + '</div>' +
+                        '<div class="group-loc">📍 الموقع: ' + escapeHtml(group.location || 'غير محدد') + '</div>' +
+                        cableInfo +
                         '<div class="group-meta">' +
-                            'دواخل المجموعة: <strong>' + total + '</strong> | العلب: <strong>' + boxesLen + '</strong><br>' +
+                            'دواخل: <strong>' + total + '</strong> | علب: <strong>' + boxesLen + '</strong><br>' +
                             'محجوز: <strong style="color:#16a34a;">' + rCount + '</strong> | عاطل: <strong style="color:#dc2626;">' + fCount + '</strong><br>' +
-                            'طلبات الانتظار: <strong style="color:#6b21a8;">' + groupWaitlist.length + '</strong>' +
+                            'طلبات/انتظار: <strong style="color:#6b21a8;">' + groupWaitlist.length + '</strong>' +
                         '</div>' +
                     '</div>' +
                     '<div class="mini-counts">' +
@@ -1903,9 +1582,7 @@
                 delBtn.addEventListener('click', function() { deleteGroup(group.id); });
                 actionsDiv.appendChild(delBtn);
             }
-
             bottomDiv.appendChild(actionsDiv);
-            card.innerHTML = topHtml;
             card.appendChild(bottomDiv);
             grid.appendChild(card);
         });
@@ -1914,7 +1591,6 @@
         byId('totalVacantStat').innerText = totalVacant;
         byId('totalReservedStat').innerText = totalReserved;
         byId('totalFaultyStat').innerText = totalFaulty;
-
         if (memoryGroups.length === 0) {
             grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:35px; color:var(--text-muted);">لا توجد مجموعات مسجلة حالياً.</div>';
         }
@@ -1927,31 +1603,220 @@
             return;
         }
         box.innerHTML = memoryLogs.slice(0, 6).map(function(log) {
-            return '<div class="activity-item">' +
-                '<strong>' + escapeHtml(log.userName || 'مستخدم') + '</strong> قام بتعديل ' +
-                '<strong>' + escapeHtml(log.locationLabel) + '</strong> في مجموعة ' +
-                '<strong>' + escapeHtml(log.groupName) + '</strong> — الحالة: <strong>' + escapeHtml(log.status) + '</strong> ' +
-                '<span style="color:var(--text-muted);">(' + escapeHtml(log.reason) + ' — ' + escapeHtml(log.date) + ')</span>' +
-            '</div>';
+            return '<div class="activity-item"><strong>' + escapeHtml(log.userName || 'مستخدم') + '</strong> — ' +
+                '<strong>' + escapeHtml(log.locationLabel) + '</strong> (' + escapeHtml(log.groupName) + ') — ' +
+                '<strong>' + escapeHtml(log.status) + '</strong> <span style="color:var(--text-muted);">(' + escapeHtml(log.reason) + ' — ' + escapeHtml(log.date) + ')</span></div>';
         }).join('');
     }
 
+    // --- Group Creation & Editing ---
+    function openAddGroupModal() {
+        if (!isMainAdmin()) return;
+        byId('addGroupError').style.display = 'none';
+        byId('newGroupName').value = '';
+        byId('newGroupCode').value = '';
+        byId('newGroupCableNumber').value = '';
+        byId('newGroupCableRoute').value = '';
+        byId('newGroupLocation').value = '';
+        byId('newGroupBoxesCount').value = '2';
+        byId('newGroupExtensionsCount').value = '20';
+        byId('newGroupDefaultStatus').value = 'vacant';
+        rebuildBoxLocationsInputs();
+        openModal('addGroupModal');
+    }
+
+    function rebuildBoxLocationsInputs() {
+        var count = Math.min(50, Math.max(0, parseInt(byId('newGroupBoxesCount').value, 10) || 0));
+        var container = byId('boxLocationsContainer');
+        container.innerHTML = '';
+        for (var b = 1; b <= count; b++) {
+            var div = document.createElement('div');
+            div.style.cssText = 'background:#f8fafc; padding:10px; border-radius:12px; border:1px solid #e2e8f0;';
+            div.innerHTML =
+                '<label style="font-size:12px; font-weight:800; display:block; margin-bottom:4px;">موقع علبة #' + b + ':</label>' +
+                '<input type="text" class="box-loc-input" placeholder="مثال: قرب المخفر" style="margin-bottom:6px;">' +
+                '<label style="font-size:12px; font-weight:800; display:block; margin-bottom:4px;">أرقام الرئيسيات في علبة #' + b + ':</label>' +
+                '<input type="text" class="box-mains-input" placeholder="مثال: 1, 2, 3">';
+            container.appendChild(div);
+        }
+    }
+
+    function parseMainsList(rawStr) {
+        if (!rawStr) return [];
+        return String(rawStr).split(/[,،\s\-]+/).map(function(s) { return s.trim(); }).filter(Boolean);
+    }
+
+    function createGroup() {
+        var name = byId('newGroupName').value.trim();
+        var code = byId('newGroupCode').value.trim();
+        var cableNumber = byId('newGroupCableNumber').value.trim();
+        var cableRoute = byId('newGroupCableRoute').value.trim();
+        var location = byId('newGroupLocation').value.trim() || 'غير محدد';
+        var boxesCount = parseInt(byId('newGroupBoxesCount').value, 10);
+        var extCount = parseInt(byId('newGroupExtensionsCount').value, 10);
+        var defaultStatus = byId('newGroupDefaultStatus').value;
+
+        if (!name || isNaN(boxesCount) || boxesCount < 0 || isNaN(extCount) || extCount < 1) {
+            var err = byId('addGroupError');
+            err.innerText = 'يرجى إدخال اسم المجموعة وعدد الدواخل بشكل صحيح.';
+            err.style.display = 'block';
+            return;
+        }
+
+        var boxes = [];
+        var locInputs = document.querySelectorAll('.box-loc-input');
+        var mainsInputs = document.querySelectorAll('.box-mains-input');
+        for (var b = 1; b <= boxesCount; b++) {
+            boxes.push({
+                id: 'box_' + Date.now() + '_' + b + '_' + Math.floor(Math.random() * 1000),
+                boxNumber: b,
+                boxName: 'علبة #' + b,
+                location: (locInputs[b - 1] ? locInputs[b - 1].value.trim() : '') || 'غير محدد',
+                mains: mainsInputs[b - 1] ? parseMainsList(mainsInputs[b - 1].value) : []
+            });
+        }
+
+        var extensions = [];
+        for (var i = 1; i <= extCount; i++) {
+            extensions.push({
+                number: i,
+                status: defaultStatus,
+                reserveType: '', phoneNumber: '', copperLabel: '', faultIssue: '',
+                lastReason: defaultStatus === 'faulty' ? 'عطل مبدئي' : 'إنشاء أولي',
+                lastUpdatedBy: currentUser.fullName || currentUser.username
+            });
+        }
+
+        memoryGroups.push({
+            id: Date.now() + Math.floor(Math.random() * 10000),
+            name: name,
+            code: code,
+            cableNumber: cableNumber,
+            cableRoute: cableRoute,
+            location: location,
+            boxes: boxes,
+            extensions: extensions
+        });
+
+        memoryLogs.unshift({
+            date: new Date().toLocaleString('ar-SY'),
+            userName: currentUser.fullName || currentUser.username,
+            groupName: name,
+            locationLabel: 'إضافة مجموعة' + (code ? (' (' + code + ')') : ''),
+            status: 'جديد',
+            reason: 'كبل: ' + (cableNumber || '-') + ' | مسار: ' + (cableRoute || '-')
+        });
+
+        closeModal('addGroupModal');
+        saveData();
+        showToast('تمت إضافة المجموعة "' + name + '" بنجاح');
+    }
+
+    function openEditGroupModal(groupId) {
+        if (!isMainAdmin()) return;
+        var grp = memoryGroups.find(function(g) { return g.id === groupId; });
+        if (!grp) return;
+        editingGroupId = groupId;
+        byId('editGroupError').style.display = 'none';
+        byId('editGroupNameInput').value = grp.name || '';
+        byId('editGroupCodeInput').value = grp.code || '';
+        byId('editGroupCableNumberInput').value = grp.cableNumber || '';
+        byId('editGroupCableRouteInput').value = grp.cableRoute || '';
+        byId('editGroupLocationInput').value = grp.location || '';
+        openModal('editGroupModal');
+    }
+
+    function saveGroupEdit() {
+        if (!isMainAdmin() || !editingGroupId) return;
+        var grp = memoryGroups.find(function(g) { return g.id === editingGroupId; });
+        if (!grp) return;
+        var newName = byId('editGroupNameInput').value.trim();
+        if (!newName) {
+            var err = byId('editGroupError');
+            err.innerText = 'يرجى إدخال اسم المجموعة.';
+            err.style.display = 'block';
+            return;
+        }
+        grp.name = newName;
+        grp.code = byId('editGroupCodeInput').value.trim();
+        grp.cableNumber = byId('editGroupCableNumberInput').value.trim();
+        grp.cableRoute = byId('editGroupCableRouteInput').value.trim();
+        grp.location = byId('editGroupLocationInput').value.trim() || 'غير محدد';
+
+        memoryLogs.unshift({
+            date: new Date().toLocaleString('ar-SY'),
+            userName: currentUser.fullName || currentUser.username,
+            groupName: newName,
+            locationLabel: 'تعديل بيانات المجموعة',
+            status: 'معدّل',
+            reason: 'رمز: ' + (grp.code || '-') + ' | كبل: ' + (grp.cableNumber || '-')
+        });
+        closeModal('editGroupModal');
+        saveData();
+        showToast('تم تعديل بيانات المجموعة');
+    }
+
+    function deleteGroup(groupId) {
+        if (!isMainAdmin() || !confirm('هل أنت متأكد من حذف هذه المجموعة؟')) return;
+        memoryGroups = memoryGroups.filter(function(g) { return g.id !== groupId; });
+        saveData();
+        showToast('تم حذف المجموعة');
+    }
+
+    // --- Add Single Extension ---
+    function openAddExtensionModal() {
+        if (!isMainAdmin() && !hasPerm('canAddExtension')) return;
+        if (memoryGroups.length === 0) { showToast('أضف مجموعة أولاً'); return; }
+        byId('addExtError').style.display = 'none';
+        byId('addExtGroupSelect').innerHTML = memoryGroups.map(function(g) {
+            return '<option value="' + g.id + '">' + escapeHtml(g.name) + (g.code ? (' [' + escapeHtml(g.code) + ']') : '') + '</option>';
+        }).join('');
+        byId('addExtNumberInput').value = '';
+        byId('addExtNoteInput').value = '';
+        openModal('addExtModal');
+    }
+
+    function addSingleExtension() {
+        var gid = parseInt(byId('addExtGroupSelect').value, 10);
+        var st = byId('addExtStatusSelect').value;
+        var note = byId('addExtNoteInput').value.trim();
+        var grp = memoryGroups.find(function(g) { return g.id === gid; });
+        if (!grp) return;
+        var maxNum = grp.extensions.reduce(function(m, e) { return e.number > m ? e.number : m; }, 0);
+        var customNum = parseInt(byId('addExtNumberInput').value, 10);
+        var extNum = (!isNaN(customNum) && customNum > 0) ? customNum : (maxNum + 1);
+        grp.extensions.push({
+            number: extNum, status: st, reserveType: '', phoneNumber: '', copperLabel: '',
+            faultIssue: st === 'faulty' ? (note || 'عطل') : '',
+            lastReason: note || 'إضافة داخل جديد',
+            lastUpdatedBy: currentUser.fullName || currentUser.username
+        });
+        memoryLogs.unshift({
+            date: new Date().toLocaleString('ar-SY'),
+            userName: currentUser.fullName || currentUser.username,
+            groupName: grp.name,
+            locationLabel: 'داخل #' + extNum,
+            status: statusLabel(st),
+            reason: note || 'إضافة داخل جديد'
+        });
+        closeModal('addExtModal');
+        saveData();
+        showToast('تمت إضافة الداخل #' + extNum);
+    }
+
+    // --- Group Details ---
     function switchGroupTab(tabName) {
         currentGroupTab = tabName;
-        var isMains = tabName === 'mains';
-        byId('tabBtnMains').classList.toggle('active', isMains);
-        byId('tabBtnBoxes').classList.toggle('active', !isMains);
-        byId('mainsTabPanel').style.display = isMains ? 'block' : 'none';
-        byId('boxesTabPanel').style.display = isMains ? 'none' : 'block';
+        byId('tabBtnMains').classList.toggle('active', tabName === 'mains');
+        byId('tabBtnBoxes').classList.toggle('active', tabName === 'boxes');
+        byId('mainsTabPanel').style.display = tabName === 'mains' ? 'block' : 'none';
+        byId('boxesTabPanel').style.display = tabName === 'boxes' ? 'block' : 'none';
     }
 
     function openGroupDetails(groupId, defaultTab) {
         currentGroupId = groupId;
         switchGroupTab(defaultTab || 'mains');
-        byId('boxManageError').style.display = 'none';
-        byId('newBoxNameInput').value = '';
-        byId('newBoxLocInput').value = '';
-        byId('newBoxMainsInput').value = '';
+        byId('addBoxFormSection').style.display = (isMainAdmin() || hasPerm('canManageBoxes')) ? 'block' : 'none';
         renderGroupDetailsContent(groupId);
         openModal('groupDetailsModal');
     }
@@ -1966,68 +1831,44 @@
         var fCount = grp.extensions.filter(function(e) { return e.status === 'faulty'; }).length;
         var groupWaitlist = getWaitlistForGroup(grp);
 
-        byId('detailGroupTitle').innerText = grp.name + ' (' + (grp.location || '') + ')';
+        byId('detailGroupTitle').innerText = grp.name + (grp.code ? (' [' + grp.code + ']') : '') + ' — ' + (grp.location || '');
         byId('detailGroupSummary').innerText =
-            'دواخل المجموعة: ' + grp.extensions.length +
-            ' | العلب: ' + grp.boxes.length +
-            ' | شاغر: ' + vCount + ' | محجوز: ' + rCount + ' | عاطل: ' + fCount +
-            ' | طلبات الانتظار: ' + groupWaitlist.length;
+            'كبل: ' + (grp.cableNumber || '-') + ' | مسار: ' + (grp.cableRoute || '-') +
+            ' | دواخل: ' + grp.extensions.length + ' | علب: ' + grp.boxes.length +
+            ' | شاغر: ' + vCount + ' | محجوز: ' + rCount + ' | عاطل: ' + fCount;
 
         byId('groupBoxesTabCount').innerText = grp.boxes.length;
         byId('mainsSummaryCounts').innerHTML = 'شاغر: ' + vCount + ' | <span style="color:#dc2626;">عاطل: ' + fCount + '</span>';
 
         var wlContainer = byId('groupWaitlistContainer');
         if (groupWaitlist.length === 0) {
-            wlContainer.innerHTML = '<div style="font-size:13px; color:#6b21a8;">لا توجد طلبات انتظار مسجلة على هذه المجموعة حالياً.</div>';
+            wlContainer.innerHTML = '<div style="font-size:13px; color:#6b21a8;">لا توجد طلبات كشف أو انتظار على هذه المجموعة حالياً.</div>';
         } else {
-            wlContainer.innerHTML =
-                '<div style="overflow-x:auto;"><table class="log-table">' +
-                '<thead><tr><th>الاسم</th><th>الرقم القريب</th><th>الموبايل</th><th>العنوان</th><th>سبب عدم الإمكانية</th><th>تحديث</th></tr></thead>' +
-                '<tbody>' +
+            wlContainer.innerHTML = '<div style="overflow-x:auto;"><table class="log-table"><thead><tr><th>الاسم</th><th>المُرسل</th><th>الموبايل</th><th>الحالة</th><th>السبب</th></tr></thead><tbody>' +
                 groupWaitlist.map(function(w) {
-                    return '<tr>' +
-                        '<td><strong>' + escapeHtml(w.name) + '</strong></td>' +
-                        '<td>' + escapeHtml(w.nearPhone || '-') + '</td>' +
-                        '<td>' + escapeHtml(w.mobile || '-') + '</td>' +
-                        '<td>' + escapeHtml(w.address || '-') + '</td>' +
-                        '<td style="color:#b91c1c; font-weight:700;">' + escapeHtml(w.reason || 'غير محدد') + '</td>' +
-                        '<td><button type="button" class="btn-secondary" data-make-avail="' + w.id + '">✅ توفرت إمكانية</button></td>' +
-                    '</tr>';
-                }).join('') +
-                '</tbody></table></div>';
-
-            wlContainer.querySelectorAll('[data-make-avail]').forEach(function(btn) {
-                btn.addEventListener('click', function() {
-                    var pid = btn.getAttribute('data-make-avail');
-                    togglePossibilityAvailability(pid, 'available');
-                    renderGroupDetailsContent(groupId);
-                });
-            });
+                    var stBadge = w.availability === 'pending'
+                        ? '<span class="badge-pill" style="background:#fef3c7; color:#92400e;">⏳ بانتظار الكشف</span>'
+                        : '<span class="badge-pill unavailable">❌ لا تتوفر (انتظار)</span>';
+                    return '<tr><td><strong>' + escapeHtml(w.name) + '</strong></td><td>' + escapeHtml(w.createdBy || '-') + '</td><td>' + escapeHtml(w.mobile || w.nearPhone || '-') + '</td><td>' + stBadge + '</td><td>' + escapeHtml(w.reason || '-') + '</td></tr>';
+                }).join('') + '</tbody></table></div>';
         }
 
         var extGrid = byId('extensionsOnlyGrid');
         extGrid.innerHTML = '';
         grp.extensions.forEach(function(item, idx) {
-            var detailText = '';
-            if (item.status === 'reserved') {
-                if (item.reserveType === 'copper') {
-                    detailText = 'نحاسية: ' + (item.copperLabel || 'نحاسية المصرف');
-                } else {
-                    detailText = 'رقم: ' + (item.phoneNumber || 'غير محدد');
-                }
-            } else if (item.status === 'faulty') {
-                detailText = 'عطل: ' + (item.faultIssue || item.lastReason || '');
-            } else {
-                detailText = item.lastReason || 'شاغر';
-            }
-
+            var detailText = item.status === 'reserved'
+                ? (item.reserveType === 'copper' ? ('نحاسية: ' + (item.copperLabel || 'نحاسية المصرف')) : ('رقم: ' + (item.phoneNumber || 'غير محدد')))
+                : (item.status === 'faulty' ? ('عطل: ' + (item.faultIssue || item.lastReason || '')) : (item.lastReason || 'شاغر'));
             var card = document.createElement('div');
             card.className = 'ext-item ' + item.status;
-            card.addEventListener('click', function() { openEditExtModal(idx); });
-            card.innerHTML =
-                '<div class="ext-num">داخل #' + item.number + '</div>' +
-                '<div class="ext-status">' + statusLabel(item.status) + '</div>' +
-                '<div class="ext-detail">' + escapeHtml(detailText) + '</div>';
+            card.addEventListener('click', function() {
+                if (!isMainAdmin() && !hasPerm('canEditExtensions')) {
+                    showToast('ليس لديك صلاحية تعديل الدواخل');
+                    return;
+                }
+                openEditExtModal(idx);
+            });
+            card.innerHTML = '<div class="ext-num">داخل #' + item.number + '</div><div class="ext-status">' + statusLabel(item.status) + '</div><div class="ext-detail">' + escapeHtml(detailText) + '</div>';
             extGrid.appendChild(card);
         });
 
@@ -2037,176 +1878,105 @@
     function renderGroupBoxesList(grp) {
         var container = byId('groupBoxesListContainer');
         container.innerHTML = '';
-        var adminMode = isMainAdmin();
-
+        var canManage = isMainAdmin() || hasPerm('canManageBoxes');
         if (!grp.boxes || grp.boxes.length === 0) {
             container.innerHTML = '<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد علب مضافة في هذه المجموعة بعد.</div>';
             return;
         }
-
         grp.boxes.forEach(function(box, bIdx) {
             var mainsArr = Array.isArray(box.mains) ? box.mains : [];
             var card = document.createElement('div');
             card.className = 'box-card-item';
-
-            var leftDiv = document.createElement('div');
-            leftDiv.style.flex = '1';
-
             var chipsHtml = mainsArr.length > 0
-                ? '<div class="mains-chips">' + mainsArr.map(function(m) {
-                    return '<span class="main-num-chip">رئيسي #' + escapeHtml(m) + '</span>';
-                }).join('') + '</div>'
-                : '<div style="font-size:12px; color:var(--text-muted); margin-top:6px;">لا توجد أرقام رئيسيات محددة لهذه العلبة بعد.</div>';
+                ? '<div class="mains-chips">' + mainsArr.map(function(m) { return '<span class="main-num-chip">رئيسي #' + escapeHtml(m) + '</span>'; }).join('') + '</div>'
+                : '<div style="font-size:12px; color:var(--text-muted); margin-top:6px;">لا توجد أرقام رئيسيات محددة.</div>';
+            card.innerHTML = '<div style="flex:1;"><div style="font-size:16px; font-weight:800; color:var(--primary-dark);">📦 ' + escapeHtml(box.boxName || ('علبة #' + (bIdx + 1))) + '</div>' +
+                '<div style="font-size:13px; color:var(--text-muted);">📍 الموقع: <strong>' + escapeHtml(box.location || 'غير محدد') + '</strong></div>' + chipsHtml + '</div>';
 
-            leftDiv.innerHTML =
-                '<div style="font-size:16px; font-weight:800; color:var(--primary-dark);">📦 ' + escapeHtml(box.boxName || ('علبة #' + (bIdx + 1))) + '</div>' +
-                '<div style="font-size:13px; color:var(--text-muted); margin-top:2px;">📍 الموقع: <strong>' + escapeHtml(box.location || 'غير محدد') + '</strong></div>' +
-                '<div style="font-size:12px; font-weight:800; color:#1e40af; margin-top:8px;">أرقام الرئيسيات في العلبة (' + mainsArr.length + '):</div>' +
-                chipsHtml;
-
-            card.appendChild(leftDiv);
-
-            if (adminMode) {
+            if (canManage) {
                 var rightDiv = document.createElement('div');
                 rightDiv.style.cssText = 'display:flex; flex-direction:column; gap:8px; min-width:220px;';
-
                 var mainsInput = document.createElement('input');
                 mainsInput.type = 'text';
                 mainsInput.className = 'task-input';
-                mainsInput.placeholder = 'أرقام الرئيسيات (مثال: 1, 2, 7)';
                 mainsInput.value = mainsArr.join(', ');
-
                 var btnsRow = document.createElement('div');
                 btnsRow.style.cssText = 'display:flex; gap:8px;';
-
                 var saveMainsBtn = document.createElement('button');
                 saveMainsBtn.type = 'button';
                 saveMainsBtn.className = 'btn-secondary';
-                saveMainsBtn.style.cssText = 'flex:1; background:#dbeafe; color:#1e40af;';
                 saveMainsBtn.innerText = '💾 حفظ الرئيسيات';
                 saveMainsBtn.addEventListener('click', function() {
                     box.mains = parseMainsList(mainsInput.value);
-                    memoryLogs.unshift({
-                        date: new Date().toLocaleString('ar-SY'),
-                        userName: currentUser.fullName || currentUser.username,
-                        groupName: grp.name,
-                        locationLabel: 'تحديث رئيسيات ' + (box.boxName || 'علبة'),
-                        status: 'محدّث',
-                        reason: 'الرئيسيات: ' + (box.mains.length > 0 ? box.mains.join(', ') : 'بدون')
-                    });
                     saveData();
                     renderGroupDetailsContent(grp.id);
-                    showToast('تم تحديث أرقام الرئيسيات في العلبة');
+                    showToast('تم تحديث الرئيسيات');
                 });
-
                 var delBoxBtn = document.createElement('button');
                 delBoxBtn.type = 'button';
                 delBoxBtn.className = 'btn-secondary';
                 delBoxBtn.style.cssText = 'background:#fee2e2; color:#b91c1c;';
-                delBoxBtn.innerText = '🗑️ إلغاء العلبة';
+                delBoxBtn.innerText = '🗑️ إلغاء';
                 delBoxBtn.addEventListener('click', function() {
-                    if (!confirm('هل أنت متأكد من إلغاء وحذف هذه العلبة؟')) return;
-                    var removedBox = grp.boxes.splice(bIdx, 1)[0];
-                    memoryLogs.unshift({
-                        date: new Date().toLocaleString('ar-SY'),
-                        userName: currentUser.fullName || currentUser.username,
-                        groupName: grp.name,
-                        locationLabel: 'إلغاء علبة: ' + (removedBox ? removedBox.boxName : ''),
-                        status: 'محذوف',
-                        reason: 'تم إلغاء العلبة بواسطة الأدمن'
-                    });
+                    if (!confirm('إلغاء العلبة؟')) return;
+                    grp.boxes.splice(bIdx, 1);
                     saveData();
                     renderGroupDetailsContent(grp.id);
-                    showToast('تم إلغاء العلبة');
                 });
-
                 btnsRow.appendChild(saveMainsBtn);
                 btnsRow.appendChild(delBoxBtn);
                 rightDiv.appendChild(mainsInput);
                 rightDiv.appendChild(btnsRow);
                 card.appendChild(rightDiv);
             }
-
             container.appendChild(card);
         });
     }
 
     function addBoxToCurrentGroup() {
-        if (!isMainAdmin() || !currentGroupId) return;
+        if (!isMainAdmin() && !hasPerm('canManageBoxes')) return;
         var grp = memoryGroups.find(function(g) { return g.id === currentGroupId; });
         if (!grp) return;
         if (!Array.isArray(grp.boxes)) grp.boxes = [];
-
-        var errBox = byId('boxManageError');
-        errBox.style.display = 'none';
-
         var bName = byId('newBoxNameInput').value.trim();
-        var bLoc = byId('newBoxLocInput').value.trim() || 'غير محدد';
-        var mainsList = parseMainsList(byId('newBoxMainsInput').value);
-
         if (!bName) {
-            errBox.innerText = 'يرجى إدخال اسم أو رقم العلبة.';
-            errBox.style.display = 'block';
+            var err = byId('boxManageError');
+            err.innerText = 'يرجى إدخال اسم العلبة.';
+            err.style.display = 'block';
             return;
         }
-
-        var nextNum = grp.boxes.reduce(function(m, b) {
-            var n = parseInt(b.boxNumber, 10) || 0;
-            return n > m ? n : m;
-        }, 0) + 1;
-
         grp.boxes.push({
-            id: 'box_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
-            boxNumber: nextNum,
+            id: 'box_' + Date.now(),
+            boxNumber: grp.boxes.length + 1,
             boxName: bName,
-            location: bLoc,
-            mains: mainsList
+            location: byId('newBoxLocInput').value.trim() || 'غير محدد',
+            mains: parseMainsList(byId('newBoxMainsInput').value)
         });
-
-        memoryLogs.unshift({
-            date: new Date().toLocaleString('ar-SY'),
-            userName: currentUser.fullName || currentUser.username,
-            groupName: grp.name,
-            locationLabel: 'إضافة علبة: ' + bName,
-            status: 'جديد',
-            reason: 'الموقع: ' + bLoc + (mainsList.length ? (' | الرئيسيات: ' + mainsList.join(', ')) : '')
-        });
-
         byId('newBoxNameInput').value = '';
         byId('newBoxLocInput').value = '';
         byId('newBoxMainsInput').value = '';
-
         saveData();
         renderGroupDetailsContent(grp.id);
-        showToast('تمت إضافة العلبة بنجاح');
+        showToast('تمت إضافة العلبة');
     }
 
     function openEditExtModal(extIndex) {
         currentExtIndex = extIndex;
         var grp = memoryGroups.find(function(g) { return g.id === currentGroupId; });
         var ext = grp.extensions[extIndex];
-
         byId('editExtError').style.display = 'none';
         byId('editExtTitle').innerText = 'تعديل داخل #' + ext.number;
-        byId('editExtLocationInfo').innerHTML =
-            '<span>المجموعة: ' + escapeHtml(grp.name) + '</span>' +
-            '<span>القسم: رئيسي (داخل #' + ext.number + ')</span>' +
-            '<span>الحالة الحالية: ' + statusLabel(ext.status) + '</span>';
-
+        byId('editExtLocationInfo').innerHTML = '<span>المجموعة: ' + escapeHtml(grp.name) + '</span><span>الحالة: ' + statusLabel(ext.status) + '</span>';
         byId('editExtStatus').value = ext.status;
-
-        var gSel = byId('editExtTargetGroup');
-        gSel.innerHTML = memoryGroups.map(function(g) {
+        byId('editExtTargetGroup').innerHTML = memoryGroups.map(function(g) {
             return '<option value="' + g.id + '"' + (g.id === grp.id ? ' selected' : '') + '>' + escapeHtml(g.name) + '</option>';
         }).join('');
-
         byId('editExtNewNumber').value = ext.number;
         byId('editExtReserveType').value = ext.reserveType || 'phone';
         byId('editExtPhoneNumber').value = ext.phoneNumber || '';
         byId('editExtCopperLabel').value = ext.copperLabel || 'نحاسية المصرف';
         byId('editExtFaultIssue').value = ext.faultIssue || '';
         byId('editExtNote').value = '';
-
         toggleReserveTypeUI();
         onStatusChangeUI();
         openModal('editExtModal');
@@ -2229,197 +1999,141 @@
         var note = byId('editExtNote').value.trim();
         var newStatus = byId('editExtStatus').value;
         var faultIssue = byId('editExtFaultIssue').value.trim();
-
-        if (!note) {
+        if (!note || (newStatus === 'faulty' && !faultIssue)) {
             var err = byId('editExtError');
-            err.innerText = 'حقل الملاحظة إجباري.';
+            err.innerText = !note ? 'حقل الملاحظة إجباري.' : 'يرجى تحديد مشكلة الداخل العطلان.';
             err.style.display = 'block';
             return;
         }
-        if (newStatus === 'faulty' && !faultIssue) {
-            var err2 = byId('editExtError');
-            err2.innerText = 'يرجى تحديد مشكلة الداخل العطلان.';
-            err2.style.display = 'block';
-            return;
-        }
-
         var oldGroup = memoryGroups.find(function(g) { return g.id === currentGroupId; });
         var ext = oldGroup.extensions[currentExtIndex];
         var oldNum = ext.number;
+        var targetGroup = memoryGroups.find(function(g) { return g.id === parseInt(byId('editExtTargetGroup').value, 10); });
+        var newNum = parseInt(byId('editExtNewNumber').value, 10) || oldNum;
 
-        var targetGid = parseInt(byId('editExtTargetGroup').value, 10);
-        var targetGroup = memoryGroups.find(function(g) { return g.id === targetGid; });
-        var parsedNewNum = parseInt(byId('editExtNewNumber').value, 10);
-        var newNum = (!isNaN(parsedNewNum) && parsedNewNum > 0) ? parsedNewNum : oldNum;
-
-        var reserveType = byId('editExtReserveType').value;
-        var phoneNum = byId('editExtPhoneNumber').value.trim();
-        var copperLbl = byId('editExtCopperLabel').value.trim() || 'نحاسية المصرف';
-        var vacateReason = byId('editExtVacateReason').value;
-
-        var summaryParts = [];
-        if (newStatus === 'reserved') {
-            ext.reserveType = reserveType;
-            ext.phoneNumber = reserveType === 'phone' ? phoneNum : '';
-            ext.copperLabel = reserveType === 'copper' ? copperLbl : '';
-            ext.faultIssue = '';
-            summaryParts.push(reserveType === 'copper' ? ('نحاسية: ' + copperLbl) : ('رقم محجوز: ' + (phoneNum || 'غير محدد')));
-        } else if (newStatus === 'faulty') {
-            ext.faultIssue = faultIssue;
-            ext.reserveType = '';
-            ext.phoneNumber = '';
-            ext.copperLabel = '';
-            summaryParts.push('مشكلة العطل: ' + faultIssue);
-        } else {
-            ext.reserveType = '';
-            ext.phoneNumber = '';
-            ext.copperLabel = '';
-            ext.faultIssue = '';
-            summaryParts.push('سبب الفضاوة: ' + vacateReason);
-        }
-        summaryParts.push('ملاحظة: ' + note);
-        var fullReason = summaryParts.join(' | ');
-
+        ext.reserveType = newStatus === 'reserved' ? byId('editExtReserveType').value : '';
+        ext.phoneNumber = (newStatus === 'reserved' && ext.reserveType === 'phone') ? byId('editExtPhoneNumber').value.trim() : '';
+        ext.copperLabel = (newStatus === 'reserved' && ext.reserveType === 'copper') ? (byId('editExtCopperLabel').value.trim() || 'نحاسية المصرف') : '';
+        ext.faultIssue = newStatus === 'faulty' ? faultIssue : '';
         ext.number = newNum;
         ext.status = newStatus;
-        ext.lastReason = fullReason;
+        ext.lastReason = note;
         ext.lastUpdatedBy = currentUser.fullName || currentUser.username;
 
         if (targetGroup.id !== oldGroup.id) {
             oldGroup.extensions.splice(currentExtIndex, 1);
             targetGroup.extensions.push(ext);
         }
-
-        var movedText = 'تم تعديل الداخل رقم #' + oldNum + ' في المجموعة ' + oldGroup.name +
-            ' إلى الداخل #' + newNum + ' في المجموعة ' + targetGroup.name;
-
         memoryLogs.unshift({
             date: new Date().toLocaleString('ar-SY'),
             userName: currentUser.fullName || currentUser.username,
             groupName: targetGroup.name,
-            locationLabel: movedText,
+            locationLabel: 'داخل #' + oldNum + ' -> #' + newNum,
             status: statusLabel(newStatus),
-            reason: fullReason
+            reason: note
         });
-
         saveData();
         closeModal('editExtModal');
         openGroupDetails(targetGroup.id, 'mains');
         showToast('تم حفظ التعديل');
     }
 
+    // --- Possibilities & Subscriber Notification ---
     function buildDoneByBadge(executorName, timeText) {
         if (!executorName) return '';
-        return '<div class="done-by-box">' +
-            '<span class="done-by-title">✅ تم تنفيذها من قبل</span>' +
-            '<span class="done-by-user">' + escapeHtml(executorName) + '</span>' +
-            (timeText ? '<small style="color:#047857;">' + escapeHtml(timeText) + '</small>' : '') +
-        '</div>';
+        return '<div class="done-by-box"><span class="done-by-title">✅ تم تنفيذها من قبل</span><span class="done-by-user">' + escapeHtml(executorName) + '</span>' +
+            (timeText ? '<small style="color:#047857;">' + escapeHtml(timeText) + '</small>' : '') + '</div>';
     }
 
     function openPossibilitiesModal() {
         byId('possError').style.display = 'none';
-        var creatorBox = byId('adminPossCreatorBox');
-        if (isMainAdmin()) {
-            creatorBox.classList.remove('hidden-role');
-            byId('possName').value = '';
-            byId('possNearPhone').value = '';
-            byId('possMobile').value = '';
-            byId('possAddress').value = '';
-            byId('possAvailability').value = 'available';
-            byId('possReason').value = '';
-            byId('possReasonGroup').style.display = 'none';
+        var canReq = isMainAdmin() || hasPerm('canRequestPossibility');
+        byId('possCreatorBox').style.display = canReq ? 'block' : 'none';
+        byId('possAssigneeWrap').style.display = isMainAdmin() ? 'block' : 'none';
+        byId('possAvailWrap').style.display = isMainAdmin() ? 'block' : 'none';
+        byId('possCreatorTitle').innerText = isMainAdmin()
+            ? '➕ إرسال طلب إمكانية تركيب:'
+            : '📡 إرسال طلب كشف إمكانية تركيب إلى الإدارة والمجموعة:';
 
-            var aSel = byId('possAssigneeSelect');
-            var nonAdminUsers = memoryUsers.filter(function(u) { return u.role !== 'admin'; });
-            var usersList = nonAdminUsers.length > 0 ? nonAdminUsers : memoryUsers;
-            aSel.innerHTML = usersList.map(function(u) {
-                return '<option value="' + escapeHtml(u.id) + '" data-name="' + escapeHtml(u.fullName || u.username) + '">' + escapeHtml(u.fullName || u.username) + '</option>';
+        var aSel = byId('possAssigneeSelect');
+        var nonAdminUsers = memoryUsers.filter(function(u) { return u.role !== 'admin'; });
+        aSel.innerHTML = '<option value="">-- الإدارة / تلقائي --</option>' + nonAdminUsers.map(function(u) {
+            return '<option value="' + escapeHtml(u.id) + '" data-name="' + escapeHtml(u.fullName || u.username) + '">' + escapeHtml(u.fullName || u.username) + '</option>';
+        }).join('');
+
+        byId('possGroupSelect').innerHTML = memoryGroups.length === 0
+            ? '<option value="">-- لا توجد مجموعات --</option>'
+            : memoryGroups.map(function(g) {
+                return '<option value="' + g.id + '">' + escapeHtml(g.name) + (g.code ? (' [' + escapeHtml(g.code) + ']') : '') + '</option>';
             }).join('');
 
-            var gSel = byId('possGroupSelect');
-            if (memoryGroups.length === 0) {
-                gSel.innerHTML = '<option value="">-- لا توجد مجموعات بعد --</option>';
-            } else {
-                gSel.innerHTML = memoryGroups.map(function(g) {
-                    return '<option value="' + g.id + '">' + escapeHtml(g.name) + ' (' + escapeHtml(g.location || '') + ')</option>';
-                }).join('');
-            }
-        } else {
-            creatorBox.classList.add('hidden-role');
-        }
+        byId('possName').value = '';
+        byId('possNearPhone').value = '';
+        byId('possMobile').value = '';
+        byId('possAddress').value = '';
+        byId('possReason').value = '';
+        byId('possReasonGroup').style.display = 'none';
+        byId('possAvailability').value = isMainAdmin() ? 'available' : 'pending';
 
         renderAdminExecutionsBox();
         renderPossibilitiesTable();
 
         if (isMainAdmin()) {
-            var execKeys = getExecutedPossibilitiesForAdmin().map(function(p) {
-                return String(p.id) + '_' + String(p.executedAt || '');
+            var keys = getExecutedPossibilitiesForAdmin().map(function(p) {
+                return String(p.id) + '_' + String(p.executedAt || '') + '_' + String(p.notifiedAt || '');
             });
-            markSeenItems('execKeys', execKeys);
+            markSeenItems('execKeys', keys);
         } else {
-            var myPossIds = memoryPossibilities.filter(function(p) { return isAssignedToCurrentUser(p); }).map(function(p) { return p.id; });
-            markSeenItems('possIds', myPossIds);
+            var myIds = memoryPossibilities.filter(function(p) { return isAssignedToCurrentUser(p); }).map(function(p) { return p.id; });
+            markSeenItems('possIds', myIds);
         }
-
         openModal('possibilitiesModal');
     }
 
     function renderAdminExecutionsBox() {
         var box = byId('adminPossExecutionBox');
         var listEl = byId('adminPossExecutionList');
-        if (!isMainAdmin()) {
-            box.style.display = 'none';
-            return;
-        }
-        var executedItems = getExecutedPossibilitiesForAdmin();
-        if (executedItems.length === 0) {
-            box.style.display = 'none';
-            return;
-        }
+        if (!isMainAdmin()) { box.style.display = 'none'; return; }
+        var items = getExecutedPossibilitiesForAdmin();
+        if (items.length === 0) { box.style.display = 'none'; return; }
         box.style.display = 'block';
-        listEl.innerHTML = executedItems.slice(0, 8).map(function(p) {
+        listEl.innerHTML = items.slice(0, 8).map(function(p) {
             var execUser = p.executedBy || p.assignee || 'مستخدم';
-            var stText = p.availability === 'available' ? 'تتوفر إمكانية' : ('لا تتوفر إمكانية — السبب: ' + (p.reason || ''));
+            var notifiedTxt = p.notified ? (' | 📞 تم إبلاغ المشترك بواسطة ' + escapeHtml(p.notifiedBy || '')) : '';
             return '<div class="exec-alert-item">' +
-                '<div style="font-weight:800; color:#047857; margin-bottom:2px;">تم تنفيذها من قبل</div>' +
-                '<div style="font-size:13px; font-weight:800; color:#1e293b; margin-bottom:4px;">👤 ' + escapeHtml(execUser) + '</div>' +
-                '<div>المشترك: <strong>' + escapeHtml(p.name) + '</strong> (' + escapeHtml(p.groupName || 'غير محدد') + ') — النتيجة: <strong>' + escapeHtml(stText) + '</strong> ' +
-                '<span style="color:#047857;">(' + escapeHtml(p.executedAt || '') + ')</span></div>' +
+                '<div style="font-weight:800; color:#047857;">تم تنفيذها من قبل</div>' +
+                '<div style="font-size:13px; font-weight:800; color:#1e293b;">👤 ' + escapeHtml(execUser) + '</div>' +
+                '<div>المشترك: <strong>' + escapeHtml(p.name) + '</strong> (' + escapeHtml(p.groupName || '-') + ') — ' + escapeHtml(p.reason || '') + notifiedTxt + '</div>' +
             '</div>';
         }).join('');
     }
 
     function savePossibility() {
-        if (!isMainAdmin()) return;
-
-        var aSel = byId('possAssigneeSelect');
-        var assigneeId = aSel.value;
-        var aOpt = aSel.options[aSel.selectedIndex];
-        var assigneeName = aOpt ? (aOpt.getAttribute('data-name') || aOpt.text) : '';
-
+        if (!isMainAdmin() && !hasPerm('canRequestPossibility')) return;
         var name = byId('possName').value.trim();
         var nearPhone = byId('possNearPhone').value.trim();
         var mobile = byId('possMobile').value.trim();
         var address = byId('possAddress').value.trim();
         var groupId = byId('possGroupSelect').value;
-        var availability = byId('possAvailability').value;
+        var availability = isMainAdmin() ? byId('possAvailability').value : 'pending';
         var reason = byId('possReason').value.trim();
 
-        var errBox = byId('possError');
-        errBox.style.display = 'none';
-
-        if (!assigneeId || !name || (!nearPhone && !mobile)) {
-            errBox.innerText = 'يرجى تحديد المستخدم المكلف وإدخال الاسم ورقم الهاتف القريب أو الموبايل.';
-            errBox.style.display = 'block';
+        if (!name || (!nearPhone && !mobile)) {
+            var err = byId('possError');
+            err.innerText = 'يرجى إدخال اسم المشترك ورقم الهاتف القريب أو الموبايل.';
+            err.style.display = 'block';
             return;
         }
         if (availability === 'unavailable' && !reason) {
-            errBox.innerText = 'يرجى كتابة سبب عدم توفر الإمكانية ليظهر في قائمة الانتظار.';
-            errBox.style.display = 'block';
+            var err2 = byId('possError');
+            err2.innerText = 'يرجى كتابة سبب عدم توفر الإمكانية.';
+            err2.style.display = 'block';
             return;
         }
 
+        var aSel = byId('possAssigneeSelect');
+        var assigneeId = isMainAdmin() ? aSel.value : '';
+        var assigneeName = isMainAdmin() && aSel.selectedIndex > 0 ? (aSel.options[aSel.selectedIndex].getAttribute('data-name') || '') : 'الإدارة';
         var grp = memoryGroups.find(function(g) { return String(g.id) === String(groupId); });
         var groupName = grp ? grp.name : 'غير محدد';
 
@@ -2433,14 +2147,17 @@
             groupId: grp ? grp.id : '',
             groupName: groupName,
             availability: availability,
-            reason: availability === 'unavailable' ? reason : 'تتوفر إمكانية تركيب',
-            source: 'إرسال من الأدمن',
+            reason: availability === 'unavailable' ? reason : (availability === 'available' ? 'تتوفر إمكانية تركيب' : 'بانتظار الكشف'),
+            source: isMainAdmin() ? 'إرسال من الأدمن' : ('طلب كشف من ' + (currentUser.fullName || currentUser.username)),
             notified: false,
+            notifiedBy: '',
+            notifiedAt: '',
             executed: false,
             executedBy: '',
             executedAt: '',
             assigneeId: assigneeId,
             assignee: assigneeName,
+            createdById: currentUser.id,
             createdBy: currentUser.fullName || currentUser.username
         });
 
@@ -2448,23 +2165,21 @@
             date: new Date().toLocaleString('ar-SY'),
             userName: currentUser.fullName || currentUser.username,
             groupName: groupName,
-            locationLabel: 'إرسال إمكانية إلى: ' + assigneeName + ' (' + name + ')',
-            status: availability === 'available' ? 'تتوفر إمكانية' : 'قائمة انتظار',
-            reason: availability === 'unavailable' ? reason : 'بانتظار تنفيذ المستخدم'
+            locationLabel: 'طلب كشف إمكانية: ' + name,
+            status: 'طلب جديد',
+            reason: 'مجموعة: ' + groupName
         });
-
-        byId('possName').value = '';
-        byId('possNearPhone').value = '';
-        byId('possMobile').value = '';
-        byId('possAddress').value = '';
-        byId('possReason').value = '';
 
         saveData();
         renderPossibilitiesTable();
-        showToast('تم إرسال الإمكانية إلى حساب: ' + assigneeName);
+        showToast('تم إرسال طلب كشف الإمكانية بنجاح');
     }
 
     function togglePossibilityAvailability(possId, newState) {
+        if (!isMainAdmin() && !hasPerm('canExecutePossibility')) {
+            showToast('ليس لديك صلاحية تنفيذ الإمكانيات');
+            return;
+        }
         var item = memoryPossibilities.find(function(p) { return String(p.id) === String(possId); });
         if (!item) return;
         if (newState === 'unavailable') {
@@ -2472,78 +2187,79 @@
             if (r === null) return;
             item.availability = 'unavailable';
             item.reason = r.trim() || 'لا تتوفر إمكانية';
-        } else {
+        } else if (newState === 'available') {
             item.availability = 'available';
             item.reason = 'تتوفر إمكانية تركيب';
+        } else {
+            item.availability = 'pending';
+            item.reason = 'بانتظار الكشف';
         }
 
         item.executed = true;
-        item.executedBy = currentUser ? (currentUser.fullName || currentUser.username) : 'مستخدم';
+        item.executedBy = currentUser.fullName || currentUser.username;
         item.executedAt = new Date().toLocaleString('ar-SY');
 
         memoryLogs.unshift({
             date: item.executedAt,
             userName: item.executedBy,
             groupName: item.groupName || 'غير محدد',
-            locationLabel: 'تنفيذ إمكانية: ' + item.name,
-            status: newState === 'available' ? 'تم التنفيذ (متوفرة)' : 'تم التنفيذ (انتظار)',
+            locationLabel: 'نتيجة إمكانية: ' + item.name,
+            status: newState === 'available' ? 'تتوفر إمكانية' : (newState === 'unavailable' ? 'لا تتوفر' : 'قيد الكشف'),
             reason: item.reason
         });
 
         saveData();
         renderPossibilitiesTable();
         renderAdminExecutionsBox();
-        showToast('تم تنفيذ الإمكانية وإرسال إشعار للأدمن الرئيسي');
+        showToast('تم تحديث نتيجة الإمكانية');
     }
 
     function renderPossibilitiesTable() {
         var tbody = byId('possibilitiesTableBody');
         var adminMode = isMainAdmin();
+        var canExec = adminMode || hasPerm('canExecutePossibility');
         var list = adminMode
             ? memoryPossibilities
-            : memoryPossibilities.filter(function(p) { return isAssignedToCurrentUser(p); });
+            : memoryPossibilities.filter(function(p) { return isAssignedToCurrentUser(p) || hasPerm('canExecutePossibility'); });
 
         if (list.length === 0) {
-            tbody.innerHTML = '<tr><td colspan="8" style="text-align:center; padding:18px; color:var(--text-muted);">' +
-                (adminMode ? 'لا توجد طلبات إمكانيات مسجلة بعد.' : 'لا توجد إمكانيات موكلة إلى حسابك حالياً.') +
-            '</td></tr>';
+            tbody.innerHTML = '<tr><td colspan="9" style="text-align:center; padding:18px; color:var(--text-muted);">لا توجد طلبات إمكانيات مسجلة.</td></tr>';
             return;
         }
 
         tbody.innerHTML = list.map(function(p) {
-            var isAvail = p.availability === 'available';
-            var execUser = p.executedBy || p.assignee || '';
-            var execStatusHtml = '';
+            var statusHtml = p.availability === 'available'
+                ? '<span class="badge-pill available">✅ تتوفر إمكانية</span>'
+                : (p.availability === 'unavailable'
+                    ? '<span class="badge-pill unavailable">❌ لا تتوفر (انتظار)</span><br><small style="color:#b91c1c; font-weight:700;">' + escapeHtml(p.reason || '') + '</small>'
+                    : '<span class="badge-pill" style="background:#fef3c7; color:#92400e;">⏳ بانتظار الكشف</span>');
 
-            if (p.executed) {
-                if (adminMode) {
-                    execStatusHtml = '<div style="margin-top:6px;">' + buildDoneByBadge(execUser, p.executedAt) + '</div>';
-                } else {
-                    execStatusHtml = '<br><small style="color:#0d8a53; font-weight:800;">✅ نُفّذت بواسطة ' + escapeHtml(execUser) + '</small>';
-                }
-            } else {
-                execStatusHtml = '<br><small style="color:#d97706; font-weight:700;">⏳ بانتظار التنفيذ</small>';
-            }
+            var notifiedHtml = p.notified
+                ? '<br><small style="color:#0f766e; font-weight:800;">📞 تم إبلاغ المشترك (' + escapeHtml(p.notifiedBy || '') + ')</small>'
+                : '';
+
+            var execBadge = p.executed && adminMode
+                ? '<div style="margin-top:4px;">' + buildDoneByBadge(p.executedBy || p.assignee, p.executedAt) + '</div>'
+                : '';
+
+            var actionCell = canExec
+                ? '<select class="task-input" data-poss-toggle="' + p.id + '">' +
+                    '<option value="pending"' + (p.availability === 'pending' ? ' selected' : '') + '>قيد الكشف</option>' +
+                    '<option value="available"' + (p.availability === 'available' ? ' selected' : '') + '>تتوفر إمكانية</option>' +
+                    '<option value="unavailable"' + (p.availability === 'unavailable' ? ' selected' : '') + '>لا تتوفر إمكانية</option>' +
+                  '</select>'
+                : '<span style="font-size:12px; color:#64748b; font-weight:700;">بانتظار التنفيذ</span>';
 
             return '<tr>' +
                 '<td><strong>' + escapeHtml(p.name) + '</strong></td>' +
-                '<td><strong>' + escapeHtml(p.assignee || '-') + '</strong></td>' +
+                '<td>' + escapeHtml(p.createdBy || '-') + '</td>' +
+                '<td>' + escapeHtml(p.assignee || '-') + '</td>' +
                 '<td>' + escapeHtml(p.nearPhone || '-') + '</td>' +
                 '<td>' + escapeHtml(p.mobile || '-') + '</td>' +
                 '<td>' + escapeHtml(p.address || '-') + '</td>' +
-                '<td>' + escapeHtml(p.groupName || 'غير محدد') + '</td>' +
-                '<td>' +
-                    (isAvail
-                        ? '<span class="badge-pill available">✅ تتوفر إمكانية</span>'
-                        : '<span class="badge-pill unavailable">⏳ لا تتوفر (انتظار)</span><br><small style="color:#b91c1c; font-weight:700;">السبب: ' + escapeHtml(p.reason || '') + '</small>') +
-                    execStatusHtml +
-                '</td>' +
-                '<td>' +
-                    '<select class="task-input" data-poss-toggle="' + p.id + '">' +
-                        '<option value="available"' + (isAvail ? ' selected' : '') + '>تتوفر إمكانية</option>' +
-                        '<option value="unavailable"' + (!isAvail ? ' selected' : '') + '>لا تتوفر إمكانية</option>' +
-                    '</select>' +
-                '</td>' +
+                '<td><strong>' + escapeHtml(p.groupName || '-') + '</strong></td>' +
+                '<td>' + statusHtml + notifiedHtml + execBadge + '</td>' +
+                '<td>' + actionCell + '</td>' +
             '</tr>';
         }).join('');
 
@@ -2556,6 +2272,7 @@
 
     function openReadyInstallModal() {
         var tbody = byId('readyInstallTableBody');
+        var canNotify = isMainAdmin() || hasPerm('canNotifySubscriber');
         var list = memoryPossibilities.filter(function(p) { return p.availability === 'available'; });
         if (list.length === 0) {
             tbody.innerHTML = '<tr><td colspan="7" style="text-align:center; padding:20px; color:var(--text-muted);">لا توجد إمكانيات متوفرة لإبلاغ المشتركين حالياً.</td></tr>';
@@ -2567,11 +2284,13 @@
                     '<td>' + escapeHtml(p.nearPhone || '-') + '</td>' +
                     '<td><strong>' + escapeHtml(p.mobile || '-') + '</strong></td>' +
                     '<td>' + escapeHtml(p.address || '-') + '</td>' +
-                    '<td>' + escapeHtml(p.groupName || 'غير محدد') + ' <small style="color:#64748b;">(' + escapeHtml(p.source || '') + ')</small></td>' +
+                    '<td>' + escapeHtml(p.groupName || '-') + '</td>' +
                     '<td>' +
-                        '<button type="button" class="btn-secondary" style="' + (p.notified ? 'background:#dcfce7; color:#166534;' : '') + '" data-notify-id="' + p.id + '">' +
-                            (p.notified ? '✔️ تم إبلاغ المشترك' : '📞 تأكيد الإبلاغ') +
-                        '</button>' +
+                        (canNotify
+                            ? '<button type="button" class="btn-secondary" style="' + (p.notified ? 'background:#dcfce7; color:#166534;' : '') + '" data-notify-id="' + p.id + '">' +
+                                (p.notified ? '✔️ تم إبلاغ المشترك' : '📞 تأكيد الإبلاغ') +
+                              '</button>'
+                            : (p.notified ? '✔️ تم الإبلاغ' : '⏳ بانتظار الإبلاغ')) +
                     '</td>' +
                 '</tr>';
             }).join('');
@@ -2582,8 +2301,19 @@
                     var item = memoryPossibilities.find(function(x) { return String(x.id) === String(pid); });
                     if (item) {
                         item.notified = !item.notified;
+                        item.notifiedBy = item.notified ? (currentUser.fullName || currentUser.username) : '';
+                        item.notifiedAt = item.notified ? new Date().toLocaleString('ar-SY') : '';
+                        memoryLogs.unshift({
+                            date: new Date().toLocaleString('ar-SY'),
+                            userName: currentUser.fullName || currentUser.username,
+                            groupName: item.groupName || '-',
+                            locationLabel: 'إبلاغ المشترك: ' + item.name,
+                            status: item.notified ? 'تم الإبلاغ' : 'إلغاء الإبلاغ',
+                            reason: item.mobile || item.nearPhone || ''
+                        });
                         saveData();
                         openReadyInstallModal();
+                        showToast(item.notified ? 'تم تسجيل إبلاغ المشترك وإشعار الأدمن' : 'تم إلغاء تأكيد الإبلاغ');
                     }
                 });
             });
@@ -2591,611 +2321,263 @@
         openModal('readyInstallModal');
     }
 
+    // --- Tasks ---
     function resetTaskCreatorForm() {
         editingTaskId = null;
         byId('taskFormModeTitle').innerText = '➕ إنشاء مهمة جديدة وإرسالها للمستخدم';
         byId('btnCancelTaskEdit').style.display = 'none';
         byId('btnSaveTaskSheet').innerText = 'حفظ وإرسال المهمة للمستخدم';
-
-        var assigneeSel = byId('taskAssigneeSelect');
         var nonAdminUsers = memoryUsers.filter(function(u) { return u.role !== 'admin'; });
-        var listToShow = nonAdminUsers.length > 0 ? nonAdminUsers : memoryUsers;
-        assigneeSel.innerHTML = listToShow.map(function(u) {
+        byId('taskAssigneeSelect').innerHTML = (nonAdminUsers.length ? nonAdminUsers : memoryUsers).map(function(u) {
             return '<option value="' + escapeHtml(u.id) + '" data-name="' + escapeHtml(u.fullName || u.username) + '">' + escapeHtml(u.fullName || u.username) + '</option>';
         }).join('');
-
-        var today = new Date().toISOString().split('T')[0];
-        byId('taskDateInput').value = today;
-
+        byId('taskDateInput').value = new Date().toISOString().split('T')[0];
         byId('taskDraftRowsBody').innerHTML = '';
         addTaskDraftRow();
     }
 
     function openTasksModal() {
         byId('taskError').style.display = 'none';
-        var adminBox = byId('adminTaskCreatorBox');
+        byId('adminTaskCreatorBox').classList.toggle('hidden-role', !isMainAdmin());
         if (isMainAdmin()) {
-            adminBox.classList.remove('hidden-role');
-            byId('savedTasksSectionTitle').innerText = 'جميع المهام المُرسلة للمستخدمين (يمكنك التعديل أو الحذف ومتابعة كيفية الإصلاح):';
             resetTaskCreatorForm();
-            var adminSeenKeys = [];
+            var keys = [];
             memoryTasks.forEach(function(t) {
-                var hasUserRepair = Array.isArray(t.rows) && t.rows.some(function(r) { return Boolean(r.repairDetail); });
-                if (hasUserRepair) {
-                    adminSeenKeys.push(String(t.id) + '_replied');
+                if (Array.isArray(t.rows) && t.rows.some(function(r) { return Boolean(r.repairDetail); })) {
+                    keys.push(String(t.id) + '_replied');
                 }
             });
-            markSeenItems('taskIds', adminSeenKeys);
+            markSeenItems('taskIds', keys);
         } else {
-            adminBox.classList.add('hidden-role');
-            byId('savedTasksSectionTitle').innerText = 'المهام الموكلة إليك (حدد حالة وكيفية الإصلاح لكل بند واضغط حفظ):';
-            var myTaskIds = getVisibleTasksForCurrentUser().map(function(t) { return t.id; });
-            markSeenItems('taskIds', myTaskIds);
+            markSeenItems('taskIds', getVisibleTasksForCurrentUser().map(function(t) { return t.id; }));
         }
         renderSavedTasks();
         openModal('tasksModal');
     }
 
-    function buildGroupOptionsHtml(selectedGroupName) {
-        var opts = '<option value="">-- اختر المجموعة --</option>';
-        memoryGroups.forEach(function(g) {
-            var sel = (selectedGroupName && selectedGroupName === g.name) ? ' selected' : '';
-            opts += '<option value="' + escapeHtml(g.name) + '" data-gid="' + g.id + '"' + sel + '>' + escapeHtml(g.name) + '</option>';
-        });
-        return opts;
-    }
-
-    function addTaskDraftRow(existingRow) {
+    function addTaskDraftRow(r) {
+        r = r || {};
         var tbody = byId('taskDraftRowsBody');
-        var r = existingRow || {};
         var tr = document.createElement('tr');
         tr.setAttribute('data-repair-status', r.repairStatus || 'pending');
         tr.setAttribute('data-repair-detail', r.repairDetail || '');
         tr.setAttribute('data-repaired-by', r.repairedBy || '');
         tr.setAttribute('data-repaired-at', r.repairedAt || '');
-
+        var grpOpts = '<option value="">-- اختر --</option>' + memoryGroups.map(function(g) {
+            return '<option value="' + escapeHtml(g.name) + '" data-gid="' + g.id + '"' + (r.groupName === g.name ? ' selected' : '') + '>' + escapeHtml(g.name) + '</option>';
+        }).join('');
         tr.innerHTML =
-            '<td><input type="text" class="task-input t-sub-name" placeholder="اسم المشترك" value="' + escapeHtml(r.subName || '') + '"></td>' +
-            '<td><input type="text" class="task-input t-landline" placeholder="الأرضي" value="' + escapeHtml(r.landline || '') + '"></td>' +
-            '<td><input type="text" class="task-input t-mobile" placeholder="الموبايل" value="' + escapeHtml(r.mobile || '') + '"></td>' +
-            '<td><select class="task-input t-group">' + buildGroupOptionsHtml(r.groupName || '') + '</select></td>' +
-            '<td><input type="text" class="task-input t-main" placeholder="الرئيسي" value="' + escapeHtml(r.mainLine || '') + '"></td>' +
-            '<td><input type="text" class="task-input t-sub" placeholder="الفرعي" value="' + escapeHtml(r.subLine || '') + '"></td>' +
-            '<td><input type="text" class="task-input t-box" placeholder="العلبة" value="' + escapeHtml(r.boxName || '') + '"></td>' +
-            '<td><input type="text" class="task-input t-fault-type" placeholder="نوع العطل (مثال: قطع/تشويش)" value="' + escapeHtml(r.faultType || '') + '"></td>' +
-            '<td><input type="text" class="task-input t-note" placeholder="ملاحظة" value="' + escapeHtml(r.note || '') + '"></td>' +
-            '<td>' +
-                '<select class="task-input t-install-poss">' +
-                    '<option value="none"' + ((r.installPoss || 'none') === 'none' ? ' selected' : '') + '>بدون طلب تركيب</option>' +
-                    '<option value="available"' + (r.installPoss === 'available' ? ' selected' : '') + '>تتوفر إمكانية تركيب</option>' +
-                    '<option value="unavailable"' + (r.installPoss === 'unavailable' ? ' selected' : '') + '>لا تتوفر إمكانية تركيب</option>' +
-                '</select>' +
-            '</td>' +
-            '<td><input type="text" class="task-input t-poss-reason" placeholder="سبب عدم الإمكانية (إن وجد)" value="' + escapeHtml(r.possReason || '') + '"></td>' +
+            '<td><input type="text" class="task-input t-sub-name" value="' + escapeHtml(r.subName || '') + '"></td>' +
+            '<td><input type="text" class="task-input t-landline" value="' + escapeHtml(r.landline || '') + '"></td>' +
+            '<td><input type="text" class="task-input t-mobile" value="' + escapeHtml(r.mobile || '') + '"></td>' +
+            '<td><select class="task-input t-group">' + grpOpts + '</select></td>' +
+            '<td><input type="text" class="task-input t-main" value="' + escapeHtml(r.mainLine || '') + '"></td>' +
+            '<td><input type="text" class="task-input t-sub" value="' + escapeHtml(r.subLine || '') + '"></td>' +
+            '<td><input type="text" class="task-input t-box" value="' + escapeHtml(r.boxName || '') + '"></td>' +
+            '<td><input type="text" class="task-input t-fault-type" value="' + escapeHtml(r.faultType || '') + '"></td>' +
+            '<td><input type="text" class="task-input t-note" value="' + escapeHtml(r.note || '') + '"></td>' +
+            '<td><select class="task-input t-install-poss"><option value="none">بدون</option><option value="available"' + (r.installPoss === 'available' ? ' selected' : '') + '>تتوفر</option><option value="unavailable"' + (r.installPoss === 'unavailable' ? ' selected' : '') + '>لا تتوفر</option></select></td>' +
+            '<td><input type="text" class="task-input t-poss-reason" value="' + escapeHtml(r.possReason || '') + '"></td>' +
             '<td><button type="button" class="btn-secondary btn-del-draft-row">✕</button></td>';
-
-        tr.querySelector('.btn-del-draft-row').addEventListener('click', function() {
-            if (tbody.children.length > 1) {
-                tr.remove();
-            }
-        });
+        tr.querySelector('.btn-del-draft-row').addEventListener('click', function() { if (tbody.children.length > 1) tr.remove(); });
         tbody.appendChild(tr);
-    }
-
-    function startEditTask(taskId) {
-        if (!isMainAdmin()) return;
-        var task = memoryTasks.find(function(t) { return t.id === taskId; });
-        if (!task) return;
-
-        editingTaskId = task.id;
-        byId('taskError').style.display = 'none';
-        byId('taskFormModeTitle').innerText = '✏️ تعديل المهمة الموجهة إلى: ' + (task.assignee || '');
-        byId('btnCancelTaskEdit').style.display = 'inline-block';
-        byId('btnSaveTaskSheet').innerText = '💾 حفظ التعديلات على المهمة';
-
-        var assigneeSel = byId('taskAssigneeSelect');
-        if (task.assigneeId) {
-            assigneeSel.value = task.assigneeId;
-        }
-        byId('taskDateInput').value = task.date || new Date().toISOString().split('T')[0];
-
-        byId('taskDraftRowsBody').innerHTML = '';
-        if (Array.isArray(task.rows) && task.rows.length > 0) {
-            task.rows.forEach(function(row) { addTaskDraftRow(row); });
-        } else {
-            addTaskDraftRow();
-        }
-        byId('adminTaskCreatorBox').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function deleteTask(taskId) {
-        if (!isMainAdmin()) return;
-        if (!confirm('هل أنت متأكد من مسح هذه المهمة نهائياً؟')) return;
-        var target = memoryTasks.find(function(t) { return t.id === taskId; });
-        memoryTasks = memoryTasks.filter(function(t) { return t.id !== taskId; });
-        if (editingTaskId === taskId) {
-            resetTaskCreatorForm();
-        }
-        if (target) {
-            memoryLogs.unshift({
-                date: new Date().toLocaleString('ar-SY'),
-                userName: currentUser.fullName || currentUser.username,
-                groupName: 'مهام المستخدمين',
-                locationLabel: 'مسح مهمة: ' + (target.assignee || '') + ' (' + (target.date || '') + ')',
-                status: 'محذوف',
-                reason: 'تم مسح المهمة بواسطة الأدمن الرئيسي'
-            });
-        }
-        saveData();
-        renderSavedTasks();
-        showToast('تم مسح المهمة بنجاح');
     }
 
     function saveTaskSheet() {
         if (!isMainAdmin()) return;
-
-        var assigneeSel = byId('taskAssigneeSelect');
-        var assigneeId = assigneeSel.value;
-        var selectedUserOpt = assigneeSel.options[assigneeSel.selectedIndex];
-        var assigneeName = selectedUserOpt ? (selectedUserOpt.getAttribute('data-name') || selectedUserOpt.text) : '';
+        var aSel = byId('taskAssigneeSelect');
+        var assigneeId = aSel.value;
+        var assigneeName = aSel.options[aSel.selectedIndex] ? (aSel.options[aSel.selectedIndex].getAttribute('data-name') || aSel.options[aSel.selectedIndex].text) : '';
         var taskDate = byId('taskDateInput').value;
-        var errBox = byId('taskError');
-        errBox.style.display = 'none';
-
-        if (!assigneeId || !taskDate) {
-            errBox.innerText = 'يرجى تحديد اسم المكلف بالمهمة والتاريخ.';
-            errBox.style.display = 'block';
-            return;
-        }
-
-        var rowsEls = document.querySelectorAll('#taskDraftRowsBody tr');
         var rowsData = [];
-        var validationError = '';
-
-        rowsEls.forEach(function(tr, idx) {
+        document.querySelectorAll('#taskDraftRowsBody tr').forEach(function(tr) {
             var subName = tr.querySelector('.t-sub-name').value.trim();
             var landline = tr.querySelector('.t-landline').value.trim();
             var mobile = tr.querySelector('.t-mobile').value.trim();
-            var groupSel = tr.querySelector('.t-group');
-            var groupName = groupSel.value;
-            var selectedOpt = groupSel.options[groupSel.selectedIndex];
-            var groupId = selectedOpt ? (selectedOpt.getAttribute('data-gid') || '') : '';
-            var mainLine = tr.querySelector('.t-main').value.trim();
-            var subLine = tr.querySelector('.t-sub').value.trim();
-            var boxName = tr.querySelector('.t-box').value.trim();
             var faultType = tr.querySelector('.t-fault-type').value.trim();
-            var note = tr.querySelector('.t-note').value.trim();
             var installPoss = tr.querySelector('.t-install-poss').value;
-            var possReason = tr.querySelector('.t-poss-reason').value.trim();
-
-            var prevRepairStatus = tr.getAttribute('data-repair-status') || 'pending';
-            var prevRepairDetail = tr.getAttribute('data-repair-detail') || '';
-            var prevRepairedBy = tr.getAttribute('data-repaired-by') || '';
-            var prevRepairedAt = tr.getAttribute('data-repaired-at') || '';
-
-            if (!subName && !landline && !mobile && !faultType) return;
-
-            if (!faultType && installPoss === 'none') {
-                validationError = 'في الصف #' + (idx + 1) + ': يرجى تحديد نوع العطل لإرساله للمستخدم.';
-                return;
-            }
-            if (installPoss === 'unavailable' && !possReason) {
-                validationError = 'في الصف #' + (idx + 1) + ': يرجى كتابة سبب عدم توفر إمكانية التركيب.';
-                return;
-            }
-
+            if (!subName && !landline && !mobile && !faultType && installPoss === 'none') return;
+            var gSel = tr.querySelector('.t-group');
+            var gOpt = gSel.options[gSel.selectedIndex];
             rowsData.push({
-                subName: subName,
-                landline: landline,
-                mobile: mobile,
-                groupId: groupId,
-                groupName: groupName || 'غير محدد',
-                mainLine: mainLine,
-                subLine: subLine,
-                boxName: boxName,
+                subName: subName, landline: landline, mobile: mobile,
+                groupId: gOpt ? (gOpt.getAttribute('data-gid') || '') : '',
+                groupName: gSel.value || 'غير محدد',
+                mainLine: tr.querySelector('.t-main').value.trim(),
+                subLine: tr.querySelector('.t-sub').value.trim(),
+                boxName: tr.querySelector('.t-box').value.trim(),
                 faultType: faultType || 'طلب تركيب / كشف',
-                note: note,
-                repairStatus: prevRepairStatus,
-                repairDetail: prevRepairDetail,
-                repairedBy: prevRepairedBy,
-                repairedAt: prevRepairedAt,
+                note: tr.querySelector('.t-note').value.trim(),
+                repairStatus: tr.getAttribute('data-repair-status') || 'pending',
+                repairDetail: tr.getAttribute('data-repair-detail') || '',
+                repairedBy: tr.getAttribute('data-repaired-by') || '',
+                repairedAt: tr.getAttribute('data-repaired-at') || '',
                 installPoss: installPoss,
-                possReason: possReason
+                possReason: tr.querySelector('.t-poss-reason').value.trim()
             });
         });
-
-        if (validationError) {
-            errBox.innerText = validationError;
-            errBox.style.display = 'block';
-            return;
+        if (!rowsData.length) {
+            var err = byId('taskError'); err.innerText = 'أدخل صفاً واحداً على الأقل.'; err.style.display = 'block'; return;
         }
-        if (rowsData.length === 0) {
-            errBox.innerText = 'يرجى تعبئة صف واحد على الأقل في جدول المهمة.';
-            errBox.style.display = 'block';
-            return;
-        }
-
         if (editingTaskId) {
-            var existingTask = memoryTasks.find(function(t) { return t.id === editingTaskId; });
-            if (existingTask) {
-                existingTask.assigneeId = assigneeId;
-                existingTask.assignee = assigneeName;
-                existingTask.date = taskDate;
-                existingTask.rows = rowsData;
-            }
-            memoryLogs.unshift({
-                date: new Date().toLocaleString('ar-SY'),
-                userName: currentUser.fullName || currentUser.username,
-                groupName: 'مهام المستخدمين',
-                locationLabel: 'تعديل مهمة: ' + assigneeName + ' (' + taskDate + ')',
-                status: 'معدّل',
-                reason: 'تم تعديل المهمة بواسطة الأدمن الرئيسي'
-            });
-            saveData();
-            resetTaskCreatorForm();
-            renderSavedTasks();
-            showToast('تم حفظ التعديلات على المهمة بنجاح');
-            return;
+            var ex = memoryTasks.find(function(t) { return t.id === editingTaskId; });
+            if (ex) { ex.assigneeId = assigneeId; ex.assignee = assigneeName; ex.date = taskDate; ex.rows = rowsData; }
+        } else {
+            memoryTasks.unshift({ id: 'task_' + Date.now(), assigneeId: assigneeId, assignee: assigneeName, date: taskDate, createdBy: currentUser.fullName || currentUser.username, rows: rowsData });
         }
-
-        rowsData.forEach(function(r) {
-            if (r.installPoss === 'available' || r.installPoss === 'unavailable') {
-                memoryPossibilities.unshift({
-                    id: 'poss_task_' + Date.now() + '_' + Math.floor(Math.random() * 10000),
-                    date: taskDate,
-                    name: r.subName || 'مشترك من مهمة',
-                    nearPhone: r.landline,
-                    mobile: r.mobile,
-                    address: 'رئيسي: ' + (r.mainLine || '-') + ' / فرعي: ' + (r.subLine || '-') + ' / علبة: ' + (r.boxName || '-'),
-                    groupId: r.groupId,
-                    groupName: r.groupName,
-                    availability: r.installPoss,
-                    reason: r.installPoss === 'unavailable' ? r.possReason : 'تتوفر إمكانية تركيب (من مهمة ' + assigneeName + ')',
-                    source: 'مهمة: ' + assigneeName,
-                    notified: false,
-                    executed: false,
-                    executedBy: '',
-                    executedAt: '',
-                    assigneeId: assigneeId,
-                    assignee: assigneeName,
-                    createdBy: currentUser.fullName || currentUser.username
-                });
-            }
-        });
-
-        memoryTasks.unshift({
-            id: 'task_' + Date.now(),
-            assigneeId: assigneeId,
-            assignee: assigneeName,
-            date: taskDate,
-            createdBy: currentUser.fullName || currentUser.username,
-            rows: rowsData
-        });
-
-        memoryLogs.unshift({
-            date: new Date().toLocaleString('ar-SY'),
-            userName: currentUser.fullName || currentUser.username,
-            groupName: 'مهام المستخدمين',
-            locationLabel: 'مهمة إلى: ' + assigneeName + ' (' + taskDate + ')',
-            status: 'مهمة جديدة',
-            reason: 'عدد البنود: ' + rowsData.length
-        });
-
         saveData();
         resetTaskCreatorForm();
         renderSavedTasks();
-        showToast('تم إرسال المهمة مباشرة إلى حساب: ' + assigneeName);
-    }
-
-    function saveUserRepairReport(taskId, cardEl) {
-        var task = memoryTasks.find(function(t) { return t.id === taskId; });
-        if (!task) return;
-
-        var errBox = byId('taskError');
-        errBox.style.display = 'none';
-
-        var rowEls = cardEl.querySelectorAll('tbody tr');
-        var missingDetail = false;
-        var execUserName = currentUser ? (currentUser.fullName || currentUser.username) : 'مستخدم';
-        var nowStr = new Date().toLocaleString('ar-SY');
-
-        rowEls.forEach(function(tr, idx) {
-            var stSel = tr.querySelector('.u-repair-status');
-            var detInput = tr.querySelector('.u-repair-detail');
-            if (!stSel || !detInput || !task.rows[idx]) return;
-
-            var stVal = stSel.value;
-            var detVal = detInput.value.trim();
-            if (!detVal) {
-                missingDetail = true;
-            }
-            task.rows[idx].repairStatus = stVal;
-            task.rows[idx].repairDetail = detVal;
-            task.rows[idx].repairedBy = execUserName;
-            task.rows[idx].repairedAt = nowStr;
-        });
-
-        if (missingDetail) {
-            errBox.innerText = 'يرجى كتابة كيفية الإصلاح أو سبب عدم الإصلاح لجميع بنود المهمة قبل الحفظ.';
-            errBox.style.display = 'block';
-            errBox.scrollIntoView({ behavior: 'smooth' });
-            return;
-        }
-
-        task.completedBy = execUserName;
-        task.completedAt = nowStr;
-
-        memoryLogs.unshift({
-            date: nowStr,
-            userName: execUserName,
-            groupName: 'مهام الصيانة',
-            locationLabel: 'تحديث كيفية الإصلاح لمهمة (' + (task.date || '') + ')',
-            status: 'تم التنفيذ',
-            reason: 'نفّذ المهمة المستخدم ' + execUserName
-        });
-
-        saveData();
-        renderSavedTasks();
-        showToast('تم حفظ وإرسال كيفية الإصلاح إلى الأدمن الرئيسي بنجاح');
+        showToast('تم حفظ المهمة');
     }
 
     function renderSavedTasks() {
         var container = byId('savedTasksListContainer');
         var adminMode = isMainAdmin();
-        var visibleTasks = getVisibleTasksForCurrentUser();
-
-        if (visibleTasks.length === 0) {
-            container.innerHTML = '<div style="color:var(--text-muted); font-size:13px;">' +
-                (adminMode ? 'لا توجد مهام مسجلة بعد.' : 'لا توجد مهام موجهة إلى حسابك حالياً.') +
-            '</div>';
-            return;
-        }
-
+        var canUpdateRepair = adminMode || hasPerm('canUpdateTaskRepair');
+        var list = getVisibleTasksForCurrentUser();
+        if (!list.length) { container.innerHTML = '<div style="color:var(--text-muted);">لا توجد مهام.</div>'; return; }
         container.innerHTML = '';
-
-        visibleTasks.forEach(function(task) {
+        list.forEach(function(task) {
             var card = document.createElement('div');
             card.className = 'box-section';
-            card.style.marginBottom = '16px';
-
             var headerDiv = document.createElement('div');
             headerDiv.className = 'box-title';
-
-            var titleInfo = document.createElement('span');
-            titleInfo.innerHTML =
-                '👤 المكلف بالمهمة: <strong>' + escapeHtml(task.assignee) + '</strong> | ' +
-                '📅 التاريخ: <strong dir="ltr">' + escapeHtml(task.date) + '</strong>';
-            headerDiv.appendChild(titleInfo);
-
+            headerDiv.innerHTML = '<span>👤 ' + escapeHtml(task.assignee) + ' | 📅 ' + escapeHtml(task.date) + '</span>';
             var rightControls = document.createElement('div');
-            rightControls.style.cssText = 'display:flex; align-items:center; gap:8px; flex-wrap:wrap;';
-
-            var creatorSmall = document.createElement('small');
-            creatorSmall.style.color = 'var(--text-muted)';
-            creatorSmall.innerText = 'أُرسلت بواسطة: ' + (task.createdBy || 'الأدمن الرئيسي');
-            rightControls.appendChild(creatorSmall);
-
+            rightControls.style.cssText = 'display:flex; gap:8px; flex-wrap:wrap; align-items:center;';
+            if (adminMode && task.completedBy) {
+                var doneDiv = document.createElement('div');
+                doneDiv.innerHTML = buildDoneByBadge(task.completedBy, task.completedAt);
+                rightControls.appendChild(doneDiv);
+            }
             if (adminMode) {
-                var taskExecUser = task.completedBy || (Array.isArray(task.rows) && task.rows.some(function(r) { return Boolean(r.repairDetail); }) ? (task.rows.find(function(r) { return Boolean(r.repairedBy); }) || {}).repairedBy || task.assignee : '');
-                var taskExecTime = task.completedAt || (Array.isArray(task.rows) ? ((task.rows.find(function(r) { return Boolean(r.repairedAt); }) || {}).repairedAt || '') : '');
-                if (taskExecUser) {
-                    var doneSpan = document.createElement('div');
-                    doneSpan.innerHTML = buildDoneByBadge(taskExecUser, taskExecTime);
-                    rightControls.appendChild(doneSpan);
-                }
-
-                var editBtn = document.createElement('button');
-                editBtn.type = 'button';
-                editBtn.className = 'btn-secondary';
-                editBtn.style.cssText = 'background:#dbeafe; color:#1e40af;';
-                editBtn.innerText = '✏️ تعديل المهمة';
-                editBtn.addEventListener('click', function() { startEditTask(task.id); });
-
                 var delBtn = document.createElement('button');
-                delBtn.type = 'button';
-                delBtn.className = 'btn-secondary';
-                delBtn.style.cssText = 'background:#fee2e2; color:#b91c1c;';
-                delBtn.innerText = '🗑️ مسح المهمة';
-                delBtn.addEventListener('click', function() { deleteTask(task.id); });
-
-                rightControls.appendChild(editBtn);
+                delBtn.type = 'button'; delBtn.className = 'btn-secondary'; delBtn.style.cssText = 'background:#fee2e2; color:#b91c1c;';
+                delBtn.innerText = '🗑️ مسح';
+                delBtn.addEventListener('click', function() {
+                    if (confirm('مسح المهمة؟')) { memoryTasks = memoryTasks.filter(function(t) { return t.id !== task.id; }); saveData(); renderSavedTasks(); }
+                });
                 rightControls.appendChild(delBtn);
             }
-
             headerDiv.appendChild(rightControls);
             card.appendChild(headerDiv);
 
             var rowsHtml = task.rows.map(function(r) {
-                var possText = r.installPoss === 'available'
-                    ? '🟢 تتوفر إمكانية'
-                    : (r.installPoss === 'unavailable'
-                        ? ('⏳ لا تتوفر إمكانية: ' + (r.possReason || ''))
-                        : '-');
-
-                var repairCellHtml = '';
+                var repairCell = '';
                 if (adminMode) {
-                    if (!r.repairDetail) {
-                        repairCellHtml = '<span style="color:#d97706; font-weight:700;">⏳ بانتظار تحديد كيفية الإصلاح من المستخدم</span>';
-                    } else {
-                        var statusPrefix = r.repairStatus === 'not_repaired'
-                            ? '<span style="color:#b91c1c; font-weight:800;">❌ لم يتم الإصلاح: ' + escapeHtml(r.repairDetail) + '</span>'
-                            : '<span style="color:#15803d; font-weight:800;">✅ تم الإصلاح: ' + escapeHtml(r.repairDetail) + '</span>';
-                        var rowExecUser = r.repairedBy || task.completedBy || task.assignee || '';
-                        repairCellHtml = statusPrefix +
-                            (rowExecUser ? '<div style="margin-top:6px;">' + buildDoneByBadge(rowExecUser, r.repairedAt || task.completedAt || '') + '</div>' : '');
-                    }
+                    repairCell = !r.repairDetail ? '⏳ بانتظار الإصلاح' : (r.repairDetail + (r.repairedBy ? ('<div style="margin-top:4px;">' + buildDoneByBadge(r.repairedBy, r.repairedAt) + '</div>') : ''));
+                } else if (canUpdateRepair) {
+                    repairCell = '<select class="task-input u-repair-status"><option value="repaired"' + (r.repairStatus === 'repaired' ? ' selected' : '') + '>✅ تم الإصلاح</option><option value="not_repaired"' + (r.repairStatus === 'not_repaired' ? ' selected' : '') + '>❌ لم يتم</option></select>' +
+                        '<input type="text" class="task-input u-repair-detail" style="margin-top:4px;" value="' + escapeHtml(r.repairDetail || '') + '" placeholder="كيفية الإصلاح...">';
                 } else {
-                    var stVal = (r.repairStatus === 'not_repaired') ? 'not_repaired' : 'repaired';
-                    repairCellHtml =
-                        '<div style="display:flex; flex-direction:column; gap:6px; min-width:210px;">' +
-                            '<select class="task-input u-repair-status">' +
-                                '<option value="repaired"' + (stVal === 'repaired' ? ' selected' : '') + '>✅ تم الإصلاح</option>' +
-                                '<option value="not_repaired"' + (stVal === 'not_repaired' ? ' selected' : '') + '>❌ لم يتم الإصلاح</option>' +
-                            '</select>' +
-                            '<input type="text" class="task-input u-repair-detail" placeholder="اكتب كيفية الإصلاح أو سبب عدم الإصلاح..." value="' + escapeHtml(r.repairDetail || '') + '">' +
-                        '</div>';
+                    repairCell = escapeHtml(r.repairDetail || 'للقراءة فقط');
                 }
-
-                return '<tr>' +
-                    '<td><strong>' + escapeHtml(r.subName || '-') + '</strong></td>' +
-                    '<td>' + escapeHtml(r.landline || '-') + '</td>' +
-                    '<td>' + escapeHtml(r.mobile || '-') + '</td>' +
-                    '<td>' + escapeHtml(r.groupName || '-') + '</td>' +
-                    '<td>' + escapeHtml(r.mainLine || '-') + '</td>' +
-                    '<td>' + escapeHtml(r.subLine || '-') + '</td>' +
-                    '<td>' + escapeHtml(r.boxName || '-') + '</td>' +
-                    '<td><span class="fault-type-badge">' + escapeHtml(r.faultType || 'غير محدد') + '</span></td>' +
-                    '<td>' + escapeHtml(r.note || '-') + '</td>' +
-                    '<td>' + escapeHtml(possText) + '</td>' +
-                    '<td>' + repairCellHtml + '</td>' +
-                '</tr>';
+                return '<tr><td>' + escapeHtml(r.subName || '-') + '</td><td>' + escapeHtml(r.landline || '-') + '</td><td>' + escapeHtml(r.groupName || '-') + '</td><td><span class="fault-type-badge">' + escapeHtml(r.faultType || '-') + '</span></td><td>' + repairCell + '</td></tr>';
             }).join('');
+            card.innerHTML += '<div style="overflow-x:auto;"><table class="log-table"><thead><tr><th>المشترك</th><th>الأرضي</th><th>المجموعة</th><th>نوع العطل</th><th>كيفية الإصلاح</th></tr></thead><tbody>' + rowsHtml + '</tbody></table></div>';
 
-            var tableWrap = document.createElement('div');
-            tableWrap.style.overflowX = 'auto';
-            tableWrap.innerHTML =
-                '<table class="log-table">' +
-                    '<thead><tr>' +
-                        '<th>اسم المشترك</th>' +
-                        '<th>رقم الأرضي</th>' +
-                        '<th>رقم الموبايل</th>' +
-                        '<th>المجموعة</th>' +
-                        '<th>الرئيسي</th>' +
-                        '<th>الفرعي</th>' +
-                        '<th>العلبة</th>' +
-                        '<th>نوع العطل</th>' +
-                        '<th>ملاحظة</th>' +
-                        '<th>إمكانية التركيب</th>' +
-                        '<th>كيفية الإصلاح</th>' +
-                    '</tr></thead>' +
-                    '<tbody>' + rowsHtml + '</tbody>' +
-                '</table>';
-            card.appendChild(tableWrap);
-
-            if (!adminMode) {
-                var saveUserBtn = document.createElement('button');
-                saveUserBtn.type = 'button';
-                saveUserBtn.className = 'btn-primary';
-                saveUserBtn.style.marginTop = '12px';
-                saveUserBtn.innerText = '💾 حفظ وإرسال كيفية الإصلاح إلى الأدمن الرئيسي';
-                saveUserBtn.addEventListener('click', function() {
-                    saveUserRepairReport(task.id, card);
+            if (!adminMode && canUpdateRepair) {
+                var saveBtn = document.createElement('button');
+                saveBtn.type = 'button'; saveBtn.className = 'btn-primary'; saveBtn.style.marginTop = '10px';
+                saveBtn.innerText = '💾 حفظ كيفية الإصلاح';
+                saveBtn.addEventListener('click', function() {
+                    var trs = card.querySelectorAll('tbody tr');
+                    var nowStr = new Date().toLocaleString('ar-SY');
+                    var uName = currentUser.fullName || currentUser.username;
+                    trs.forEach(function(tr, idx) {
+                        if (!task.rows[idx]) return;
+                        task.rows[idx].repairStatus = tr.querySelector('.u-repair-status').value;
+                        task.rows[idx].repairDetail = tr.querySelector('.u-repair-detail').value.trim();
+                        task.rows[idx].repairedBy = uName;
+                        task.rows[idx].repairedAt = nowStr;
+                    });
+                    task.completedBy = uName;
+                    task.completedAt = nowStr;
+                    saveData();
+                    renderSavedTasks();
+                    showToast('تم إرسال تقرير الإصلاح');
                 });
-                card.appendChild(saveUserBtn);
+                card.appendChild(saveBtn);
             }
-
             container.appendChild(card);
         });
     }
 
-    function openLogsModal() {
-        var tbody = byId('logsTableBody');
-        tbody.innerHTML = memoryLogs.length === 0
-            ? '<tr><td colspan="6" style="text-align:center; padding:20px;">لا توجد حركات مسجلة.</td></tr>'
-            : memoryLogs.map(function(log) {
-                return '<tr>' +
-                    '<td dir="ltr">' + escapeHtml(log.date) + '</td>' +
-                    '<td><strong>' + escapeHtml(log.userName || '-') + '</strong></td>' +
-                    '<td>' + escapeHtml(log.groupName) + '</td>' +
-                    '<td>' + escapeHtml(log.locationLabel) + '</td>' +
-                    '<td><strong>' + escapeHtml(log.status) + '</strong></td>' +
-                    '<td>' + escapeHtml(log.reason) + '</td>' +
-                '</tr>';
-            }).join('');
-        openModal('logsModal');
+    // --- Users & Permissions ---
+    function setPermCheckboxes(permsObj) {
+        document.querySelectorAll('#userPermsGrid input[data-perm]').forEach(function(chk) {
+            var k = chk.getAttribute('data-perm');
+            chk.checked = Boolean(permsObj && permsObj[k]);
+        });
     }
 
-    function exportToExcelCSV() {
-        var rows = [
-            ['المجموعة', 'موقع المجموعة', 'رقم الداخل', 'الحالة', 'الرقم المحجوز / النحاسية', 'مشكلة العطل / سبب الفضاوة', 'آخر تعديل بواسطة']
-        ];
-        memoryGroups.forEach(function(g) {
-            g.extensions.forEach(function(ext) {
-                var resInfo = ext.status === 'reserved'
-                    ? (ext.reserveType === 'copper' ? ('نحاسية: ' + (ext.copperLabel || 'نحاسية المصرف')) : (ext.phoneNumber || ''))
-                    : '';
-                var issueInfo = ext.status === 'faulty' ? (ext.faultIssue || ext.lastReason || '') : (ext.lastReason || '');
-                rows.push([
-                    g.name,
-                    g.location || '',
-                    ext.number,
-                    statusLabel(ext.status),
-                    resInfo,
-                    issueInfo,
-                    ext.lastUpdatedBy || ''
-                ]);
-            });
+    function readPermCheckboxes() {
+        var obj = {};
+        document.querySelectorAll('#userPermsGrid input[data-perm]').forEach(function(chk) {
+            obj[chk.getAttribute('data-perm')] = chk.checked;
         });
-        var csvContent = '\uFEFF' + rows.map(function(r) {
-            return r.map(function(cell) {
-                var s = String(cell == null ? '' : cell).replace(/"/g, '""');
-                return '"' + s + '"';
-            }).join(',');
-        }).join('\n');
-        var blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-        var a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = 'shin_center_groups_By_Ashraf_Bala.csv';
-        a.click();
-        showToast('تم تصدير ملف Excel بنجاح');
+        return obj;
+    }
+
+    function resetUserForm() {
+        editingUserId = null;
+        byId('usersModalTitle').innerText = 'إدارة الأشخاص والصلاحيات';
+        byId('btnAddPersonUser').innerText = 'إضافة المستخدم بالصلاحيات';
+        byId('btnCancelEditUser').style.display = 'none';
+        byId('newPersonFullName').value = '';
+        byId('newPersonUsername').value = '';
+        byId('newPersonPassword').value = '';
+        setPermCheckboxes({ canRequestPossibility: true });
     }
 
     function openUsersModal() {
         if (!isMainAdmin()) return;
         byId('usersError').style.display = 'none';
-        byId('newPersonFullName').value = '';
-        byId('newPersonUsername').value = '';
-        byId('newPersonPassword').value = '';
+        resetUserForm();
         renderUsersList();
         openModal('usersModal');
     }
 
-    function addPersonUser() {
+    function savePersonUser() {
         var fullName = byId('newPersonFullName').value.trim();
         var username = byId('newPersonUsername').value.trim();
         var password = byId('newPersonPassword').value.trim();
-        var errBox = byId('usersError');
-        errBox.style.display = 'none';
+        var perms = readPermCheckboxes();
+        var err = byId('usersError');
+        err.style.display = 'none';
 
         if (!fullName || !username || !password) {
-            errBox.innerText = 'يرجى تعبئة الاسم الكامل واسم المستخدم وكلمة المرور.';
-            errBox.style.display = 'block';
+            err.innerText = 'يرجى تعبئة الاسم واسم المستخدم وكلمة المرور.';
+            err.style.display = 'block';
             return;
         }
-        var exists = memoryUsers.some(function(u) {
-            return (u.username || '').toLowerCase() === username.toLowerCase();
-        });
-        if (exists) {
-            errBox.innerText = 'اسم المستخدم موجود مسبقاً، اختر اسماً آخر.';
-            errBox.style.display = 'block';
-            return;
-        }
-        var newUserObj = {
-            id: 'user_' + Date.now(),
-            fullName: fullName,
-            username: username,
-            password: password,
-            role: 'editor'
-        };
-        memoryUsers.push(newUserObj);
-        byId('newPersonFullName').value = '';
-        byId('newPersonUsername').value = '';
-        byId('newPersonPassword').value = '';
-        saveData();
-        renderUsersList();
-        showToast('تمت إضافة المستخدم: ' + fullName);
-    }
 
-    function deletePersonUser(uid) {
-        if (uid === 'admin') return;
-        var target = memoryUsers.find(function(u) { return u.id === uid; });
-        if (target) {
-            removeSavedAccount(target.username);
+        if (editingUserId) {
+            var u = memoryUsers.find(function(x) { return x.id === editingUserId; });
+            if (u) {
+                u.fullName = fullName;
+                u.username = username;
+                u.password = password;
+                u.permissions = perms;
+            }
+            saveData();
+            resetUserForm();
+            renderUsersList();
+            showToast('تم تحديث صلاحيات المستخدم');
+            return;
         }
-        memoryUsers = memoryUsers.filter(function(u) { return u.id !== uid; });
+
+        if (memoryUsers.some(function(u) { return (u.username || '').toLowerCase() === username.toLowerCase(); })) {
+            err.innerText = 'اسم المستخدم موجود مسبقاً.';
+            err.style.display = 'block';
+            return;
+        }
+        memoryUsers.push({ id: 'user_' + Date.now(), fullName: fullName, username: username, password: password, role: 'editor', permissions: perms });
         saveData();
+        resetUserForm();
         renderUsersList();
-        showToast('تم حذف المستخدم');
+        showToast('تمت إضافة المستخدم بالصلاحيات المحددة');
     }
 
     function renderUsersList() {
@@ -3203,56 +2585,76 @@
         c.innerHTML = '';
         memoryUsers.forEach(function(u) {
             var row = document.createElement('div');
-            row.style.cssText = 'display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; margin-bottom:8px; gap:8px;';
+            row.style.cssText = 'padding:10px 12px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; margin-bottom:8px;';
+            var tags = u.role === 'admin'
+                ? '<span class="perm-tag">كامل الصلاحيات (أدمن)</span>'
+                : PERM_KEYS.filter(function(k) { return u.permissions && u.permissions[k]; }).map(function(k) {
+                    return '<span class="perm-tag">' + escapeHtml(PERM_LABELS[k]) + '</span>';
+                }).join('');
+            row.innerHTML = '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">' +
+                '<div><strong>' + escapeHtml(u.fullName || u.username) + '</strong> <small style="color:#475569;">(' + escapeHtml(u.username) + ' / ' + escapeHtml(u.password) + ')</small></div>' +
+                '<div style="display:flex; gap:6px;">' +
+                    (u.role === 'admin' ? '' : '<button type="button" class="btn-secondary u-edit-btn">✏️ صلاحيات</button><button type="button" class="btn-secondary u-del-btn" style="background:#fee2e2; color:#b91c1c;">حذف</button>') +
+                '</div></div><div style="margin-top:6px;">' + (tags || '<small style="color:#94a3b8;">بدون صلاحيات إضافية</small>') + '</div>';
 
-            var info = document.createElement('div');
-            info.innerHTML =
-                '<strong>' + escapeHtml(u.fullName || u.username) + '</strong><br>' +
-                '<small style="color:#475569;">المستخدم: <b>' + escapeHtml(u.username) + '</b> | كلمة المرور: <b>' + escapeHtml(u.password) + '</b></small>';
-            row.appendChild(info);
-
-            if (u.role === 'admin') {
-                var badge = document.createElement('span');
-                badge.style.cssText = 'font-size:12px; color:#1d4ed8; font-weight:800;';
-                badge.innerText = 'أدمن';
-                row.appendChild(badge);
-            } else {
-                var delBtn = document.createElement('button');
-                delBtn.type = 'button';
-                delBtn.className = 'btn-secondary';
-                delBtn.innerText = 'حذف';
-                delBtn.addEventListener('click', function() { deletePersonUser(u.id); });
-                row.appendChild(delBtn);
+            if (u.role !== 'admin') {
+                row.querySelector('.u-edit-btn').addEventListener('click', function() {
+                    editingUserId = u.id;
+                    byId('usersModalTitle').innerText = '✏️ تعديل صلاحيات: ' + u.fullName;
+                    byId('btnAddPersonUser').innerText = '💾 حفظ الصلاحيات';
+                    byId('btnCancelEditUser').style.display = 'inline-block';
+                    byId('newPersonFullName').value = u.fullName;
+                    byId('newPersonUsername').value = u.username;
+                    byId('newPersonPassword').value = u.password;
+                    setPermCheckboxes(u.permissions || {});
+                });
+                row.querySelector('.u-del-btn').addEventListener('click', function() {
+                    removeSavedAccount(u.username);
+                    memoryUsers = memoryUsers.filter(function(x) { return x.id !== u.id; });
+                    saveData();
+                    renderUsersList();
+                });
             }
             c.appendChild(row);
         });
     }
 
+    function openLogsModal() {
+        if (!isMainAdmin() && !hasPerm('canViewLogs')) return;
+        byId('logsTableBody').innerHTML = memoryLogs.length === 0
+            ? '<tr><td colspan="6" style="text-align:center; padding:20px;">لا توجد حركات.</td></tr>'
+            : memoryLogs.map(function(log) {
+                return '<tr><td dir="ltr">' + escapeHtml(log.date) + '</td><td><strong>' + escapeHtml(log.userName || '-') + '</strong></td><td>' + escapeHtml(log.groupName) + '</td><td>' + escapeHtml(log.locationLabel) + '</td><td><strong>' + escapeHtml(log.status) + '</strong></td><td>' + escapeHtml(log.reason) + '</td></tr>';
+            }).join('');
+        openModal('logsModal');
+    }
+
+    function exportToExcelCSV() {
+        if (!isMainAdmin() && !hasPerm('canExportExcel')) return;
+        var rows = [['المجموعة', 'الرمز', 'الكبل', 'المسار', 'الموقع', 'رقم الداخل', 'الحالة', 'الملاحظة']];
+        memoryGroups.forEach(function(g) {
+            g.extensions.forEach(function(ext) {
+                rows.push([g.name, g.code || '', g.cableNumber || '', g.cableRoute || '', g.location || '', ext.number, statusLabel(ext.status), ext.lastReason || '']);
+            });
+        });
+        var csv = '\uFEFF' + rows.map(function(r) { return r.map(function(c) { return '"' + String(c || '').replace(/"/g, '""') + '"'; }).join(','); }).join('\n');
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
+        a.download = 'shin_center_groups.csv';
+        a.click();
+    }
+
     function bindEvents() {
         byId('loginSubmitBtn').addEventListener('click', handleLogin);
-        byId('loginPassword').addEventListener('keydown', function(e) {
-            if (e.key === 'Enter') handleLogin();
-        });
+        byId('loginPassword').addEventListener('keydown', function(e) { if (e.key === 'Enter') handleLogin(); });
         byId('togglePassVisibility').addEventListener('click', function() {
-            var pInput = byId('loginPassword');
-            if (pInput.type === 'password') {
-                pInput.type = 'text';
-                this.innerText = '🙈';
-            } else {
-                pInput.type = 'password';
-                this.innerText = '👁️';
-            }
+            var p = byId('loginPassword');
+            p.type = p.type === 'password' ? 'text' : 'password';
         });
         byId('btnLogout').addEventListener('click', handleLogout);
         byId('btnOpenUsers').addEventListener('click', openUsersModal);
         byId('btnExportExcel').addEventListener('click', exportToExcelCSV);
         byId('btnRefreshCloud').addEventListener('click', fetchCloudData);
-
-        byId('statCardGroups').addEventListener('click', function() { openStatBreakdown('groups'); });
-        byId('statCardVacant').addEventListener('click', function() { openStatBreakdown('vacant'); });
-        byId('statCardReserved').addEventListener('click', function() { openStatBreakdown('reserved'); });
-        byId('statCardFaulty').addEventListener('click', function() { openStatBreakdown('faulty'); });
-        byId('statCardWaitlist').addEventListener('click', function() { openStatBreakdown('waitlist'); });
 
         byId('cardOpenAddGroup').addEventListener('click', openAddGroupModal);
         byId('cardOpenPossibilities').addEventListener('click', openPossibilitiesModal);
@@ -3265,7 +2667,6 @@
         byId('newGroupBoxesCount').addEventListener('input', rebuildBoxLocationsInputs);
         byId('btnCreateGroup').addEventListener('click', createGroup);
         byId('btnSaveGroupEdit').addEventListener('click', saveGroupEdit);
-
         byId('btnSaveSingleExt').addEventListener('click', addSingleExtension);
 
         byId('tabBtnMains').addEventListener('click', function() { switchGroupTab('mains'); });
@@ -3276,33 +2677,31 @@
         byId('editExtReserveType').addEventListener('change', toggleReserveTypeUI);
         byId('btnSaveExtChange').addEventListener('click', saveExtensionChange);
 
-        byId('btnAddPersonUser').addEventListener('click', addPersonUser);
+        byId('btnPresetRequestOnly').addEventListener('click', function() { setPermCheckboxes({ canRequestPossibility: true }); });
+        byId('btnPresetAll').addEventListener('click', function() {
+            var all = {}; PERM_KEYS.forEach(function(k) { all[k] = true; }); setPermCheckboxes(all);
+        });
+        byId('btnPresetNone').addEventListener('click', function() { setPermCheckboxes({}); });
+        byId('btnAddPersonUser').addEventListener('click', savePersonUser);
+        byId('btnCancelEditUser').addEventListener('click', resetUserForm);
 
         byId('btnBackFromEditExt').addEventListener('click', function() {
             closeModal('editExtModal');
             if (currentGroupId) openGroupDetails(currentGroupId, 'mains');
         });
-
         document.querySelectorAll('[data-back]').forEach(function(btn) {
-            btn.addEventListener('click', function() {
-                goBackModal(btn.getAttribute('data-back'));
-            });
+            btn.addEventListener('click', function() { goBackModal(btn.getAttribute('data-back')); });
         });
-
         document.querySelectorAll('[data-close]').forEach(function(btn) {
-            btn.addEventListener('click', function() {
-                closeModal(btn.getAttribute('data-close'));
-            });
+            btn.addEventListener('click', function() { closeModal(btn.getAttribute('data-close')); });
         });
 
         byId('possAvailability').addEventListener('change', function() {
             byId('possReasonGroup').style.display = this.value === 'unavailable' ? 'block' : 'none';
         });
         byId('btnSavePossibility').addEventListener('click', savePossibility);
-
         byId('btnAddTaskDraftRow').addEventListener('click', function() { addTaskDraftRow(); });
         byId('btnSaveTaskSheet').addEventListener('click', saveTaskSheet);
-        byId('btnCancelTaskEdit').addEventListener('click', resetTaskCreatorForm);
     }
 
     loadLocalFallback();
@@ -3314,7 +2713,6 @@
             var found = memoryUsers.find(function(u) { return u.id === savedUid; });
             if (found) {
                 currentUser = found;
-                sessionStorage.setItem('shin_logged_user_id', found.id);
                 byId('loginScreen').style.display = 'none';
                 byId('mainAppContainer').style.display = 'block';
                 applyRoleUI();
@@ -3324,6 +2722,5 @@
     });
 })();
 </script>
-
 </body>
 </html>
