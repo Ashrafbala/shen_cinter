@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مجموعات مركز هاتف شين - By:Ashraf Bala</title>
+    <title>مجموعات مركز هاتف شين - By:Ashraf Bala V7.0 (موحّد)</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -20,6 +20,7 @@
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
         body { background-color: var(--bg-color); color: var(--text-main); padding: 20px; min-height: 100vh; }
         .container { max-width: 1260px; margin: 0 auto; }
+
         /* Login Screen */
         .login-screen {
             position: fixed;
@@ -106,6 +107,7 @@
             cursor: pointer;
             line-height: 1;
         }
+
         .top-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 12px; background: white; padding: 14px 20px; border-radius: 18px; border: 1px solid #e2e8f0; }
         .top-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
         .sync-badge { background: #dcfce7; color: #166534; padding: 7px 13px; border-radius: 12px; font-size: 13px; font-weight: 700; }
@@ -118,10 +120,12 @@
         .icon-btn.gold { background: #d97706; }
         .icon-btn.red { background: #dc2626; }
         .icon-btn.teal { background: #0f766e; }
+
         .brand-title { display: flex; align-items: center; gap: 12px; }
         .brand-title h2 { font-size: 19px; font-weight: 800; color: var(--primary-dark); }
         .brand-title small { color: var(--text-muted); font-weight: 800; }
         .brand-badge { background: var(--primary-dark); color: white; width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; }
+
         .hero-card { background: linear-gradient(135deg, #1b3668 0%, #2b4c8c 100%); color: white; border-radius: 22px; padding: 24px 28px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 18px; }
         .hero-text h1 { font-size: 24px; font-weight: 800; margin-bottom: 5px; }
         .hero-text p { color: #cbd5e1; font-size: 14px; }
@@ -130,12 +134,14 @@
         .stat-box:hover { background: rgba(255, 255, 255, 0.22); transform: translateY(-2px); border-color: rgba(255, 255, 255, 0.35); }
         .stat-box span { display: block; font-size: 21px; font-weight: 800; color: #fbbf24; }
         .stat-box small { font-size: 12px; color: #e2e8f0; }
+
         .action-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 24px; }
         .add-group-bar { position: relative; background: white; border: 2px solid #f59e0b; border-radius: 18px; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; transition: 0.2s; gap: 10px; }
         .add-group-bar:hover { background: #fffbeb; transform: translateY(-2px); }
         .add-group-bar h3 { font-size: 16px; font-weight: 800; color: var(--primary-dark); margin-bottom: 3px; }
         .add-group-bar p { font-size: 12px; color: var(--text-muted); font-weight: 600; }
         .plus-circle { width: 42px; height: 42px; background: #f59e0b; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: bold; flex-shrink: 0; }
+
         .tg-notif-badge {
             position: absolute;
             top: -10px;
@@ -161,39 +167,18 @@
             50% { transform: scale(1.12); }
             100% { transform: scale(1); }
         }
-        .exec-alert-box {
-            background: #ecfdf5;
-            border: 1px solid #6ee7b7;
-            border-radius: 14px;
-            padding: 12px 14px;
-            margin-bottom: 16px;
-        }
+
+        .exec-alert-box { background: #ecfdf5; border: 1px solid #6ee7b7; border-radius: 14px; padding: 12px 14px; margin-bottom: 16px; }
         .exec-alert-box h4 { color: #065f46; font-size: 14px; font-weight: 800; margin-bottom: 8px; }
-        .exec-alert-item {
-            background: #ffffff;
-            border: 1px solid #a7f3d0;
-            border-radius: 10px;
-            padding: 8px 12px;
-            font-size: 12px;
-            font-weight: 700;
-            color: #064e3b;
-            margin-bottom: 6px;
-        }
-        .done-by-box {
-            display: inline-block;
-            background: #ecfdf5;
-            border: 1px solid #6ee7b7;
-            color: #065f46;
-            border-radius: 10px;
-            padding: 5px 10px;
-            font-size: 12px;
-            line-height: 1.5;
-            text-align: right;
-        }
+        .exec-alert-item { background: #ffffff; border: 1px solid #a7f3d0; border-radius: 10px; padding: 8px 12px; font-size: 12px; font-weight: 700; color: #064e3b; margin-bottom: 6px; }
+
+        .done-by-box { display: inline-block; background: #ecfdf5; border: 1px solid #6ee7b7; color: #065f46; border-radius: 10px; padding: 5px 10px; font-size: 12px; line-height: 1.5; text-align: right; }
         .done-by-title { font-weight: 800; color: #047857; display: block; }
         .done-by-user { font-weight: 800; color: #1e293b; display: block; }
+
         .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 12px; }
         .search-input { padding: 10px 15px; border-radius: 12px; border: 1px solid #cbd5e1; width: 280px; font-size: 14px; background: white; }
+
         .groups-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 18px; margin-bottom: 28px; }
         .group-card { background: white; border-radius: 20px; padding: 20px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.04); border: 1px solid #e2e8f0; display: flex; flex-direction: column; justify-content: space-between; }
         .group-card-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; gap: 10px; }
@@ -206,19 +191,24 @@
         .vacant-badge.zero { background: #e2e8f0; border-color: #cbd5e1; color: #475569; }
         .faulty-badge { background: #fef2f2; border: 1px solid #fca5a5; color: #b91c1c; padding: 4px 10px; border-radius: 10px; font-size: 12px; font-weight: 800; }
         .waitlist-badge { background: #f3e8ff; border: 1px solid #d8b4fe; color: #6b21a8; padding: 4px 10px; border-radius: 10px; font-size: 12px; font-weight: 800; }
+
         .progress-bar-bg { width: 100%; height: 8px; background: #e2e8f0; border-radius: 10px; overflow: hidden; margin-bottom: 14px; }
         .progress-bar-fill { height: 100%; background: #eab308; transition: width 0.3s ease; }
+
         .group-card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
         .btn-manage { flex: 1; background: #f1f5f9; color: var(--primary-dark); border: none; padding: 10px; border-radius: 12px; font-weight: 800; cursor: pointer; font-size: 13px; }
         .btn-manage:hover { background: var(--primary-dark); color: white; }
         .btn-edit-group { background: #e0f2fe; color: #0369a1; border: none; padding: 10px 12px; border-radius: 12px; font-weight: 800; cursor: pointer; font-size: 12px; }
         .btn-delete-group { background: #fee2e2; color: #dc2626; border: none; padding: 10px 12px; border-radius: 12px; font-weight: 700; cursor: pointer; }
+
         .activity-panel { background: white; border-radius: 20px; padding: 20px; border: 1px solid #e2e8f0; margin-bottom: 24px; }
         .activity-item { padding: 10px 14px; border-radius: 12px; background: #f8fafc; border-right: 4px solid var(--primary-blue); margin-bottom: 8px; font-size: 13px; line-height: 1.6; }
         .activity-item strong { color: var(--primary-dark); }
+
         .logs-banner { background: linear-gradient(135deg, #4338ca 0%, #6d28d9 100%); color: white; border-radius: 20px; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; cursor: pointer; }
         .app-footer { text-align: center; margin-top: 28px; padding: 16px; color: var(--text-muted); font-size: 14px; font-weight: 700; border-top: 1px solid #e2e8f0; }
         .app-footer span { color: var(--primary-dark); font-weight: 800; }
+
         .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.65); display: none; justify-content: center; align-items: center; z-index: 9999; padding: 18px; }
         .modal-box { background: white; border-radius: 22px; width: 100%; max-width: 960px; max-height: 92vh; overflow-y: auto; padding: 24px; }
         .modal-box.small { max-width: 580px; }
@@ -229,6 +219,7 @@
         .back-btn:hover { background: #cbd5e1; }
         .close-btn { background: #fee2e2; color: #b91c1c; border: none; padding: 7px 14px; border-radius: 10px; font-size: 13px; font-weight: 800; cursor: pointer; transition: 0.2s; }
         .close-btn:hover { background: #fecaca; }
+
         .form-group { margin-bottom: 14px; text-align: right; }
         .form-group label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 14px; }
         .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px 13px; border-radius: 12px; border: 1px solid #cbd5e1; font-size: 14px; }
@@ -237,56 +228,31 @@
         .btn-primary:hover { opacity: 0.93; }
         .btn-secondary { background: #e2e8f0; color: #1e293b; border: none; padding: 7px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
         .btn-secondary:hover { background: #cbd5e1; }
+
         .jump-row { display: flex; gap: 8px; align-items: center; }
         .jump-row input { flex: 1; }
         .jump-btn { background: var(--primary-blue); color: white; border: none; padding: 10px 14px; border-radius: 12px; font-size: 13px; font-weight: 800; cursor: pointer; white-space: nowrap; }
         .jump-btn:hover { background: var(--primary-dark); }
         .inline-info { background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; padding: 8px 12px; border-radius: 10px; font-size: 12px; font-weight: 700; margin-top: 6px; display: none; text-align: right; }
-        .perms-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            gap: 8px;
-            background: #f8fafc;
-            border: 1px solid #cbd5e1;
-            border-radius: 14px;
-            padding: 12px;
-            margin-bottom: 14px;
-        }
-        .perm-check {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 12.5px;
-            font-weight: 700;
-            color: #1e293b;
-            background: white;
-            border: 1px solid #e2e8f0;
-            padding: 7px 10px;
-            border-radius: 10px;
-            cursor: pointer;
-        }
+
+        .perms-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 14px; padding: 12px; margin-bottom: 14px; }
+        .perm-check { display: flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 700; color: #1e293b; background: white; border: 1px solid #e2e8f0; padding: 7px 10px; border-radius: 10px; cursor: pointer; }
         .perm-check input { width: 16px; height: 16px; accent-color: var(--primary-dark); cursor: pointer; }
-        .perm-tag {
-            display: inline-block;
-            background: #eff6ff;
-            border: 1px solid #bfdbfe;
-            color: #1e40af;
-            font-size: 11px;
-            font-weight: 700;
-            padding: 2px 7px;
-            border-radius: 999px;
-            margin: 2px 2px 0 0;
-        }
+        .perm-tag { display: inline-block; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; margin: 2px 2px 0 0; }
+
         .ext-info-banner { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e3a8a; padding: 12px 14px; border-radius: 14px; margin-bottom: 14px; font-size: 13px; font-weight: 700; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
         .box-section { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; padding: 15px; margin-bottom: 15px; }
         .box-title { font-size: 15px; font-weight: 800; color: var(--primary-dark); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
         .ext-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 11px; }
+
         .group-tabs-bar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
         .group-tab-btn { padding: 10px 18px; border-radius: 12px; border: 2px solid #cbd5e1; background: #f8fafc; color: var(--primary-dark); font-size: 14px; font-weight: 800; cursor: pointer; transition: 0.2s; }
         .group-tab-btn.active { background: var(--primary-dark); color: white; border-color: var(--primary-dark); }
+
         .box-card-item { background: white; border: 1px solid #cbd5e1; border-radius: 16px; padding: 14px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
         .mains-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
         .main-num-chip { background: #eff6ff; border: 1px solid #93c5fd; color: #1e40af; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 800; }
+
         .ext-item { border-radius: 14px; padding: 11px; text-align: center; cursor: pointer; border: 2px solid transparent; transition: 0.2s; }
         .ext-item.vacant { background: #fef9c3; border-color: #eab308; color: #713f12; }
         .ext-item.reserved { background: #dcfce7; border-color: #16a34a; color: #14532d; }
@@ -297,30 +263,35 @@
         .reserved .ext-status { background: #16a34a; color: white; }
         .faulty .ext-status { background: #dc2626; color: white; }
         .ext-detail { font-size: 11px; font-weight: 700; margin-top: 3px; word-break: break-word; }
+
         .log-table { width: 100%; border-collapse: collapse; font-size: 13px; }
         .log-table th, .log-table td { padding: 9px; border-bottom: 1px solid #e2e8f0; text-align: right; vertical-align: middle; }
         .log-table th { background: #f1f5f9; color: var(--primary-dark); font-weight: 800; }
         .task-input { width: 100%; min-width: 95px; padding: 6px 8px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 12px; }
         .fault-type-badge { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; padding: 4px 8px; border-radius: 8px; font-size: 12px; font-weight: 800; display: inline-block; }
+
         .stat-breakdown-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; margin-bottom: 10px; gap: 10px; flex-wrap: wrap; }
         .stat-breakdown-num { font-size: 16px; font-weight: 800; padding: 4px 12px; border-radius: 10px; }
+
         .waitlist-box { background: #faf5ff; border: 1px solid #e9d5ff; border-radius: 16px; padding: 15px; margin-bottom: 16px; }
         .waitlist-box h4 { color: #6b21a8; font-size: 15px; font-weight: 800; margin-bottom: 10px; }
         .badge-pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 800; }
         .badge-pill.available { background: #dcfce7; color: #166534; }
         .badge-pill.unavailable { background: #fee2e2; color: #991b1b; }
+
         .toast { position: fixed; bottom: 20px; left: 20px; background: #0d8a53; color: white; padding: 12px 20px; border-radius: 12px; font-weight: 700; display: none; z-index: 30000; }
         .hidden-role { display: none !important; }
     </style>
 </head>
 <body>
 <div class="toast" id="toastMsg">تمت العملية بنجاح!</div>
+
 <!-- Login Screen -->
 <div class="login-screen" id="loginScreen">
     <div class="login-card">
         <div class="login-logo">شين</div>
         <h1>مجموعات مركز هاتف شين</h1>
-        <p>By:Ashraf Bala — تسجيل الدخول إلى النظام</p>
+        <p>By:Ashraf Bala V7.0 — تسجيل الدخول إلى النظام</p>
         <div class="inline-error" id="loginError"></div>
         <div class="saved-accounts-box" id="savedAccountsBox" style="display:none;">
             <div class="saved-accounts-title">الحسابات المحفوظة على هذا الجهاز (اضغط للدخول السريع):</div>
@@ -350,6 +321,7 @@
         <button type="button" class="btn-primary" id="loginSubmitBtn">دخول إلى الموقع</button>
     </div>
 </div>
+
 <div class="container" id="mainAppContainer" style="display:none;">
     <div class="top-bar">
         <div class="top-actions">
@@ -357,21 +329,25 @@
             <span class="role-badge" id="currentUserBadge">الحساب: الأدمن الرئيسي</span>
             <button type="button" class="icon-btn admin-only" id="btnOpenUsers">👥 إدارة الأشخاص والصلاحيات</button>
             <button type="button" class="icon-btn green" id="btnExportExcel">📊 تصدير Excel</button>
+            <button type="button" class="icon-btn teal" id="btnExportJSON">💾 تصدير نسخة JSON</button>
+            <button type="button" class="icon-btn gold" id="btnImportBackup">📥 استيراد نسخة</button>
+            <input type="file" id="importBackupFile" accept=".json,application/json" style="display:none;">
             <button type="button" class="icon-btn" id="btnRefreshCloud">🔄 تحديث</button>
             <button type="button" class="icon-btn red" id="btnLogout">🚪 خروج</button>
         </div>
         <div class="brand-title">
             <div>
                 <h2>مجموعات مركز هاتف شين</h2>
-                <small>By:Ashraf Bala</small>
+                <small>By:Ashraf Bala V7.0</small>
             </div>
             <div class="brand-badge">شين</div>
         </div>
     </div>
+
     <div class="hero-card">
         <div class="hero-text">
             <h1>مجموعات مركز هاتف شين</h1>
-            <p>إدارة المجموعات والعلب والدواخل والحجوزات والأعطال والإمكانيات والمهام — By:Ashraf Bala</p>
+            <p>إدارة المجموعات والعلب والدواخل والحجوزات والأعطال والإمكانيات والمهام — By:Ashraf Bala V7.0</p>
         </div>
         <div class="hero-stats">
             <div class="stat-box" id="statCardGroups" title="اضغط لعرض تفاصيل كل مجموعة">
@@ -396,6 +372,7 @@
             </div>
         </div>
     </div>
+
     <!-- شريط الإجراءات الرئيسية -->
     <div class="action-strip">
         <div class="add-group-bar admin-only" id="cardOpenAddGroup">
@@ -436,6 +413,7 @@
             <div class="plus-circle" style="background:#294885;">+</div>
         </div>
     </div>
+
     <div id="groupsSectionWrap">
         <div class="section-header">
             <h2>المجموعات المسجلة</h2>
@@ -443,10 +421,12 @@
         </div>
         <div class="groups-grid" id="groupsGrid"></div>
     </div>
+
     <div class="activity-panel" id="activitySectionWrap">
         <h3 style="margin-bottom:10px; color:var(--primary-dark);">آخر تعديلات الأشخاص على الدواخل والإمكانيات</h3>
         <div id="recentActivityList"></div>
     </div>
+
     <div class="logs-banner" id="bannerOpenLogs">
         <div>
             <h3>سجل التغييرات والحركات الكامل</h3>
@@ -454,10 +434,12 @@
         </div>
         <div style="font-size: 24px;">📋</div>
     </div>
+
     <footer class="app-footer">
-        مجموعات مركز هاتف شين — <span>By:Ashraf Bala</span>
+        مجموعات مركز هاتف شين — <span>By:Ashraf Bala V7.0</span>
     </footer>
 </div>
+
 <!-- Modal 0: تفصيل الإحصائيات -->
 <div class="modal-overlay" id="statBreakdownModal">
     <div class="modal-box">
@@ -474,6 +456,7 @@
         <div id="statBreakdownBody"></div>
     </div>
 </div>
+
 <!-- Modal 1: Add Group -->
 <div class="modal-overlay" id="addGroupModal">
     <div class="modal-box">
@@ -530,6 +513,7 @@
         <button type="button" class="btn-primary" id="btnCreateGroup">حفظ وإضافة المجموعة</button>
     </div>
 </div>
+
 <!-- Modal 1B: Edit Group (Admin) -->
 <div class="modal-overlay" id="editGroupModal">
     <div class="modal-box small">
@@ -564,6 +548,7 @@
         <button type="button" class="btn-primary" id="btnSaveGroupEdit">حفظ التعديل</button>
     </div>
 </div>
+
 <!-- Modal 2: Add Single Extension -->
 <div class="modal-overlay" id="addExtModal">
     <div class="modal-box small">
@@ -598,6 +583,7 @@
         <button type="button" class="btn-primary" id="btnSaveSingleExt">إضافة الداخل</button>
     </div>
 </div>
+
 <!-- Modal 3: Group Details -->
 <div class="modal-overlay" id="groupDetailsModal">
     <div class="modal-box">
@@ -615,7 +601,6 @@
             <button type="button" class="group-tab-btn active" id="tabBtnMains">🔌 رئيسي (الدواخل)</button>
             <button type="button" class="group-tab-btn" id="tabBtnBoxes">📦 علب (<span id="groupBoxesTabCount">0</span>)</button>
         </div>
-        <!-- طلبات كشف الإمكانية والانتظار الخاصة بالمجموعة -->
         <div class="waitlist-box" id="groupWaitlistSection">
             <h4>📡 طلبات كشف الإمكانية والانتظار في هذه المجموعة</h4>
             <div id="groupWaitlistContainer"></div>
@@ -653,6 +638,7 @@
         </div>
     </div>
 </div>
+
 <!-- Modal 4: Edit Extension -->
 <div class="modal-overlay" id="editExtModal">
     <div class="modal-box small">
@@ -727,6 +713,7 @@
         <button type="button" class="btn-primary" id="btnSaveExtChange">💾 حفظ التعديل (والبقاء هنا)</button>
     </div>
 </div>
+
 <!-- Modal 5: Logs -->
 <div class="modal-overlay" id="logsModal">
     <div class="modal-box">
@@ -754,6 +741,7 @@
         </div>
     </div>
 </div>
+
 <!-- Modal 6: Manage Users & Permissions (Admin) -->
 <div class="modal-overlay" id="usersModal">
     <div class="modal-box small">
@@ -806,6 +794,7 @@
         <div id="usersListContainer"></div>
     </div>
 </div>
+
 <!-- Modal 7: إمكانيات تركيب خط أرضي -->
 <div class="modal-overlay" id="possibilitiesModal">
     <div class="modal-box">
@@ -817,12 +806,10 @@
             </div>
         </div>
         <div class="inline-error" id="possError"></div>
-        <!-- إشعارات التنفيذ والإبلاغ للأدمن -->
         <div class="exec-alert-box admin-only" id="adminPossExecutionBox" style="display:none;">
             <h4>🔔 إشعارات تنفيذ الإمكانيات وإبلاغ المشتركين:</h4>
             <div id="adminPossExecutionList"></div>
         </div>
-        <!-- نموذج إرسال طلب كشف إمكانية (للأدمن أو أي مستخدم يملك صلاحية canRequestPossibility) -->
         <div id="possCreatorBox" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:16px; padding:16px; margin-bottom:18px;">
             <strong id="possCreatorTitle" style="display:block; color:var(--primary-dark); font-size:14px; margin-bottom:12px;">➕ إرسال طلب كشف إمكانية تركيب:</strong>
             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap:12px;">
@@ -886,6 +873,7 @@
         </div>
     </div>
 </div>
+
 <!-- Modal 8: إمكانيات التركيب لإبلاغ المشترك -->
 <div class="modal-overlay" id="readyInstallModal">
     <div class="modal-box">
@@ -917,6 +905,7 @@
         </div>
     </div>
 </div>
+
 <!-- Modal 9: إنشاء وإدارة مهام المستخدمين -->
 <div class="modal-overlay" id="tasksModal">
     <div class="modal-box wide">
@@ -931,7 +920,7 @@
         <div id="adminTaskCreatorBox" class="admin-only" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:16px; padding:16px; margin-bottom:16px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
                 <strong id="taskFormModeTitle" style="color:var(--primary-dark); font-size:15px;">➕ إنشاء مهمة جديدة وإرسالها للمستخدم</strong>
-                <button type="button" class="btn-secondary" id="btnCancelTaskEdit" style="display:none; background:#fee2e2; color:#b91c1c;">إلغاء التعديل</button>
+                <button type="button" class="btn-secondary" id="btnCancelTaskEdit" style="display:none; background:#fee2e2; color:#b91c1c;">إلغاء التعديل والعودة لإنشاء مهمة جديدة</button>
             </div>
             <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:12px; margin-bottom:12px;">
                 <div class="form-group" style="margin-bottom:0;">
@@ -965,6 +954,7 @@
         <div id="savedTasksListContainer"></div>
     </div>
 </div>
+
 <script>
 (function() {
     var FIREBASE_DB_URL = "https://shin-center-default-rtdb.firebaseio.com";
@@ -1011,11 +1001,13 @@
     var LOCAL_META_KEY = "shin_v4_meta";
     var localUpdatedAt = 0;
     var pendingCloudSync = false;
+
     var memoryGroups = [];
     var memoryLogs = [];
     var memoryUsers = [DEFAULT_ADMIN];
     var memoryPossibilities = [];
     var memoryTasks = [];
+
     var currentUser = null;
     var currentGroupId = null;
     var editingGroupId = null;
@@ -1024,10 +1016,9 @@
     var currentExtIndex = null;
     var editingTaskId = null;
     var modalHistory = [];
+
     function byId(id) { return document.getElementById(id); }
-    function isMainAdmin() {
-        return currentUser && currentUser.role === 'admin';
-    }
+    function isMainAdmin() { return currentUser && currentUser.role === 'admin'; }
     function hasPerm(permKey) {
         if (!currentUser) return false;
         if (isMainAdmin()) return true;
@@ -1144,7 +1135,7 @@
             }).length;
         } else {
             possCount = memoryPossibilities.filter(function(p) {
-                return isAssignedToCurrentUser(p) && seen.possIds.indexOf(String(p.id)) === -1;
+                return isAssignedToCurrentUser(p) && !p.executed && seen.possIds.indexOf(String(p.id)) === -1;
             }).length;
             tasksCount = getVisibleTasksForCurrentUser().filter(function(t) {
                 return seen.taskIds.indexOf(String(t.id)) === -1;
@@ -1277,20 +1268,24 @@
         }
     }
     async function pushToCloud(payload) {
-        var res = await fetch(FIREBASE_DB_URL + '/shin_data.json', {
+        var baseUrl = FIREBASE_DB_URL.replace(/\/+$/, '');
+        var res = await fetch(baseUrl + '/shin_data.json', {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(payload)
         });
         if (!res.ok) {
-            throw new Error('HTTP ' + res.status);
+            var errText = '';
+            try { errText = await res.text(); } catch (e) {}
+            throw new Error('HTTP ' + res.status + (errText ? (' - ' + errText) : ''));
         }
     }
     async function fetchCloudData() {
         setSyncBadge('loading', '⏳ جاري المزامنة...');
         readLocalMeta();
+        var baseUrl = FIREBASE_DB_URL.replace(/\/+$/, '');
         try {
-            var res = await fetch(FIREBASE_DB_URL + '/shin_data.json');
+            var res = await fetch(baseUrl + '/shin_data.json?t=' + Date.now(), { cache: 'no-store' });
             if (!res.ok) throw new Error('HTTP ' + res.status);
             var data = await res.json();
             var cloudUpdatedAt = (data && typeof data === 'object') ? (Number(data.updatedAt) || 0) : 0;
@@ -1318,13 +1313,21 @@
             }
         } catch (err) {
             loadLocalFallback();
-            setSyncBadge('error', '🔴 محفوظ محلياً (تعذر السحابة)');
+            setSyncBadge('error', '🔴 تعذر السحابة: ' + (err && err.message ? err.message : 'خطأ شبكة'));
         }
         if (currentUser) {
             var refreshed = memoryUsers.find(function(u) { return u.id === currentUser.id; });
             if (refreshed) currentUser = refreshed;
             applyRoleUI();
             renderAll();
+            if (byId('tasksModal').style.display === 'flex') renderSavedTasks();
+            if (byId('possibilitiesModal').style.display === 'flex') {
+                renderPossibilitiesTable();
+                renderAdminExecutionsBox();
+            }
+            if (byId('groupDetailsModal').style.display === 'flex' && currentGroupId) {
+                renderGroupDetailsContent(currentGroupId);
+            }
         }
     }
     async function saveData() {
@@ -1343,7 +1346,9 @@
             writeLocalMeta(nowTs, false);
             setSyncBadge('', '🟢 محفوظ أونلاين');
         } catch (err) {
-            setSyncBadge('error', '🔴 محفوظ محلياً فقط');
+            var msg = err && err.message ? err.message : 'خطأ اتصال';
+            setSyncBadge('error', '🔴 فشل الحفظ: ' + msg);
+            showToast('تعذر الحفظ السحابي: ' + msg);
         }
     }
     function handleLogin() {
@@ -1396,7 +1401,10 @@
         byId('cardOpenReadyInstall').style.display = (adminMode || hasPerm('canViewReadyInstall')) ? 'flex' : 'none';
         byId('cardOpenTasks').style.display = (adminMode || hasPerm('canViewTasks') || hasPerm('canUpdateTaskRepair')) ? 'flex' : 'none';
         byId('cardOpenAddExt').style.display = (adminMode || hasPerm('canAddExtension')) ? 'flex' : 'none';
-        byId('btnExportExcel').style.display = (adminMode || hasPerm('canExportExcel')) ? 'inline-block' : 'none';
+        var canExp = adminMode || hasPerm('canExportExcel');
+        byId('btnExportExcel').style.display = canExp ? 'inline-block' : 'none';
+        byId('btnExportJSON').style.display = canExp ? 'inline-block' : 'none';
+        byId('btnImportBackup').style.display = adminMode ? 'inline-block' : 'none';
         byId('bannerOpenLogs').style.display = (adminMode || hasPerm('canViewLogs')) ? 'flex' : 'none';
         var showGroups = adminMode || hasPerm('canViewGroups');
         byId('groupsSectionWrap').style.display = showGroups ? 'block' : 'none';
@@ -1431,6 +1439,131 @@
         if (isMainAdmin()) return memoryTasks;
         return memoryTasks.filter(function(t) { return isAssignedToCurrentUser(t); });
     }
+
+    function openStatBreakdown(type) {
+        var titleEl = byId('statBreakdownTitle');
+        var subEl = byId('statBreakdownSubtitle');
+        var bodyEl = byId('statBreakdownBody');
+        bodyEl.innerHTML = '';
+
+        if (type === 'groups') {
+            titleEl.innerText = '📊 تفصيل جميع المجموعات';
+            subEl.innerText = 'العدد الكلي للدواخل، الشاغر، المحجوز، العاطل، وطلبات الانتظار لكل مجموعة';
+            if (memoryGroups.length === 0) {
+                bodyEl.innerHTML = '<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد مجموعات مسجلة حالياً.</div>';
+            } else {
+                var html = '<div style="overflow-x:auto;"><table class="log-table"><thead><tr>' +
+                    '<th>اسم المجموعة</th><th>الرمز</th><th>الموقع</th><th>العدد الكلي</th><th>شاغر</th><th>محجوز</th><th>عاطل</th><th>طلبات الانتظار</th><th>عرض</th>' +
+                    '</tr></thead><tbody>';
+                memoryGroups.forEach(function(g) {
+                    var total = g.extensions.length;
+                    var v = g.extensions.filter(function(e) { return e.status === 'vacant'; }).length;
+                    var r = g.extensions.filter(function(e) { return e.status === 'reserved'; }).length;
+                    var f = g.extensions.filter(function(e) { return e.status === 'faulty'; }).length;
+                    var w = getWaitlistForGroup(g).length;
+                    html += '<tr>' +
+                        '<td><strong>' + escapeHtml(g.name) + '</strong></td>' +
+                        '<td>' + escapeHtml(g.code || '-') + '</td>' +
+                        '<td>' + escapeHtml(g.location || '-') + '</td>' +
+                        '<td><strong>' + total + '</strong></td>' +
+                        '<td><strong style="color:#a16207;">' + v + '</strong></td>' +
+                        '<td><strong style="color:#15803d;">' + r + '</strong></td>' +
+                        '<td><strong style="color:#b91c1c;">' + f + '</strong></td>' +
+                        '<td><strong style="color:#6b21a8;">' + w + '</strong></td>' +
+                        '<td><button type="button" class="btn-secondary" data-open-grp="' + g.id + '">فتح المجموعة</button></td>' +
+                        '</tr>';
+                });
+                html += '</tbody></table></div>';
+                bodyEl.innerHTML = html;
+                bodyEl.querySelectorAll('[data-open-grp]').forEach(function(btn) {
+                    btn.addEventListener('click', function() {
+                        openGroupDetails(parseFloat(btn.getAttribute('data-open-grp')));
+                    });
+                });
+            }
+            openModal('statBreakdownModal');
+            return;
+        }
+
+        if (type === 'vacant' || type === 'reserved' || type === 'faulty') {
+            var labelMap = {
+                vacant: { title: '🟡 تفصيل الشواغر حسب المجموعة', sub: 'عدد الدواخل الشاغرة في كل مجموعة', word: 'شاغر', bg: '#fef9c3', color: '#854d0e' },
+                reserved: { title: '🟢 تفصيل المحجوز حسب المجموعة', sub: 'عدد الدواخل المحجوزة في كل مجموعة', word: 'محجوز', bg: '#dcfce7', color: '#166534' },
+                faulty: { title: '🔴 تفصيل العواطل حسب المجموعة', sub: 'عدد الدواخل العاطلة في كل مجموعة', word: 'عاطل', bg: '#fee2e2', color: '#991b1b' }
+            };
+            var cfg = labelMap[type];
+            titleEl.innerText = cfg.title;
+            subEl.innerText = cfg.sub;
+            if (memoryGroups.length === 0) {
+                bodyEl.innerHTML = '<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد مجموعات مسجلة حالياً.</div>';
+            } else {
+                memoryGroups.forEach(function(g) {
+                    var cnt = g.extensions.filter(function(e) { return e.status === type; }).length;
+                    var row = document.createElement('div');
+                    row.className = 'stat-breakdown-row';
+                    var left = document.createElement('div');
+                    left.innerHTML = '<strong>' + escapeHtml(g.name) + '</strong> <small style="color:var(--text-muted);">(' + escapeHtml(g.location || 'غير محدد') + ')</small>';
+                    var right = document.createElement('div');
+                    right.style.cssText = 'display:flex; align-items:center; gap:10px;';
+                    var badge = document.createElement('span');
+                    badge.className = 'stat-breakdown-num';
+                    badge.style.background = cfg.bg;
+                    badge.style.color = cfg.color;
+                    badge.innerText = cnt + ' ' + cfg.word;
+                    var openBtn = document.createElement('button');
+                    openBtn.type = 'button';
+                    openBtn.className = 'btn-secondary';
+                    openBtn.innerText = 'عرض الدواخل';
+                    openBtn.addEventListener('click', function() { openGroupDetails(g.id); });
+                    right.appendChild(badge);
+                    right.appendChild(openBtn);
+                    row.appendChild(left);
+                    row.appendChild(right);
+                    bodyEl.appendChild(row);
+                });
+            }
+            openModal('statBreakdownModal');
+            return;
+        }
+
+        if (type === 'waitlist') {
+            var wlItems = memoryPossibilities.filter(function(p) { return p.availability !== 'available'; });
+            titleEl.innerText = '⏳ جميع طلبات الانتظار والكشف (' + wlItems.length + ')';
+            subEl.innerText = 'عرض الاسم، اسم المجموعة، الحالة، السبب، وبيانات الطلب';
+            if (wlItems.length === 0) {
+                bodyEl.innerHTML = '<div style="text-align:center; padding:24px; color:var(--text-muted);">لا توجد طلبات انتظار مسجلة حالياً.</div>';
+            } else {
+                var wHtml = '<div style="overflow-x:auto;"><table class="log-table"><thead><tr>' +
+                    '<th>الاسم</th><th>اسم المجموعة</th><th>الحالة</th><th>السبب</th><th>الرقم القريب</th><th>الموبايل</th><th>العنوان</th><th>إجراء</th>' +
+                    '</tr></thead><tbody>';
+                wlItems.forEach(function(w) {
+                    var stBadge = w.availability === 'pending'
+                        ? '<span class="badge-pill" style="background:#fef3c7; color:#92400e;">⏳ بانتظار الكشف</span>'
+                        : '<span class="badge-pill unavailable">❌ لا تتوفر</span>';
+                    wHtml += '<tr>' +
+                        '<td><strong>' + escapeHtml(w.name || '-') + '</strong></td>' +
+                        '<td><strong>' + escapeHtml(w.groupName || 'غير محدد') + '</strong></td>' +
+                        '<td>' + stBadge + '</td>' +
+                        '<td style="color:#b91c1c; font-weight:800;">' + escapeHtml(w.reason || 'غير محدد') + '</td>' +
+                        '<td>' + escapeHtml(w.nearPhone || '-') + '</td>' +
+                        '<td>' + escapeHtml(w.mobile || '-') + '</td>' +
+                        '<td>' + escapeHtml(w.address || '-') + '</td>' +
+                        '<td><button type="button" class="btn-secondary" data-wl-avail="' + w.id + '">✅ توفرت إمكانية</button></td>' +
+                        '</tr>';
+                });
+                wHtml += '</tbody></table></div>';
+                bodyEl.innerHTML = wHtml;
+                bodyEl.querySelectorAll('[data-wl-avail]').forEach(function(btn) {
+                    btn.addEventListener('click', function() {
+                        togglePossibilityAvailability(btn.getAttribute('data-wl-avail'), 'available');
+                        openStatBreakdown('waitlist');
+                    });
+                });
+            }
+            openModal('statBreakdownModal');
+        }
+    }
+
     function renderAll() {
         renderGroups();
         renderRecentActivity();
@@ -1531,7 +1664,8 @@
                 '<strong>' + escapeHtml(log.status) + '</strong> <span style="color:var(--text-muted);">(' + escapeHtml(log.reason) + ' — ' + escapeHtml(log.date) + ')</span></div>';
         }).join('');
     }
-    // --- Group Creation & Editing ---
+
+    // Group CRUD
     function openAddGroupModal() {
         if (!isMainAdmin()) return;
         byId('addGroupError').style.display = 'none';
@@ -1595,22 +1729,15 @@
         var extensions = [];
         for (var i = 1; i <= extCount; i++) {
             extensions.push({
-                number: i,
-                status: defaultStatus,
-                reserveType: '', phoneNumber: '', copperLabel: '', faultIssue: '',
+                number: i, status: defaultStatus, reserveType: '', phoneNumber: '', copperLabel: '', faultIssue: '',
                 lastReason: defaultStatus === 'faulty' ? 'عطل مبدئي' : 'إنشاء أولي',
                 lastUpdatedBy: currentUser.fullName || currentUser.username
             });
         }
         memoryGroups.push({
             id: Date.now() + Math.floor(Math.random() * 10000),
-            name: name,
-            code: code,
-            cableNumber: cableNumber,
-            cableRoute: cableRoute,
-            location: location,
-            boxes: boxes,
-            extensions: extensions
+            name: name, code: code, cableNumber: cableNumber, cableRoute: cableRoute, location: location,
+            boxes: boxes, extensions: extensions
         });
         memoryLogs.unshift({
             date: new Date().toLocaleString('ar-SY'),
@@ -1671,7 +1798,8 @@
         saveData();
         showToast('تم حذف المجموعة');
     }
-    // --- Add Single Extension ---
+
+    // Add single extension
     function openAddExtensionModal() {
         if (!isMainAdmin() && !hasPerm('canAddExtension')) return;
         if (memoryGroups.length === 0) { showToast('أضف مجموعة أولاً'); return; }
@@ -1710,7 +1838,8 @@
         saveData();
         showToast('تمت إضافة الداخل #' + extNum);
     }
-    // --- Group Details ---
+
+    // Group details & boxes
     function switchGroupTab(tabName) {
         currentGroupTab = tabName;
         byId('tabBtnMains').classList.toggle('active', tabName === 'mains');
@@ -1744,13 +1873,20 @@
         if (groupWaitlist.length === 0) {
             wlContainer.innerHTML = '<div style="font-size:13px; color:#6b21a8;">لا توجد طلبات كشف أو انتظار على هذه المجموعة حالياً.</div>';
         } else {
-            wlContainer.innerHTML = '<div style="overflow-x:auto;"><table class="log-table"><thead><tr><th>الاسم</th><th>المُرسل</th><th>الموبايل</th><th>الحالة</th><th>السبب</th></tr></thead><tbody>' +
+            wlContainer.innerHTML = '<div style="overflow-x:auto;"><table class="log-table"><thead><tr><th>الاسم</th><th>المُرسل</th><th>الموبايل</th><th>الحالة</th><th>السبب</th><th>تحديث</th></tr></thead><tbody>' +
                 groupWaitlist.map(function(w) {
                     var stBadge = w.availability === 'pending'
                         ? '<span class="badge-pill" style="background:#fef3c7; color:#92400e;">⏳ بانتظار الكشف</span>'
                         : '<span class="badge-pill unavailable">❌ لا تتوفر (انتظار)</span>';
-                    return '<tr><td><strong>' + escapeHtml(w.name) + '</strong></td><td>' + escapeHtml(w.createdBy || '-') + '</td><td>' + escapeHtml(w.mobile || w.nearPhone || '-') + '</td><td>' + stBadge + '</td><td>' + escapeHtml(w.reason || '-') + '</td></tr>';
+                    return '<tr><td><strong>' + escapeHtml(w.name) + '</strong></td><td>' + escapeHtml(w.createdBy || '-') + '</td><td>' + escapeHtml(w.mobile || w.nearPhone || '-') + '</td><td>' + stBadge + '</td><td>' + escapeHtml(w.reason || '-') + '</td>' +
+                        '<td><button type="button" class="btn-secondary" data-make-avail="' + w.id + '">✅ توفرت إمكانية</button></td></tr>';
                 }).join('') + '</tbody></table></div>';
+            wlContainer.querySelectorAll('[data-make-avail]').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    togglePossibilityAvailability(btn.getAttribute('data-make-avail'), 'available');
+                    renderGroupDetailsContent(groupId);
+                });
+            });
         }
         var extGrid = byId('extensionsOnlyGrid');
         extGrid.innerHTML = '';
@@ -1854,6 +1990,8 @@
         renderGroupDetailsContent(grp.id);
         showToast('تمت إضافة العلبة');
     }
+
+    // Extension editing + jump
     function populateEditExtFields(grp, ext, keepNote, jumpMsg) {
         byId('editExtError').style.display = 'none';
         var infoEl = byId('editExtJumpInfo');
@@ -1882,8 +2020,7 @@
         currentExtIndex = extIndex;
         var grp = memoryGroups.find(function(g) { return g.id === currentGroupId; });
         if (!grp || !grp.extensions[extIndex]) return;
-        var ext = grp.extensions[extIndex];
-        populateEditExtFields(grp, ext, false, '');
+        populateEditExtFields(grp, grp.extensions[extIndex], false, '');
         openModal('editExtModal');
     }
     function jumpToExtensionByNumber(showNotFoundToast) {
@@ -1957,7 +2094,8 @@
         populateEditExtFields(targetGroup, ext, false, '✅ تم حفظ التعديل على داخل #' + newNum + ' — يمكنك المتابعة أو كتابة رقم داخل آخر.');
         showToast('تم حفظ التعديل (النافذة ما زالت مفتوحة)');
     }
-    // --- Possibilities & Subscriber Notification ---
+
+    // Possibilities
     function buildDoneByBadge(executorName, timeText) {
         if (!executorName) return '';
         return '<div class="done-by-box"><span class="done-by-title">✅ تم تنفيذها من قبل</span><span class="done-by-user">' + escapeHtml(executorName) + '</span>' +
@@ -2048,24 +2186,12 @@
         memoryPossibilities.unshift({
             id: 'poss_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
             date: new Date().toLocaleString('ar-SY'),
-            name: name,
-            nearPhone: nearPhone,
-            mobile: mobile,
-            address: address || 'غير محدد',
-            groupId: grp ? grp.id : '',
-            groupName: groupName,
-            availability: availability,
+            name: name, nearPhone: nearPhone, mobile: mobile, address: address || 'غير محدد',
+            groupId: grp ? grp.id : '', groupName: groupName, availability: availability,
             reason: availability === 'unavailable' ? reason : (availability === 'available' ? 'تتوفر إمكانية تركيب' : 'بانتظار الكشف'),
             source: isMainAdmin() ? 'إرسال من الأدمن' : ('طلب كشف من ' + (currentUser.fullName || currentUser.username)),
-            notified: false,
-            notifiedBy: '',
-            notifiedAt: '',
-            executed: false,
-            executedBy: '',
-            executedAt: '',
-            assigneeId: assigneeId,
-            assignee: assigneeName,
-            createdById: currentUser.id,
+            notified: false, notifiedBy: '', notifiedAt: '', executed: false, executedBy: '', executedAt: '',
+            assigneeId: assigneeId, assignee: assigneeName, createdById: currentUser.id,
             createdBy: currentUser.fullName || currentUser.username
         });
         memoryLogs.unshift({
@@ -2212,7 +2338,8 @@
         }
         openModal('readyInstallModal');
     }
-    // --- Tasks ---
+
+    // Tasks (with full edit, delete, and repair report support)
     function resetTaskCreatorForm() {
         editingTaskId = null;
         byId('taskFormModeTitle').innerText = '➕ إنشاء مهمة جديدة وإرسالها للمستخدم';
@@ -2230,6 +2357,7 @@
         byId('taskError').style.display = 'none';
         byId('adminTaskCreatorBox').classList.toggle('hidden-role', !isMainAdmin());
         if (isMainAdmin()) {
+            byId('savedTasksSectionTitle').innerText = 'جميع المهام المُرسلة للمستخدمين (تعديل، مسح، ومتابعة الإصلاح):';
             resetTaskCreatorForm();
             var keys = [];
             memoryTasks.forEach(function(t) {
@@ -2239,6 +2367,7 @@
             });
             markSeenItems('taskIds', keys);
         } else {
+            byId('savedTasksSectionTitle').innerText = 'المهام الموكلة إليك:';
             markSeenItems('taskIds', getVisibleTasksForCurrentUser().map(function(t) { return t.id; }));
         }
         renderSavedTasks();
@@ -2270,6 +2399,33 @@
             '<td><button type="button" class="btn-secondary btn-del-draft-row">✕</button></td>';
         tr.querySelector('.btn-del-draft-row').addEventListener('click', function() { if (tbody.children.length > 1) tr.remove(); });
         tbody.appendChild(tr);
+    }
+    function startEditTask(taskId) {
+        if (!isMainAdmin()) return;
+        var task = memoryTasks.find(function(t) { return t.id === taskId; });
+        if (!task) return;
+        editingTaskId = task.id;
+        byId('taskError').style.display = 'none';
+        byId('taskFormModeTitle').innerText = '✏️ تعديل المهمة الموجهة إلى: ' + (task.assignee || '');
+        byId('btnCancelTaskEdit').style.display = 'inline-block';
+        byId('btnSaveTaskSheet').innerText = '💾 حفظ التعديلات على المهمة';
+        if (task.assigneeId) byId('taskAssigneeSelect').value = task.assigneeId;
+        byId('taskDateInput').value = task.date || new Date().toISOString().split('T')[0];
+        byId('taskDraftRowsBody').innerHTML = '';
+        if (Array.isArray(task.rows) && task.rows.length > 0) {
+            task.rows.forEach(function(row) { addTaskDraftRow(row); });
+        } else {
+            addTaskDraftRow();
+        }
+        byId('adminTaskCreatorBox').scrollIntoView({ behavior: 'smooth' });
+    }
+    function deleteTask(taskId) {
+        if (!isMainAdmin() || !confirm('هل أنت متأكد من مسح هذه المهمة نهائياً؟')) return;
+        memoryTasks = memoryTasks.filter(function(t) { return t.id !== taskId; });
+        if (editingTaskId === taskId) resetTaskCreatorForm();
+        saveData();
+        renderSavedTasks();
+        showToast('تم مسح المهمة');
     }
     function saveTaskSheet() {
         if (!isMainAdmin()) return;
@@ -2339,12 +2495,16 @@
                 rightControls.appendChild(doneDiv);
             }
             if (adminMode) {
+                var editBtn = document.createElement('button');
+                editBtn.type = 'button'; editBtn.className = 'btn-secondary'; editBtn.style.cssText = 'background:#dbeafe; color:#1e40af;';
+                editBtn.innerText = '✏️ تعديل';
+                editBtn.addEventListener('click', function() { startEditTask(task.id); });
+                rightControls.appendChild(editBtn);
+
                 var delBtn = document.createElement('button');
                 delBtn.type = 'button'; delBtn.className = 'btn-secondary'; delBtn.style.cssText = 'background:#fee2e2; color:#b91c1c;';
                 delBtn.innerText = '🗑️ مسح';
-                delBtn.addEventListener('click', function() {
-                    if (confirm('مسح المهمة؟')) { memoryTasks = memoryTasks.filter(function(t) { return t.id !== task.id; }); saveData(); renderSavedTasks(); }
-                });
+                delBtn.addEventListener('click', function() { deleteTask(task.id); });
                 rightControls.appendChild(delBtn);
             }
             headerDiv.appendChild(rightControls);
@@ -2388,7 +2548,8 @@
             container.appendChild(card);
         });
     }
-    // --- Users & Permissions ---
+
+    // Users & Permissions
     function setPermCheckboxes(permsObj) {
         document.querySelectorAll('#userPermsGrid input[data-perm]').forEach(function(chk) {
             var k = chk.getAttribute('data-perm');
@@ -2433,28 +2594,14 @@
         }
         if (editingUserId) {
             var u = memoryUsers.find(function(x) { return x.id === editingUserId; });
-            if (u) {
-                u.fullName = fullName;
-                u.username = username;
-                u.password = password;
-                u.permissions = perms;
-            }
-            saveData();
-            resetUserForm();
-            renderUsersList();
-            showToast('تم تحديث صلاحيات المستخدم');
-            return;
+            if (u) { u.fullName = fullName; u.username = username; u.password = password; u.permissions = perms; }
+            saveData(); resetUserForm(); renderUsersList(); showToast('تم تحديث صلاحيات المستخدم'); return;
         }
         if (memoryUsers.some(function(u) { return (u.username || '').toLowerCase() === username.toLowerCase(); })) {
-            err.innerText = 'اسم المستخدم موجود مسبقاً.';
-            err.style.display = 'block';
-            return;
+            err.innerText = 'اسم المستخدم موجود مسبقاً.'; err.style.display = 'block'; return;
         }
         memoryUsers.push({ id: 'user_' + Date.now(), fullName: fullName, username: username, password: password, role: 'editor', permissions: perms });
-        saveData();
-        resetUserForm();
-        renderUsersList();
-        showToast('تمت إضافة المستخدم بالصلاحيات المحددة');
+        saveData(); resetUserForm(); renderUsersList(); showToast('تمت إضافة المستخدم بالصلاحيات المحددة');
     }
     function renderUsersList() {
         var c = byId('usersListContainer');
@@ -2486,13 +2633,14 @@
                 row.querySelector('.u-del-btn').addEventListener('click', function() {
                     removeSavedAccount(u.username);
                     memoryUsers = memoryUsers.filter(function(x) { return x.id !== u.id; });
-                    saveData();
-                    renderUsersList();
+                    saveData(); renderUsersList();
                 });
             }
             c.appendChild(row);
         });
     }
+
+    // Logs & Export/Import
     function openLogsModal() {
         if (!isMainAdmin() && !hasPerm('canViewLogs')) return;
         byId('logsTableBody').innerHTML = memoryLogs.length === 0
@@ -2516,6 +2664,45 @@
         a.download = 'shin_center_groups.csv';
         a.click();
     }
+    function exportFullBackupJSON() {
+        if (!isMainAdmin() && !hasPerm('canExportExcel')) return;
+        ensureAdminExists();
+        var backupData = {
+            version: 1, exportedAt: new Date().toISOString(), updatedAt: Date.now(),
+            groups: memoryGroups, logs: memoryLogs, users: memoryUsers, possibilities: memoryPossibilities, tasks: memoryTasks
+        };
+        var blob = new Blob([JSON.stringify(backupData, null, 2)], { type: 'application/json;charset=utf-8;' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'shin_center_backup_' + new Date().toISOString().slice(0, 10) + '.json';
+        a.click();
+        URL.revokeObjectURL(a.href);
+        showToast('تم تحميل النسخة الاحتياطية الكاملة');
+    }
+    function importFullBackupJSON(file) {
+        if (!isMainAdmin()) { showToast('الاستيراد متاح للأدمن فقط'); return; }
+        if (!file) return;
+        var reader = new FileReader();
+        reader.onload = function(e) {
+            try {
+                var parsed = JSON.parse(e.target.result);
+                var src = (parsed && Array.isArray(parsed.groups)) ? parsed : (parsed && parsed.shin_data && Array.isArray(parsed.shin_data.groups) ? parsed.shin_data : null);
+                if (!src) { showToast('ملف النسخة الاحتياطية غير صالح'); return; }
+                if (!confirm('سيتم استبدال البيانات الحالية بمحتوى الملف ورفعها إلى السحابة. هل تريد المتابعة؟')) return;
+                memoryGroups = src.groups;
+                memoryLogs = Array.isArray(src.logs) ? src.logs : [];
+                memoryPossibilities = Array.isArray(src.possibilities) ? src.possibilities : [];
+                memoryTasks = Array.isArray(src.tasks) ? src.tasks : [];
+                if (Array.isArray(src.users) && src.users.length > 0) memoryUsers = src.users;
+                ensureAdminExists();
+                localUpdatedAt = Date.now();
+                saveData();
+                showToast('تم استيراد البيانات ومزامنتها بنجاح');
+            } catch (err) { showToast('تعذر قراءة ملف JSON'); }
+        };
+        reader.readAsText(file, 'utf-8');
+    }
+
     function bindEvents() {
         byId('loginSubmitBtn').addEventListener('click', handleLogin);
         byId('loginPassword').addEventListener('keydown', function(e) { if (e.key === 'Enter') handleLogin(); });
@@ -2526,7 +2713,22 @@
         byId('btnLogout').addEventListener('click', handleLogout);
         byId('btnOpenUsers').addEventListener('click', openUsersModal);
         byId('btnExportExcel').addEventListener('click', exportToExcelCSV);
+        byId('btnExportJSON').addEventListener('click', exportFullBackupJSON);
+        byId('btnImportBackup').addEventListener('click', function() {
+            byId('importBackupFile').value = '';
+            byId('importBackupFile').click();
+        });
+        byId('importBackupFile').addEventListener('change', function(e) {
+            if (e.target.files && e.target.files[0]) importFullBackupJSON(e.target.files[0]);
+        });
         byId('btnRefreshCloud').addEventListener('click', fetchCloudData);
+
+        byId('statCardGroups').addEventListener('click', function() { openStatBreakdown('groups'); });
+        byId('statCardVacant').addEventListener('click', function() { openStatBreakdown('vacant'); });
+        byId('statCardReserved').addEventListener('click', function() { openStatBreakdown('reserved'); });
+        byId('statCardFaulty').addEventListener('click', function() { openStatBreakdown('faulty'); });
+        byId('statCardWaitlist').addEventListener('click', function() { openStatBreakdown('waitlist'); });
+
         byId('cardOpenAddGroup').addEventListener('click', openAddGroupModal);
         byId('cardOpenPossibilities').addEventListener('click', openPossibilitiesModal);
         byId('cardOpenReadyInstall').addEventListener('click', openReadyInstallModal);
@@ -2545,10 +2747,7 @@
         byId('editExtReserveType').addEventListener('change', toggleReserveTypeUI);
         byId('btnJumpToExtNumber').addEventListener('click', function() { jumpToExtensionByNumber(true); });
         byId('editExtNewNumber').addEventListener('keydown', function(e) {
-            if (e.key === 'Enter') {
-                e.preventDefault();
-                jumpToExtensionByNumber(true);
-            }
+            if (e.key === 'Enter') { e.preventDefault(); jumpToExtensionByNumber(true); }
         });
         byId('editExtNewNumber').addEventListener('change', function() { jumpToExtensionByNumber(false); });
         byId('btnSaveExtChange').addEventListener('click', saveExtensionChange);
@@ -2575,17 +2774,16 @@
         byId('btnSavePossibility').addEventListener('click', savePossibility);
         byId('btnAddTaskDraftRow').addEventListener('click', function() { addTaskDraftRow(); });
         byId('btnSaveTaskSheet').addEventListener('click', saveTaskSheet);
+        byId('btnCancelTaskEdit').addEventListener('click', resetTaskCreatorForm);
+
         window.addEventListener('online', function() {
             if (pendingCloudSync) fetchCloudData();
         });
-        window.addEventListener('beforeunload', function() {
-            if (pendingCloudSync && navigator.sendBeacon) {
-                try {
-                    navigator.sendBeacon(FIREBASE_DB_URL + '/shin_data.json', JSON.stringify(buildPayload()));
-                } catch (e) {}
-            }
-        });
+        setInterval(function() {
+            if (!pendingCloudSync && currentUser) fetchCloudData();
+        }, 20000);
     }
+
     loadLocalFallback();
     renderSavedAccountsUI();
     bindEvents();
